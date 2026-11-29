@@ -1,6 +1,7 @@
 {
     "name": "Ghosts of Onigawa Investigator",
     "id": "359b2763-08b7-4593-8fb7-ecd25df10cfd",
+    "version": 1,
     "icon": "./images/The Ghosts of Onigawa.png",
     "meta": {
         "dirty": []
@@ -850,21 +851,21 @@
             }
         },
         {
-            "name": "Indomitable",
+            "name": "Untouchable",
             "id": "f60f61c7-ff99-448c-a343-7dfbc1ed63ec",
             "project_number": 29,
             "front": {
                 "classes": [
                     "guardian"
                 ],
-                "flavor_text": "\"Bravery simply means \nthat you are afraid of the right things.\"",
-                "icons": "WWWCCC",
+                "flavor_text": "\"Bravery simply means <br>that you are afraid of the right things.\"",
+                "icons": "QQ",
                 "illustration": "./images/K6FfNIp.jpeg",
-                "illustration_pan_x": 160.0,
-                "illustration_pan_y": -416.0,
-                "illustration_scale": 1.127,
+                "illustration_pan_x": 83.0,
+                "illustration_pan_y": -505.0,
+                "illustration_scale": 1.217,
                 "illustrator": "Illus. Mingchen Shen",
-                "level": "4",
+                "level": "2",
                 "text": "Commit only to a skill test you are performing.\nIf this test fails, you may take 1 direct damage to attempt this test again <i>(after resolving all effects from the failed test)</i>, committing Indomitable to it.",
                 "traits": "Innate. Developed.",
                 "type": "skill"
@@ -1209,7 +1210,7 @@
                     "arcane"
                 ],
                 "subtitle": "The Final Theorem",
-                "text": "<reaction> After you successfully investigate, exhaust <name>: Discover an additional clue from any revealed location with a shroud value lower than every location you have already discovered a clue from this turn.",
+                "text": "<reaction> After you successfully investigate, exhaust <name>: Discover a clue from a revealed location with a shroud value lower than the lowest shroud value among all locations you discovered a clue from this turn.",
                 "title": "<unique><name>",
                 "traits": "Augury. Occult.",
                 "type": "asset"
@@ -1822,7 +1823,7 @@
                 "classes": [
                     "mystic"
                 ],
-                "cost": "0",
+                "cost": "X",
                 "flavor_text": "If you can't beat them, f'taghn.",
                 "icons": "QQ",
                 "illustration": "./images/martin-de-diego-eldritch-whisper15-by-almanegra-db5jgo8.jpg",
@@ -1830,8 +1831,8 @@
                 "illustration_pan_y": -110.0,
                 "illustration_scale": 1.644,
                 "illustrator": "Illus. Martin de Diego",
-                "level": "3",
-                "text": "Fast. Play only during your turn.\nAs an additional cost to play <name>, you suffer 1 mental trauma.\nUntil the end of the round, the base value of each of your skills is equal to the amount of horror on your investigator.",
+                "level": "2",
+                "text": "Fast. Play only during your turn.\nTake X horror (to a maximum of 3).\nUntil the end of your turn, you get +X to all skills.",
                 "traits": "Gambit. Occult.",
                 "type": "event"
             },
@@ -2345,7 +2346,7 @@
                     "guardian",
                     "survivor"
                 ],
-                "cost": "2",
+                "cost": "1",
                 "flavor_text": "\"It was much smaller, at first, but then I noticed that every time \nI began to doubt, the lattice of runes grew more labyrinthine...\"",
                 "icons": "WA",
                 "illustration": "./images/2nm7yl44cyk51.jpg",
@@ -2358,7 +2359,7 @@
                 "slots": [
                     "body"
                 ],
-                "text": "As an additional cost to play <name>, take 1 direct damage. \n<for> After you fail a skill test: If <name> is ready, add 1 <curse> token to the chaos bag or exhaust The Believer's Burden.\nWhile The Believer's Burden is ready, you get +1 <willpower>.",
+                "text": "<for> After you fail a skill test: If <name> is ready, add 1 <curse> token to the chaos bag or exhaust The Believer's Burden.\nWhile The Believer's Burden is ready, you get +1 <willpower>.",
                 "title": "<unique><name>",
                 "traits": "Brand.",
                 "type": "asset"
@@ -2377,7 +2378,7 @@
                     "seeker",
                     "rogue"
                 ],
-                "cost": "2",
+                "cost": "1",
                 "flavor_text": "\"It made me an offer I couldn't refuse.\"",
                 "icons": "IA",
                 "illustration": "./images/mist-xg-srs.jpg",
@@ -2390,7 +2391,7 @@
                 "slots": [
                     "body"
                 ],
-                "text": "As an additional cost to play this <name>, take 1 direct damage. \n<for> At the start of your turn: Pay 1 resource or exhaust <name>.\nWhile <name> is ready, you may ignore the first attack of opportunity you would take each turn.",
+                "text": "<for> At the start of your turn: Pay 1 resource or exhaust <name>.\nWhile <name> is ready, you may ignore the first attack of opportunity you would take each turn.",
                 "title": "<unique><name>",
                 "traits": "Brand.",
                 "type": "asset"
@@ -2409,7 +2410,7 @@
                     "mystic",
                     "survivor"
                 ],
-                "cost": "3",
+                "cost": "1",
                 "flavor_text": "This painful rendering makes it impossible to forget your vows.",
                 "icons": "WC",
                 "illustration": "./images/countryside_by_guweiz_dbp0h38-fullview.jpg",
@@ -2423,7 +2424,7 @@
                     "body"
                 ],
                 "subtitle": "A Permanent Reminder",
-                "text": "As an additional cost to play <name>, take 1 direct damage. \n<for> After you evade an enemy: If <name> is ready, exhaust The Dragon's Dogma.\nWhile The Dragon's Dogma is ready, you get +1 <combat>.",
+                "text": "<for> After you evade an enemy: If <name> is ready, exhaust The Dragon's Dogma.\nWhile The Dragon's Dogma is ready, you get +1 <combat>.",
                 "title": "<unique><name>",
                 "traits": "Brand.",
                 "type": "asset"
@@ -2442,7 +2443,7 @@
                     "guardian",
                     "seeker"
                 ],
-                "cost": "2",
+                "cost": "1",
                 "flavor_text": "\"We all cast our own shadows.\"",
                 "icons": "WI",
                 "illustration": "./images/rionor_the_grey_cat_by_lorandesore_ddk8j7e-fullview.jpg",
@@ -2455,7 +2456,7 @@
                 "slots": [
                     "body"
                 ],
-                "text": "As an additional cost to play this, take 1 direct damage.\n<for> After you succeed at a skill test: Add 1 <blessing> token and 1 <curse> token to the chaos bag.\nWhile there are at least 4 <blessing> or 4 <curse> tokens in the chaos bag, you get +1 <intellect> while investigating.",
+                "text": "<for> After you succeed at a skill test: Add 1 <blessing> token and 1 <curse> token to the chaos bag.\nWhile there are at least 4 <blessing> or 4 <curse> tokens in the chaos bag, you get +1 <intellect> while investigating.",
                 "title": "<unique><name>",
                 "traits": "Brand.",
                 "type": "asset"
@@ -2474,7 +2475,7 @@
                     "seeker",
                     "survivor"
                 ],
-                "cost": "2",
+                "cost": "1",
                 "flavor_text": "Whether you remain the ash or become the phoenix is up to you.",
                 "icons": "IA",
                 "illustration": "./images/saiyre-illustration-and-design-prejudice.jpg",
@@ -2487,7 +2488,7 @@
                 "slots": [
                     "body"
                 ],
-                "text": "As an additional cost to play <name>, take 1 direct damage.\n<for> After an enemy at your location takes damage: Exhaust <name>.\nWhile <name> is ready and an enemy is at your location or a connecting location, you get +1 <intellect> while investigating.",
+                "text": "<for> After an enemy at your location takes damage: Exhaust <name>.\nWhile <name> is ready and an enemy is at your location or a connecting location, you get +1 <intellect> while investigating.",
                 "title": "<unique><name>",
                 "traits": "Brand.",
                 "type": "asset"
@@ -2506,7 +2507,7 @@
                     "rogue",
                     "survivor"
                 ],
-                "cost": "2",
+                "cost": "1",
                 "flavor_text": "\"There are no people like me. Not anymore.\"",
                 "icons": "CA",
                 "illustration": "./images/4fea509807b7d19d771ff162eecee10c_2.jpg",
@@ -2519,7 +2520,7 @@
                 "slots": [
                     "body"
                 ],
-                "text": "As an additional cost to play <name>, take 1 direct damage. \n<for> If <name> is ready when you defeat an enemy: Take 1 damage or exhaust <name>.\nWhile <name> is ready, you must use <agility> instead of <combat> while fighting.",
+                "text": "<for> If <name> is ready when you defeat an enemy: Take 1 damage or exhaust <name>.\nWhile <name> is ready, you must use <agility> instead of <combat> while fighting.",
                 "title": "<unique><name>",
                 "traits": "Brand.",
                 "type": "asset"
@@ -2844,6 +2845,49 @@
         }
     ],
     "encounter_sets": [],
+    "export_profiles": [
+        {
+            "name": "Default",
+            "id": "a953867e-a355-49ae-96d7-bdb500bc1827",
+            "entries": [
+                {
+                    "id": "92b18094-064b-4d1f-a4b4-fdae8bfe1118",
+                    "scope": {
+                        "card_ids": [],
+                        "encounter_set_ids": [],
+                        "type": "all"
+                    },
+                    "settings": {
+                        "azao_format": "jpeg",
+                        "azao_quality": 95,
+                        "back_output_path": null,
+                        "export_images": true,
+                        "flavor": "pdf",
+                        "folder": "C:/Users/cdpog/Desktop/Wanderplanung",
+                        "format": "jpeg",
+                        "include_backs": false,
+                        "output_path": "C:/Users/cdpog/Desktop/Ghosts of Onigawa Investigator.pdf",
+                        "quality": 95,
+                        "rounded": false,
+                        "size": {
+                            "bleed": [
+                                71,
+                                71
+                            ],
+                            "bleed_preset": "ffg",
+                            "format": "jpeg",
+                            "preset": "proof",
+                            "quality": 95,
+                            "trim": "ffg",
+                            "width_px": 726
+                        },
+                        "vector_text": true
+                    },
+                    "type": "pdf"
+                }
+            ]
+        }
+    ],
     "guides": [],
     "translations": {
         "de": "Investigator_de.json"

@@ -1,0 +1,1146 @@
+{
+    "id": "c6ca7107-c54a-42dd-ae75-ab25271486e8",
+    "cards": {
+        "005db21e-1b34-4146-99d5-501ea9fb7ed5": {
+            "name": "Salz in die Wunde streuen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Manchmal geht es einfach nur darum, eine gewisse Botschaft zu vermitteln.",
+                "text": "Max. 1 <t>Haltung</t> pro Ermittler. \n<reaction> Nachdem du einem Nicht-<t>Elite</t>-Gegner während einer Kampf-Aktion Schaden zugefügt hast, erschöpfe <name>: Entkomme diesem Gegner automatisch.",
+                "traits": "Haltung."
+            }
+        },
+        "03b8a342-ceaa-425e-b011-497bc98fa8e3": {
+            "name": "Flammen anfachen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Du hast mir bereits alles gegeben, was ich brauche.“",
+                "text": "Max. 1 <t>Haltung</t> pro Ermittler. \n<reaction> Nachdem ein Gegner dich in einen Kampf verwickelt hat, erschöpfe <name>: Wähle eine <mystic>-Vorteilskarte, die du kontrollierst, mit Anwendungen (Ladungen) und führe eine <willpower>-Probe (X) durch, wobei X die Anzahl der Ladungen auf der gewählten Vorteilskarte ist. Falls die Probe gelingt, platziere 1 Ladung auf der gewählten Vorteilskarte.  ",
+                "traits": "Haltung."
+            }
+        },
+        "03c2040d-e209-4b29-a1a5-a5d2fec310b2": {
+            "name": "Vorreiter",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Was kann schon Schlimmes passieren?“",
+                "text": "Max. 1 <t>Haltung</t> pro Ermittler. \n<reaction> Sobald ein Gegner dich angreifen würde, platziere 1 deiner Hinweise auf deinem Ort und erschöpfe <name>: Hebe den Angriff auf.",
+                "traits": "Haltung."
+            }
+        },
+        "05c55223-2a7c-4fe2-ab79-34bca7fab018": {
+            "name": "Seichter Gleiter",
+            "front": {
+                "flavor_text": "Viele der im Wasser gefundenen, aufgeblähten Leichen waren einst Fischer, die sich über Bord gestürzt hatten, in der Hoffnung, die gedämpfte Serenade der Sirene deutlicher hören zu können.",
+                "text": "Jäger 1.\n<spawn> Nächstgelegener <t>Fluss</t>-Ort.",
+                "traits": "Humanoid. Yokai."
+            },
+            "back": {}
+        },
+        "08fbd68c-16de-4653-922c-25f6c50443e9": {
+            "name": "Gunst der Ahnen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Wir alle müssen für die Taten unserer Vorfahren büßen.\"",
+                "text": "Nachdem du <name> zu einer Probe beigetragen hast, darfst du dem Chaosbeutel 1<blessing>-Marker hinzufügen.\nDer Ermittler, der die Probe durchführt, darf alle <blessing>-Marker, die während dieser Probe enthüllt wurden dem Chaosbeutel hinzufügen, anstatt diese in den Markervorrat zurückzulegen.",
+                "traits": "Segen. Gesegnet."
+            }
+        },
+        "0973d633-0bd7-4222-a024-95de00f9397c": {
+            "name": "Jemand von deiner eigenen Größe",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Du musst zuerst an mir vorbei.“",
+                "text": "Max. 1 <t>Haltung</t> pro Ermittler. \n<reaction> Sobald ein Gegner einen anderen Ermittler an deinem Ort angreifen würde <i>(bevor der Angriff ausgeführt wird)</i>, erschöpfe <name>: <b>Kampf.</b> Diese Aktion zielt auf den angreifenden Gegner ab. Ignoriere für diesen Angriff das Schlüsselwort Zurückschlagen.",
+                "traits": "Haltung."
+            }
+        },
+        "0dee601f-4223-4fb0-8101-5d872bcbf92f": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "Akanes Begeisterung für Live-Musik begann bereits in ihrer Kindheit, als sie beobachtete, wie eine wunderschöne junge Bardin einen rachsüchtigen Geist aus ihrem Dorf vertrieb.",
+                "subtitle": "Mutter der Melodien",
+                "text": "<reaction> Sobald ein Gegner einen Gelegenheitsangriff gegen einen Ermittler an deinem Ort durchführen würde, erschöpfe Akane Amada: Hebe diesen Angriff auf.\n<reaction> Nachdem einem Gegner an deinem Ort entkommen wurde, erschöpfe Akane Amada: Erhalte 1 Ressource.",
+                "traits": "Verbündeter. Patron. Performer."
+            }
+        },
+        "15245605-8dc0-4595-89fb-6f242ea9a351": {
+            "front": {
+                "flavor_text": "„Tausend Generationen leben in mir weiter.“",
+                "subtitle": "Das Medium",
+                "text": "<reaction> Sobald eine Nicht-Schwäche-Fertigkeitskarte in den Ablagestapel eines Ermittlers an deinem Ort gelegt werden würde: Mische die Karte stattdessen zurück in das Deck ihres Besitzers. <i>(Max. ein Mal pro Runde.)</i>\n<elder_sign>-Effekt: +1. Du darfst eine Karte aus deinem Ablagestapel auf deine Hand zurücknehmen.",
+                "traits": "Zauberer. Träumer."
+            },
+            "back": {
+                "entries": [
+                    [
+                        "<b>Deckgröße:</b>",
+                        "30"
+                    ],
+                    [
+                        "<b>Secondary Class Choice:</b>",
+                        ""
+                    ],
+                    [
+                        "<b>Deckbau-Optionen:</b>",
+                        "Mystikerkarten (<mystic>) Stufe 0-5, Sucherkarten (<seeker>) Stufe 0-1, <t>Trainiert</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5."
+                    ],
+                    [
+                        "<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße):",
+                        "Lebende Erinnerung, Grenzbruch, 1 zufällige Basisschwäche."
+                    ],
+                    [
+                        "<b>Zusätzliche Einschränkungen:</b>",
+                        "Keine <t>Tarot</t>-Vorteilskarten."
+                    ]
+                ],
+                "flavor_text": "Als Anhänger der uralten Kunst des Onmyōdō hat Akira sein Leben der Erforschung und der Beherrschung der Grenze zwischen Leben und Tod gewidmet. Wann immer möglich, verbringt er seine Zeit am liebsten damit, mit den Geistern der Verstorbenen zu kommunizieren, um deren geheimnisvolle Lebensgeschichten zu ergründen, die für die meisten modernen Okkultisten schlichtweg unerreichbar sind. Die natürliche Leichtigkeit, mit der er über ein hochentwickeltes „genetisches Gedächtnis“ auf das Wissen und die Kraft der früheren Magier seiner Blutlinie zurückgreifen kann, hat ihn etwas arrogant und den Angelegenheiten unserer Welt gegenüber distanziert gemacht; dennoch wird er vom einfachen Volk geliebt, da er in der Lage ist, rachsüchtige Geister zu vertreiben und noch lebenden Seelen dabei zu helfen, Frieden zu finden, indem er Kontakt zu den Geistern ihrer verstorbenen Angehörigen herstellt. Trotz seiner ohnehin schon beträchtlichen Macht sehnt sich Akira immer noch nach Antworten auf immer gefährlichere Fragen ...",
+                "illustration_pan_x": -189.0,
+                "illustration_pan_y": 14.0,
+                "subtitle": "Das Medium",
+                "text": "<b>Deckgröße:</b> 30\n<b>Deckbau-Optionen:</b> Mystikerkarten (<mystic>) Stufe 0-5, Sucherkarten (<seeker>) Stufe 0-1, <t>Trainiert</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Lebende Erinnerung, Grenzbruch, 1 zufällige Basisschwäche.\n<b>Zusätzliche Einschränkungen:</b> Keine <t>Tarot</t>-Vorteilskarten."
+            }
+        },
+        "168df8cc-4d34-4ea0-96eb-ab3f3fa6816e": {
+            "name": "Sicherer Hafen",
+            "amount": 2,
+            "front": {
+                "text": "Hänge <name> an deinen Ort an. Max. 1 pro Ort.\n<reaction> Sobald dein Zug beginnt, falls keine Gegner an dem Ort sind: Füge dem Chaosbeutel 1<blessing>-Marker hinzu.\n<reaction> Falls <name> spielbereit ist, wenn ein Gegner den Ort betritt: Enthülle einen zufälligen Marker aus dem Chaosbeutel. Falls du einen <blessing>-Marker enthüllst, erschöpfe <name> und füge dem Gegner 1 Schaden zu.",
+                "traits": "Segen. Gesegnet."
+            }
+        },
+        "17c966d6-21b4-4484-9adf-311798bc36d0": {
+            "name": "Last des Gläubigen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Anfangs war es viel kleiner, doch dann fiel mir auf, dass das Netzwerk aus Runen jedes Mal, wenn ich anfing zu zweifeln, immer verwirrender wurde ...“",
+                "text": "Als zusätzliche Kosten, um Last des Gläubigen zu spielen, nimm 1 direkten Schaden. \n<for> Nachdem dir eine Fertigkeitsprobe misslungen ist: Falls Last des Gläubigen spielbereit ist, füge dem Chaosbeutel 1<curse>-Marker hinzu oder erschöpfe Last des Gläubigen.\nFalls Last des Gläubigen spielbereit ist, bekommst du +1 <willpower>.",
+                "traits": "Brandzeichen."
+            }
+        },
+        "19b2b8f5-2f00-412d-b74a-3413c6353979": {
+            "name": "Geschliffene Shuriken",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Bevor ihr Einsatz verboten wurde und diese Kunst weitgehend in Vergessenheit geriet, wurden über fünfzig verschiedene Schulen des Shurikenjutsu praktiziert.",
+                "text": "Anwendungen (4 Munition). Falls keine Munition auf <name> liegt: Lege diese Karte ab.\n<action>: Falls du nicht mit einem Gegner in einen Kampf verwickelt bist, gib 1 Munition aus: <b>Kampf.</b> Füge deinen <agility>-Wert zu deinem Fertigkeitswert für diesen Angriff hinzu. Falls die Probe um 2 oder mehr erfolgreich ist, fügt dieser Angriff +1 Schaden zu.",
+                "traits": "Gegenstand. Werkzeug. Waffe. Fernkampf. Illegal."
+            }
+        },
+        "2b081341-00d7-4f17-8263-9196a81e8afc": {
+            "name": "Porzellan-Trugbild",
+            "front": {
+                "flavor_text": "Was auch immer an Wahrheit in der Schönheit stecken mag, sie bleibt doch nur oberflächlich.",
+                "text": "<rev> Bringe <name> in deiner Bedrohungszone ins Spiel.\nDein Ort erhält +1 Schleierwert.\n<action>: Gib 4 Ressourcen aus, dann lege Porzellan-<br>Trugbild ab.",
+                "traits": "Makel."
+            }
+        },
+        "2c58fd16-3eeb-4423-9b0a-3e29fa49bba3": {
+            "name": "Künstliche Hand",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Die „Hand-Erweiterung“ enthält mehrere versteckte Fächer.",
+                "subtitle": "Entwaffnet und gefährlich",
+                "text": "Dauerhaft. Kann nur beim Deckbau erworben werden. Sobald du Künstliche Hand erwirbst, erleidest du 2 körperliche Trauma.\nDu hast 3 zusätzliche Handslots, die nur für <t>Gegenstand</t>-Vorteilskarten verwendet werden können, die genau 1 Handslot benötigen.",
+                "traits": "Gegenstand. Prothese."
+            }
+        },
+        "2edf73d2-88e1-4d29-8e39-695d1dbc991f": {
+            "name": "Mein Glück selbst gestalten",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Lest das und heult euch die Augen aus!“",
+                "text": "Bevor die Chaosmarker für diese Probe abgehandelt werden, kann der ausführende Ermittler einen enthüllten Chaosmarker in den Chaosbeutel zurücklegen und zwei weitere Chaosmarker enthüllen. Ist diese Probe erfolgreich, erhält der ausführende Ermittler 2 Ressourcen.",
+                "traits": "Glücksfall. Schachzug."
+            }
+        },
+        "3132710c-f541-4999-8ace-b68dd97ce3a7": {
+            "name": "Visuelle Berechnung",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Alles, was du brauchst, ist eine andere Perspektive.",
+                "text": "<b>Ermitteln.</b> Wähle den verbundenen Ort mit den meisten Hinweisen und füge den Schleierwert des gewählten Ortes zum Schleierwert deines Ortes für diese Probe hinzu. Falls die Probe gelingt, entdecke einen zusätzlichen Hinweis von einem verbundenen Ort.",
+                "traits": "Erkenntnis"
+            }
+        },
+        "3407777e-4d5b-473c-bc24-3289354c7c56": {
+            "name": "Holzkohleschmiermittel",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Ein mit Schießpulver gefüllter Handschuh kann ein mächtiges Werkzeug sein ... in den richtigen Händen.“",
+                "text": "<reaction> Wenn du eine Kampf-Aktion mit einer <t>Nahkampf</t>-Vorteilskarte, die du kontrollierst, initiierst, erschöpfe <name>: Dieser Angriff fügt +1 Schaden zu. ",
+                "traits": "Gegenstand. Werkzeug."
+            }
+        },
+        "39d3f679-414a-4a65-acce-3c3c8aebca2d": {
+            "front": {
+                "subtitle": "Ätherischer Bildsucher",
+                "text": "Nur für das Deck von Mayu Tachibana.\nDu bekommst +1 <willpower>. Anwendungen (4 Ladungen.)\n<action>: <b>Entkommen.</b> Füge deinen <willpower>-Wert deinem Fertigkeitswert für diese Probe hinzu. Falls die Probe um 2 oder mehr gelingt, darfst du 1 Ladung ausgeben, um dem entkommenen Gegner 1 Schaden zuzufügen.",
+                "traits": "Gegenstand. Werkzeug. Relikt. Okkult."
+            }
+        },
+        "3a29ffc9-10ae-4722-89aa-4ccd89fc46bc": {
+            "name": "Nichts anderes zählt",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Wir sind am Leben ... und wir sind zusammen.“",
+                "text": "Falls die Probe erfolgreich ist, kannst du <name> der Hand eines anderen Ermittlers an deinem Ort hinzufügen, anstatt es abzulegen.",
+                "traits": "Angeboren."
+            }
+        },
+        "3a692339-69a3-4842-a2d6-2ae758c5fe4f": {
+            "name": "Gnade der Götter",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Wenn sie deine Gebete nicht erhören ... warum betest du sie dann an?“",
+                "text": "Nachdem die Fertigkeitsprobe endet, füge dem Chaosbeutel 2<blessing>-Marker hinzu. Falls die Probe misslingt, füge dem Chaosbeutel auch 2<curse>-Marker hinzu.",
+                "traits": "Glücksfall."
+            }
+        },
+        "3f1f2fd8-4c94-4707-bea9-ca76cb2b79b5": {
+            "name": "Das Licht begraben",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Wer nie liebt, überlässt sich nicht dem Zufall.",
+                "text": "Schnell. Spiele diese Karte nur in deinem Zug.\nAls zusätzliche Kosten, um <name> zu spielen, lege eine Nicht-Schwäche-Vorteilskarte, die mindestens 1 Verbündeter-Slot benötigt, von deiner Hand oder aus deiner Spielzone, ab.\nErhalte X Ressourcen, wobei X die Kosten der abgelegten Vorteilskarte sind.",
+                "traits": "Geist."
+            }
+        },
+        "3f507114-4842-46a3-abe2-7500b94a2513": {
+            "name": "Ketzerei des Eremiten",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Wir alle werfen unseren Schatten.“",
+                "text": "Als zusätzliche Kosten, um Ketzerei des Eremiten zu spielen, nimm 1 direkten Schaden.\n<for> Nachdem dir eine Fertigkeitsprobe gelingt: Füge dem Chaosbeutel 1<blessing>- und 1<curse>-Marker hinzu.\nFalls sich mindestens 4<blessing>- oder 4<curse>-Marker im Chaosbeutel befinden, bekommst du +1<intellect>, solange du ermittelst.",
+                "traits": "Brandzeichen."
+            }
+        },
+        "40657e44-efbc-4cf0-a1a8-df46a91ce2ce": {
+            "enumerated": "ignored"
+        },
+        "4172b6a8-367d-49d2-82fd-b6b8117953c0": {
+            "name": "Grund zum Glauben",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Manche Dinge lassen sich nicht rational erklären.",
+                "text": "<reaction> Nachdem du mindestens 1 <blessing>- oder <elder_sign>-Marker während einer erfolgreichen Ermittlung abgehandelt hast, erschöpfe <name>: Entdecke einen zusätzlichen Hinweis an deinem Ort.",
+                "traits": "Paradox. Gesegnet."
+            }
+        },
+        "449fc1c7-54c2-4239-ac62-2f3e26a3acac": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "Wer Frieden will, muss sich auf den Krieg vorbereiten.",
+                "text": "Parabellum wird in der Unterhaltsphase nicht spielbereit gemacht.\n<reaction> Nachdem eine Fertigkeitsprobe in einer Kampf-Aktion während deines Zuges misslungen ist, erschöpfe Parabellum: Du darfst eine zusätzliche Aktion in diesem Zug nehmen, die nur dazu genutzt werden kann zu kämpfen oder einen Gegner in einen Kampf zu verwickeln. \n<action>: Mache Parabellum spielbereit.",
+                "traits": "Ritual. Geist."
+            }
+        },
+        "451be2ae-900a-440d-890b-d409847f4d0a": {
+            "enumerated": "ignored"
+        },
+        "4b161ec2-9d28-4e63-a825-6a5c2de80f91": {
+            "front": {
+                "flavor_text": "„Ich muss meine heilige Pflicht erfüllen ... koste es, was es wolle.“",
+                "subtitle": "Die Priesterin",
+                "text": "<reaction>: Nachdem du mindestens 1<blessing>-Marker während einer erfolgreichen Fertigkeitsprobe abgehandelt hast: Ziehe 1 Karte.\n<elder_sign>-Effekt: +1. Du darfst den Chaosbeutel nach einem <curse>-Marker durchsuchen und ihn in den Markervorrat zurück-<br>legen.",
+                "traits": "Glaubender. Verflucht."
+            },
+            "back": {
+                "entries": [
+                    [
+                        "<b>Deckgröße:</b>",
+                        "30"
+                    ],
+                    [
+                        "<b>Secondary Class Choice:</b>",
+                        ""
+                    ],
+                    [
+                        "<b>Deckbau-Optionen:</b>",
+                        "Wächterkarten (<guardian>) Stufe 0-5, Mystikerkarten (<mystic>) Stufe 0-1, <t>Gesegnet</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5."
+                    ],
+                    [
+                        "<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße):",
+                        "Apotheose, Die Nachfolge, 1 zufällige Grundschwäche."
+                    ],
+                    [
+                        "<b>Zusätzliche Einschränkungen:</b>",
+                        "Keine <t>Waffe</t>-Karten."
+                    ]
+                ],
+                "flavor_text": "Yuki wurde von Geburt an darauf vorbereitet, die Rolle der Schreinmaid ihres Dorfes zu übernehmen, und durchlitt als junges Mädchen alle möglichen Formen strapaziösen „Trainings“, um ihrer höchsten Berufung zu folgen. Leider beinhaltete der letzte Ritus zur „Reinigung“ ihrer Seele ein geheimnisvolles Ritual, das außer Kontrolle geriet und Yuki mit einer Art traumabedingter Amnesie zurückließ. In jener schicksalhaften Nacht floh Yuki panisch aus dem Dorf und schaffte es, sich nach Arkham durchzuschlagen, wo sie schließlich ein Leben im Dienst der Armen und Entrechteten der Stadt aufbaute. Ihr gütiges und geduldiges Wesen zieht die Gequälten wie ein Magnet an, und während ihre guten Taten mehr werden, kehren auch die Erinnerungen an das, was sie zurückgelassen hat, allmählich zurück ...",
+                "illustration_pan_x": 32.0,
+                "illustration_pan_y": 40.0,
+                "illustration_scale": 0.441,
+                "subtitle": "Die Priesterin",
+                "text": "<b>Deckgröße:</b> 30\n<b>Deckbau-Optionen:</b> Wächterkarten (<guardian>) Stufe 0-5, Mystikerkarten (<mystic>) Stufe 0-1, <t>Gesegnet</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Apotheose, Die Nachfolge, 1 zufällige Grundschwäche.\n<b>Zusätzliche Einschränkungen:</b> Keine <t>Waffe</t>-Karten."
+            }
+        },
+        "4c39dcd1-ccb4-4a78-ac7d-bcec18cf0e7f": {
+            "name": "Opfer der Schlange",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Es gibt niemanden wie mich. Nicht mehr.“",
+                "text": "Als zusätzliche Kosten, um Opfer der Schlange zu spielen, nimm 1 direkten Schaden.\n<for> Falls Opfer der Schlange spielbereit ist, wenn du einen Gegner besiegst: Nimm 1 Schaden oder erschöpfe Opfer der Schlange.\nFalls Opfer der Schlange spielbereit ist, musst du deinen <agility>-Wert, anstatt deines <combat>-Wert zum Kämpfen verwenden.",
+                "traits": "Brandzeichen."
+            }
+        },
+        "4d44f2f6-9abc-4c1a-8006-bbe5c3ba695f": {
+            "name": "Vorausschauender Fokus",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Es ist keine Paranoia,<br> wenn sie es wirklich auf dich abgesehen haben.",
+                "text": "Schnell. Spiele diese Karte nur in deinem Zug.\nSieh dir die obersten 1<per_large> Karten vom Begegnungsdeck an. Falls unter den Karten Gegner sind, erhältst du eine zusätzliche Aktion.",
+                "traits": "Erkenntnis. Geist. "
+            }
+        },
+        "508c4fa5-ba0c-4062-8782-c8eb4c73c232": {
+            "name": "Rücksichtsloses Handeln",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Der größte Krieger muss den zweitgrößten Krieger niemals fürchten; er muss lediglich den Anfänger fürchten, der noch nie zuvor eine Waffe in der Hand gehalten hat.“",
+                "text": "Max. 1 <t>Haltung</t> pro Ermittler. \n<free> Bevor du während einer Kampf-Aktion Chaosmarker enthüllst, nimm 1 Schaden und erschöpfe <name>: Dieser Angriff fügt +1 Schaden zu.",
+                "traits": "Haltung."
+            }
+        },
+        "5140d76b-e248-4141-abb9-a4fe50f430c2": {
+            "name": "„Banzai“ Stiletto",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Was sagen wir den Steuereintreibern, Jungs? Heute nicht!“",
+                "subtitle": "Gewiefte Schmugglerin",
+                "text": "Du bekommst +1 <combat>.\n<reaction> Nachdem du einen Gegner besiegt hast, erschöpfe \"Banzai\" Stiletto: Erhalte 1 Ressource.",
+                "traits": "Verbündeter. Segler. Krimineller."
+            }
+        },
+        "580377bd-7222-4c67-8f6b-3f7473ea8de8": {
+            "name": "Die Obsidian-Mannigfaltigkeit",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Die Oberfläche des Würfels windet sich, während er darum ringt, die unendlichen Möglichkeiten in sich zu halten.",
+                "subtitle": "Nicht-Euklidische Verbindung",
+                "text": "<i>Max. ein Mal pro Deck.</i> \n<free> Lege Die Obsidian-Mannigfaltigkeit ab: Durchsuche dein Deck nach einer Vorteilskarte, die mindestens 1 Handslot benötigt und ziehe sie. Du darfst diese Vorteilskarte sofort spielen und ihre Kosten dabei um 3 senken. Mische dein Deck.",
+                "traits": "Gegenstand. Relikt. Okkult."
+            }
+        },
+        "582d8abc-3cac-469e-ac97-abd88a61ae7c": {
+            "name": "Grenzbruch",
+            "front": {
+                "flavor_text": "Viele Seelen, die unsere Welt verlassen haben, würden alles dafür tun, um dorthin zurückzukehren.",
+                "subtitle": "Der zerrissene Schleier",
+                "text": "<rev> Bringe Grenzbruch mit 1 Verderben ins Spiel.\n<action>: Falls kein Verderben auf Grenzbruch liegt: Lege es ab.\n<action>: Führe eine <willpower>-Probe (5) durch. Falls die Probe gelingt, entferne 1 Verderben von Grenzbruch.",
+                "traits": "Patzer. Omen."
+            }
+        },
+        "5858396b-6d8a-4f49-a101-b8771761b11c": {
+            "name": "Die Nachfolge",
+            "front": {
+                "flavor_text": "Viele, die die „Ausbildung“ zur Schreinmaid durchlaufen, können nicht darüber sprechen.",
+                "subtitle": "Jene Augustnacht",
+                "text": "<rev> Bringe Die Nachfolge ins Spiel und versiegle alle <blessing>-Marker im Chaosbeutel darauf.\n<for> Sobald ein <blessing>-Marker dem Chaosbeutel hinzugefügt werden würde: Versiegle den Marker auf dieser Karte und füge dem Chaosbeutel stattdessen einen <curse>-Marker hinzu.\n<action>: Führe eine <willpower>-Probe (4) durch. Falls die Probe erfolgreich ist, setze alle versiegelten Marker frei und lege Die Nachfolge ab.",
+                "traits": "Fluch."
+            }
+        },
+        "5ae62cde-5ce8-458f-b0c2-e72e36464df5": {
+            "name": "Ganz oder gar nicht",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Es stehen viele Entscheidungen bevor. Keine davon wird einfach sein.",
+                "subtitle": "<size 50>Verdammt, wenn du es nicht machst",
+                "text": "Dauerhaft. Max. 1 <name> pro Deck. Kann nur beim Deckbau erworben werden.\nDu darfst Nicht-Schwäche-Karten nicht durch den Mulligan von deiner Starthand entfernen. \nDu beginnst jedes Spiel mit 2 zusätzlichen Karten auf deiner Hand.",
+                "traits": "Zustand."
+            }
+        },
+        "5e2f2b4c-ab89-477b-81cb-f444e86f0a16": {
+            "name": "Schicksal des Phönix",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Ob du Asche bleibst oder zum Phönix wirst, liegt ganz bei dir.",
+                "text": "Als zusätzliche Kosten, um Schicksal des Phönix zu spielen, nimm 1 direkten Schaden.\n<for> Nachdem ein Gegner an deinem Ort Schaden nimmt: Erschöpfe Schicksal des Phönix.\nFalls Schicksal des Phönix spielbereit ist und ein Gegner an deinem oder einem verbundenen Ort ist, erhälst du +1 <intellect>, solange du ermittelst.",
+                "traits": "Brandzeichen."
+            }
+        },
+        "616768bf-0449-426e-9ca8-bce05838c9f4": {
+            "name": "Zügiges Zücken",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Wenn du blinzelst, verpasst du es.",
+                "text": "Schnell. Spiele diese Karte in einem beliebigen <free>-Fenster.\nMache eine Nicht-Schwäche-Vorteilskarte von einem Ermittler an deinem Ort spielbereit. Schicke <name> ins Exil.",
+                "traits": "Taktik."
+            }
+        },
+        "61dde81d-a4eb-48b3-b071-0aad0e696c7d": {
+            "name": "Koordinierte Infiltration",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Sie werden uns niemals kommen sehen.“",
+                "text": "Echo 1 <i>(bis zum Ende der Runde kann jeder Ermittler <name> aus dem Ablagestapel des Besitzers einmal spielen.) </i>\nWähle einen verbundenen Ort. Jeder Ermittler darf 1 Ressource bezahlen, um sich einmal in Richtung des gewählten Ortes zu bewegen.",
+                "traits": "Taktik. Tandem."
+            }
+        },
+        "629f7359-563e-4814-b4ec-7d4d1a8fc7e7": {
+            "name": "Schuldgefühle des Überlebenden",
+            "front": {
+                "flavor_text": "Er konnte niemanden retten. Er kann nicht einmal sich selbst retten.",
+                "text": "<rev> Bringe <name> in deiner Bedrohungszone ins Spiel.\n<for> Wenn dir zum ersten Mal in jeder Runde eine Fertigkeitsprobe gelingt: Nimm 1 direkten Horror. \n<action><action>: Lege <name> ab. Du kannst diese Fähigkeit nur aktivieren, falls du eine <t>Verbündeter</t>-Vorteilskarte kontrollierst.",
+                "traits": "Wahnsinn."
+            }
+        },
+        "62acfd78-89d9-4d07-ab43-a3008f07a20f": {
+            "name": "Iscariots Apokryphen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Selbst die großartigste Geschichte, die je erzählt wurde, hat zwei Seiten.",
+                "illustrator": "Illus. Unbekannt",
+                "subtitle": "Das verlorene Evangelium",
+                "text": "<action>: Falls Iscariots Apokryphen spielbereit ist: <b>Ermitteln.</b> Falls diese Ermittlung erfolgreich ist und dabei ein <blessing>- oder <elder_sign>-Marker abgehandelt wurde, entdecke 1 zusätzlichen Hinweis an deinem Ort. Als zusätzliche Kosten, um diese Fähigkeit zu initiieren, darfst du Iscariots Apokryphen erschöpfen, um dem Chaosbeutel einen <blessing>-Marker hinzuzufügen.",
+                "traits": "Gegenstand. Buch. Gesegnet. "
+            }
+        },
+        "6671b389-0d16-4ab8-b5bf-31fceedeb12b": {
+            "name": "Schwefel-Weihrauchfass",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Es soll uns daran erinnern, dass wir immer gefährlich nahe an etwas sind, das besser unbekannt bleiben sollte.“",
+                "text": "Max. 1 pro Ermittler.\nDu bekommst +1 <willpower>. \n<reaction> Nachdem <name> ins Spiel gekommen ist: Füge dem Chaosbeutel bis zu 2<blessing>-Marker hinzu.",
+                "traits": "Gegenstand. Glücksbringer. Gesegnet. "
+            }
+        },
+        "6a932fd2-287a-4987-ba8b-0ddf26ecc81d": {
+            "name": "Dogma des Drachen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Dieses schmerzhafte Brandzeichen macht es unmöglich, deine Gelübde zu vergessen.",
+                "subtitle": "Eine bleibende Erinnerung",
+                "text": "Als zusätzliche Kosten, um Dogma des Drachen zu spielen, nimm 1 direkten Schaden. \n<for> Nachdem du einem Gegner entkommen bist: Falls Dogma des Drachen spielbereit ist, erschöpfe es.\nFalls Dogma des Drachen spielbereit ist, bekommst du +1 <combat>.",
+                "traits": "Brandzeichen."
+            }
+        },
+        "6bd84c4a-85f0-434b-9f5b-f927bb677a96": {
+            "name": "Das unendliche Okulus",
+            "front": {
+                "flavor_text": "Unter dem durchdringenden Blick der Maske werden alle Geheimnisse offenbart.",
+                "subtitle": "Unzählige Wahrheiten",
+                "text": "Nur für das Deck von Makoto Miyazaki.\nMax. 1 <t>Kopfbedeckung</t> pro Ermittler.\nDu bekommst +1 <intellect> für jeden Gegner an deinem Ort.\n<reaction> Sobald die Ermittlerphase beginnt, falls mindestens ein Gegner an deinem Ort ist: Erhalte 1 Ressource.",
+                "traits": "Gegenstand. Kopfbedeckung. Relikt. Okkult."
+            }
+        },
+        "6e7ac194-feec-4700-87d4-7d79b53a82a6": {
+            "name": "Selektive Erinnerung",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Die beste Verteidigung, über die der Verstand verfügt, besteht darin, einfach zu vergessen, sich zu erinnern.",
+                "subtitle": "Bevor ich vergesse",
+                "text": "Dauerhaft. Außerordentlich. \n<reaction> Bevor du deine Starthand ziehst: Durchsuche dein Deck nach bis zu 5 Nicht-Schwäche-Karten und lege sie ab. Mische dein Deck.",
+                "traits": "Zustand."
+            }
+        },
+        "708d3c69-2d92-4461-91a3-260102ba6919": {
+            "name": "Zum Tode verurteilt",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Einen ahnungslosen Gegner anzugreifen ist nur dann unehrenhaft, wenn man dafür nicht bezahlt wird.",
+                "text": "Schnell. Spiele diese Karte nur, wenn ein Nicht-<t>Elite</t>-Gegner ins Spiel kommt. Hänge <name> an diesen Gegner an. Max. 1 pro Gegner.\nDieser Gegner erhält –1 Kampf. \n<reaction> Nachdem du diesen Gegner besiegt hast: Erhalte 2 Ressourcen.",
+                "traits": "Aufgabe. Illegal."
+            }
+        },
+        "714cec12-9925-4486-8f55-8f7f7ffaca0c": {
+            "name": "Dem Ruin den Rücken kehren",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Die Zeit heilt alle Wunden. Sie wird aber noch viele weitere verursachen.",
+                "text": "Schnell. Spiele diese Karte, nachdem die Fertigkeitsprobe eines Ermittlers misslingt. \nDer ausführende Ermittler darf bis zu X Karten ziehen, wobei X die Zahl ist, um die die Probe misslungen ist."
+            }
+        },
+        "725b6e3a-bd05-4599-bdfa-8bfc1ee03342": {
+            "name": "Autopsie vor Ort",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Ich brauche nur ein scharfes Messer und etwas Riechsalz ...“",
+                "text": "Schnell. Spiele diese Karte, nachdem ein Gegner an deinem Ort besiegt wurde.\n<b>Ermitteln.</b> Du erhältst +X <intellect> für diese Ermittlung. Falls die Probe gelingt, darfst du bis zu X zusätzliche Hinweise an deinem Ort entdecken. X ist der Horror-Wert des besiegten Gegners. ",
+                "traits": "Erkenntnis. Wissenschaft."
+            }
+        },
+        "72c854fc-e31b-415f-bcd8-0f8c7ac0d6d4": {
+            "name": "Siderisches Schisma",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Wie oben, so unten.",
+                "illustrator": "Illus. Unbekannt",
+                "subtitle": "Den Sternen trotzen",
+                "text": "Dauerhaft. \n<reaction> Sobald das Spiel beginnt: Enthülle Marker aus dem Chaosbeutel, bis du einen <skull>-, <cultist>-, <tablet>-, oder <elder_thing>-Marker enthüllst. Du darfst diesen Marker hier versiegeln.",
+                "traits": "Glücksfall."
+            }
+        },
+        "75dfcb27-2c9d-4900-bd30-319182e1e3a9": {
+            "name": "Den Weg erhellen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Vorsicht ist ein Luxus, den du dir einfach nicht leisten kannst.",
+                "illustrator": "Illus. Unbekannt",
+                "text": "Schnell. Spiele diese Karte sobald die Ermittler-<br>phase beginnt.\nBis zum Ende der Runde können andere Ermittler Karten zu Proben beitragen, die du durchführst, als wenn diese an deinem Ort wären. Karten, die so von anderen Ermittlern beigetragen werden, erhalten <wild>.",
+                "traits": "Geist. Mutig."
+            }
+        },
+        "76a8cc35-40be-45a3-bc91-c6501d165644": {
+            "name": "Seilpuppe",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Wara ningyō werden in einer Reihe von Ritualen verwendet, meist in Verbindung mit einem Gegenstand, der von der Person stammt, gegen die sich der Fluch richtet, beispielsweise einer Haarsträhne.",
+                "text": "<reaction> Nachdem ein Gegner ins Spiel kommt, erschöpfe <name>: Versiegle 1<curse>-Marker aus dem Chaosbeutel auf diesem Gegner.\n<action>: Wähle einen Gegner mit einem auf ihm versiegelten <curse>-Marker: <b>Verhandlung.</b> Füge diesem Gegner 1 Schaden zu. Falls dieser Effekt einen Gegner besiegt, darfst du einen versiegelten <curse>-Marker von dem Gegner in den Markervorrat zurücklegen.",
+                "traits": "Gegenstand. Okkult. Verflucht."
+            }
+        },
+        "78839405-6dc5-4f69-9b3f-951d850977a6": {
+            "name": "Dem Wahnsinn hingeben",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Wenn du sie nicht besiegen kannst, f'taghn.",
+                "text": "Schnell. Spiele diese Karte nur während deines Zuges.\nNimm X Horror (bis zu einem Maximum von 3). Bis zum Ende deines Zuges erhältst du +X auf alle Fertigkeitswerte.",
+                "traits": "Schachzug. Okkult."
+            }
+        },
+        "7c1f330b-4041-4bda-a1ad-569e26ed29de": {
+            "name": "Lebende Erinnerung",
+            "front": {
+                "flavor_text": "„Nichts ist wirklich verloren, solange es nicht vergessen ist.“",
+                "subtitle": "Komplette Erinnerung",
+                "text": "Nur für das Deck von Akira Arisato.\nDu darfst die oberste Fertigkeitskarte in deinem Ablagestapel zu deiner Probe beitragen, als ob sie in deiner Hand wäre. Falls die Karte am Ende der Probe abgelegt werden würde, lege sie stattdessen unter dein Deck. <i>(Max. ein Mal pro Zug.)</i>",
+                "traits": "Talent. Okkult."
+            }
+        },
+        "7cc5dd71-8417-4b19-b0cd-42cee41c71e8": {
+            "name": "Grundprinzipien",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Der Tod ist für jeden unvermeidlich.",
+                "text": "Schnell. Spiele diese Karte, nachdem deinem Ermittler Schaden zugewiesen wurde.\nEntdecke 1 Hinweis an deinem Ort.",
+                "traits": "Erkenntnis."
+            }
+        },
+        "7cce1b3c-44a8-43d2-82d0-f6a9c0bf65dc": {
+            "name": "Durch dick und dünn",
+            "amount": 1,
+            "front": {
+                "subtitle": "Wenn es dir so viel bedeutet",
+                "text": "Dauerhaft.\nDie zusätzlichen Einschränkungen für den Deckbau deines Ermittlers erhalten: „Nur 1 Vorteilskarte, die einen Verbündeter-Slot benötigt.“ \n<reaction> Bevor du deine Starthand ziehst oder sobald dein Deck leer ist: Durchsuche dein Deck und deinen Ablagestapel nach einer Vorteilskarte, die einen Verbündeter-Slot benötigt und hänge die Karte an Durch dick und dünn an.\nKarten, die an Durch dick und dünn angehängt sind, können gespielt werden, als wenn sie in deiner Hand wären.",
+                "traits": "Bündnis."
+            }
+        },
+        "7fcc44e2-f4d5-4e3d-a718-ee35be18dcf9": {
+            "name": "Martyrium",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Du hast immer noch etwas, was du verlieren kannst.",
+                "text": "Schnell. Spiele diese Karte nur, wenn einem anderen Ermittler Schaden und/oder Horror zugefügt werden würde, der diesen besiegen würde. Du nimmst diesen Schaden und/oder Horror stattdessen. Für jeden Punkt an Schaden und/oder Horror, der so genommen wurde, wird dem Chaosbeutel 1<blessing>-Marker hinzugefügt. Du wirst besiegt.",
+                "traits": "Taktik. Gesegnet."
+            }
+        },
+        "85bd2459-a888-4022-b30e-968d5b53a243": {
+            "name": "Methodik hinter dem Wahnsinn",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Nein, ich weiß nicht, was ich da tue ...<br>Genau deshalb wird es ja klappen.“",
+                "text": "Schnell. Anwendungen (2 Geheimnisse).\n<reaction> Nachdem du deinem Ermittler eine beliebige Menge an Horror zugewiesen hast: Platziere entsprechend viele Geheimnisse auf <name>.\n<free> Gib X Geheimnisse aus und erschöpfe <name>: Du erhältst +X für diese Fertigkeitsprobe."
+            }
+        },
+        "86bf7a8a-a3aa-4228-a781-7094bc54d334": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "Lokale Legenden erzählen von einem Jagdhund, der so treu war, dass er die Rolle seines verstorbenen Herrn als Beschützer der Schreine von Minakami übernahm.",
+                "subtitle": "Wächter aller Schreine",
+                "text": "<reaction> Nachdem ein Gegner an deinem Ort besiegt wurde, erschöpfe Koromaru: Heile 1 Horror von einem Ermittler an deinem Ort.",
+                "traits": "Verbündeter. Kreatur. Wächter."
+            }
+        },
+        "888afb4f-5e1d-43d5-9beb-49eae8ebf81d": {
+            "enumerated": "ignored"
+        },
+        "8b9320d9-a2c4-4a75-9203-d1bdb9875a05": {
+            "name": "Hermetischer Abakus",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Dieses esoterische Gerät wird als spezieller „Rechner“ zur Vorhersage zukünftiger Ereignisse eingesetzt; seine genaue Funktionsweise ist jedoch nur wenigen Auserwählten bekannt.",
+                "text": "<reaction> Nachdem der letzte Hinweis an deinem Ort entdeckt wurde, erschöpfe <name>: Sieh dir die obersten X Karten des Begegnungsdecks an, wobei X der Schleierwert des Ortes ist. \n<action>: Falls <name> spielbereit ist: <b>Ermitteln.</b> Füge deinen <willpower>-Wert dem Fertigkeitswert für diese Ermittlung hinzu. Falls die Probe misslingt, erschöpfe <name>.",
+                "traits": "Gegenstand. Werkzeug. Okkult. "
+            }
+        },
+        "92ee06dc-841f-4dee-b070-7ba1c2f9f00e": {
+            "name": "Verstecktes Potential",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Es gibt keine Grenzen. Alles ist erlaubt.“",
+                "text": "Als zusätzliche Kosten, um <name> zu spielen, lege 2 Nicht-Schwäche-Karten von deiner Hand oder aus deiner Spielzone ab.\nZiehe 3 Karten. Diese Aktion löst keine Gelegenheitsangriffe aus.",
+                "traits": "Geist."
+            }
+        },
+        "93a8417b-4196-4ef8-bdcf-74420dd9d04e": {
+            "enumerated": "ignored"
+        },
+        "943990cd-fd44-42bf-a829-bb99b6a8bc40": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "Nicht jeder, der umherirrt, ist verloren.",
+                "subtitle": "Nomadischer Impuls",
+                "text": "Dauerhaft. \n<reaction> Sobald dein Zug endet, falls dein aktueller Ort nicht der gleiche ist, an dem du deinen Zug gestartet hast: Ziehe 1 Karte.",
+                "traits": "Zustand."
+            }
+        },
+        "94cb0ff4-db27-400f-9b2b-4287597f3246": {
+            "name": "Ganz oder gar nicht",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Es stehen viele Entscheidungen bevor. Keine davon wird einfach sein.",
+                "subtitle": "Verdammt, wenn du es machst",
+                "text": "Dauerhaft. Max. 1 <name> pro Deck. Kann nur beim Deckbau erworben werden.\n<reaction> Nachdem du deinen Mulligan genommen hast: Nimm einen zusätzlichen Mulligan für bis zu 2 Karten.\nDu beginnst jedes Spiel mit 2 Ressourcen weniger.",
+                "traits": "Zustand."
+            }
+        },
+        "9a373a8a-7a1c-4dfa-9936-364320e93d08": {
+            "front": {
+                "flavor_text": "„Auch wenn ich vielleicht aus dem Schatten zuschlage, glaube nicht, dass mir der Mut fehlt, mich ins Licht zu stellen.“",
+                "subtitle": "Der Shinobi",
+                "text": "<free>: Füge einem Gegner an deinem Ort, der nicht mit dir in einen Kampf verwickelt ist, 1 Schaden zu. <i>(Max. ein Mal pro Runde)</i>\n<elder_sign>-Effekt: +2. Du darfst 1 Nicht-<t>Elite</t>-Gegner an deinem Ort automatisch entkommen.",
+                "traits": "Jäger. Syndikat."
+            },
+            "back": {
+                "entries": [
+                    [
+                        "<b>Deckgröße:</b>",
+                        "30"
+                    ],
+                    [
+                        "<b>Secondary Class Choice:</b>",
+                        ""
+                    ],
+                    [
+                        "<b>Deckbau-Optionen:</b>",
+                        "Schurkenkarten (<rogue>) Stufe 0-5, Wächterkarten (<guardian>) Stufe 0-1, <t>Taktik</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5."
+                    ],
+                    [
+                        "<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße):",
+                        "Nabiki Nagata, Schuldgefühle des Überlebenden, 1 zufällige Grundschwäche."
+                    ],
+                    [
+                        "<b>Zusätzliche Einschränkungen:</b>",
+                        "Keine <t>Feuerwaffe</t>-Vorteilskarten."
+                    ]
+                ],
+                "flavor_text": "Als einziges überlebendes Mitglied eines uralten Ordens geheimer Assasinen, der nach einer gescheiterten „feindlichen Übernahme“ durch das Syndikat fast vollständig ausgelöscht wurde, stand Hideki vor der Wahl zwischen einem langsamen und qualvollen Tod und einem Leben in Leibeigenschaft gegenüber seinen neuen kriminellen Vorgesetzten. Auch wenn er die Aufträge, die ihm das Syndikat üblicherweise erteilt, als seiner Ehre und seinem Talent nicht würdig erachtet, hat sich Arkham als wertvolles Trainingsgelände erwiesen, um sein Handwerk weiter zu verfeinern. Hideki sieht seine neuen Auftraggeber inzwischen nur noch als Mittel zum Erreichen eines ganz bestimmten Ziels; während er sich einen Ruf als rücksichtsloser und effizienter Kämpfer aufbaut, rückt sein Clan der Rückkehr zu seinem früheren Ruhm immer näher.",
+                "illustration_pan_x": 37.0,
+                "illustration_pan_y": -35.0,
+                "text": "<b>Deckgröße:</b> 30\n<b>Deckbau-Optionen:</b> Schurkenkarten (<rogue>) Stufe 0-5, Wächterkarten (<guardian>) Stufe 0-1, <t>Taktik</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Nabiki Nagata, Schuldgefühle des Überlebenden, 1 zufällige Grundschwäche.\n<b>Zusätzliche Einschränkungen:</b> Keine <t>Feuerwaffe</t>-Vorteilskarten."
+            }
+        },
+        "9b13cd9e-e6f9-4c4b-a04b-84916d8ebfcb": {
+            "name": "Fesselnde Séance",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Ein Geheimnis mit ins Grab zu nehmen, reicht heutzutage einfach nicht mehr aus.",
+                "text": "Anwendungen (3 Ladungen). \n<reaction> Sobald ein Gegner an deinem Ort besiegt wird, gib 1 Ladung von <name> aus: Entdecke 1 Hinweis an deinem Ort.",
+                "traits": "Zauber. Ritual."
+            }
+        },
+        "9c0caf3b-7a5b-484f-a15c-b8f7cc282e82": {
+            "name": "Aneignen und anpassen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Niemand weiß so gut wie die Gejagten, was es heißt, gut zu jagen.“",
+                "text": "<name> erhält für jeden Gegner am Ort des ausführenden Ermittlers und an benachbarten Orten ein <wild>.\nNicht-<t>Elite</t>-Gegner am Ort des Ermittlers verlieren Zurückschlagen und Alarmiert für  die Dauer der Fertigkeitsprobe.",
+                "traits": "Trainiert."
+            }
+        },
+        "9d8d40d0-911d-4fec-9e00-ebff01c3c2d4": {
+            "name": "Grenzen überschreiten",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Misserfolg ist ein hervorragender Lehrer.“",
+                "text": "Schnell. Spiele diese Karte nur in deinem Zug.\nDu erhältst eine zusätzliche Aktion in diesem Zug. Falls du 3 oder weniger verbliebene Ausdauer hast, entferne <name> aus dem Spiel. Ansonsten, schicke <name> ins Exil.",
+                "traits": "Geist. Verzweifelt."
+            }
+        },
+        "9f49320c-abfb-4040-9919-bda07d157682": {
+            "name": "Schreckliche Symmetrie",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Nichts geht jemals zu Ende.",
+                "text": "Schnell. Spiele diese Karte, sobald dein Zug beginnt.\nLege alle Nicht-Schwäche-Karten von deiner Hand ab. Bis zum Ende der Runde darfst du andere Ereigniskarten aus deinem Ablagestapel so ausspielen, als befänden sie sich in deiner Hand. Wenn du dies tust und sie abgelegt werden müssten, mische sie stattdessen in dein Deck.",
+                "traits": "Erkenntnis. Geist."
+            }
+        },
+        "a2b00555-4c7b-4753-b0b5-3ccb1a7ec0be": {
+            "name": "Abenddämmerung",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Ob am hellsten Tag oder in der dunkelsten Nacht.",
+                "subtitle": "Mondlichtmesser",
+                "text": "<for> Sobald Abenddämmerung ins Spiel kommt: Platziere 1 Verderben darauf.\n<action>: <b>Kampf.</b> Füge deinen <willpower>-Wert deinem Fertigkeitswert für diese Probe hinzu. Falls Abenddämmerung Verderben auf sich hat, fügt dieser Angriff +2 Schaden zu. Andernfalls fügt dieser Angriff +1 Schaden zu. Falls dieser Angriff einen Gegner mit Verderben auf sich besiegt, darfst du dieses auf Abenddämmerung platzieren.",
+                "traits": "Gegenstand. Relikt. Waffe."
+            }
+        },
+        "a4c0c44f-4694-4107-84b2-bad41fcf9f8e": {
+            "name": "Klagendes Katana",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Wer das Schwert wirklich meisterhaft beherrscht, wird niemals ohne Klinge dastehen.",
+                "text": "<action>: Falls <name> spielbereit ist: <b>Kampf.</b> Für diesen Angriff kannst du deinen <agility>-Wert anstatt deines <combat>-Wertes verwenden und du erhältst +1 auf deinen Fertigkeitswert. Falls die Probe um 2 oder mehr gelingt, fügt dieser Angriff +1 Schaden zu. Falls die Probe um 2 oder mehr misslingt, erschöpfe <name>.",
+                "traits": "Gegenstand. Waffe. Nahkampf."
+            }
+        },
+        "a714c1ad-75f0-4808-898f-613e490cd516": {
+            "name": "Symbolisches Enigma",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Der Verstand deines Feindes hüllt seine Geheimnisse in Symbole.“",
+                "text": "Ermittler an deinem Ort ziehen insgesamt X Karten <i>(du entscheidest, wie viele Karten jeder Ermittler zieht)</i>. X entspricht dem Schleierwert deines aktuellen Ortes.",
+                "traits": "Erkenntnis. Okkult."
+            }
+        },
+        "acb6f2e0-8dad-4454-a0a0-a068aa2e606a": {
+            "name": "Untiefen durchkämmen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Zeit und Gezeiten warten auf niemanden.",
+                "text": "Lege die obersten X Karten deines Decks ab, wobei X dem Schleierwert deines Ortes entspricht. Falls dabei Schwächen abgelegt werden, mische diese wieder in dein Deck. Wähle anschließend eine Karte aus den obersten X Karten deines Ablagestapels aus und nimm sie auf deine Hand.",
+                "traits": "Glücksfall."
+            }
+        },
+        "b023a06f-2ec7-48ab-87c1-07022f7a09d3": {
+            "name": "Fluchtseil",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Das wird schon gut gehen. Schau nur nicht nach unten.“",
+                "text": "<free> Falls du nicht mit einem Gegner in einen Kampf verwickelt bist, erschöpfe <name>: Wähle einen enthüllten benachbarten Ort und führe eine <agility>-Probe (X) durch, wobei X der Schleierwert des ausgewählten Orts ist. Falls die Probe gelingt, bewege dich zum ausgewählten Ort.",
+                "traits": "Gegenstand. Werkzeug."
+            }
+        },
+        "b2c4b5c6-4273-4c51-900f-bcfa14570049": {
+            "name": "Parasitärer Wirt",
+            "amount": 2,
+            "front": {
+                "subtitle": "Dunkler Passagier",
+                "text": "<action>: Falls Parasitärer Wirt spielbereit ist: <b>Kampf.</b> Du erhältst +2 <combat> für diesen Angriff. Falls die Probe erfolgreich ist, darfst du 1 Schaden nehmen, damit der Angriff +1 Schaden zufügt. Falls der Angriff einen Gegner besiegt, darfst du Parasitärer Wirt erschöpfen, um 1 Schaden von ihm zu heilen.\n<for> Sobald dein Zug endet: Falls du in dieser Runde nicht erfolgreich mit Parasitärer Wirt gekämpft hast, führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, fügt dir Parasitärer Wirt 1 Schaden zu.",
+                "traits": "Symbiont. Bündnis."
+            }
+        },
+        "b560e7b0-fddd-42d6-a791-c7b7c954b5cd": {
+            "name": "Geometrische Einheit",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Der Quellcode des Universums beschreibt ein rein geometrisches Operationssystem.“",
+                "subtitle": "Das letzte Theorem",
+                "text": "<reaction> Nachdem du erfolgreicht ermittelt hast, erschöpfe Geometrische Einheit: Entdecke einen Hinweis an einem enthüllten Ort mit einem geringeren Schleierwert als alle Orte von denen du in diesem Zug Hinweise entdeckt hast.",
+                "traits": "Weissagung. Okkult."
+            }
+        },
+        "b5b76592-8122-4f8a-a69f-f22f30ea4429": {
+            "name": "Geben und nehmen",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Komm schon! Lass es mich doch nur kurz mal halten ...“",
+                "text": "<free> Überlasse einem anderen Ermittler an deinem Ort <name> und erschöpfe <name>: Übernimm die Kontrolle über eine <t>Gegenstand</t>-Vorteilskarte, die von diesem Ermittler kontrolliert wird.",
+                "traits": "Gefallen."
+            }
+        },
+        "b60c03f5-1c2f-4dfd-a2cd-a4f6bda86794": {
+            "name": "Lieber spät als nie",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Sie hatten schon immer einen Hang zum Dramatischen ...“",
+                "text": "Echo 1 <i>(bis zum Ende der Runde kann jeder Ermittler <name> aus dem Ablagestapel des Besitzers einmal spielen.) </i>\nDurchsuche dein Deck nach einer <t>Verbündeter</t>-Vorteilskarte, lege sie beiseite, mische dein Deck, und lege die beiseitegelegte Karte oben auf dein Deck. Reduziere die Kosten von <name> um 1 pro Verderben im Spiel.",
+                "traits": "Taktik. Tandem."
+            }
+        },
+        "bb0f6eba-9550-4d2e-9fe1-e482c8449ae4": {
+            "name": "Mit dem Schwert leben",
+            "front": {
+                "flavor_text": "„Jeder kann sterben. Das Leben zu leben, das erfordert Mut.“",
+                "subtitle": "Der Kodex des Kriegers",
+                "text": "Nur für das Deck von Sakura Sanada.\nDu darfst in deinem Zug eine zusätzliche Aktion nehmen, die nur dazu verwendet werden kann, einen Gegner in einen Kampf zu verwickeln oder gegen ihn zu kämpfen.",
+                "traits": "Geist. Bündnis."
+            }
+        },
+        "bc0f6eb7-5e8e-4598-a0aa-39f1f5bfaf00": {
+            "name": "Nur ein Weg es rauszufinden",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Das Glück ist mit den Mutigen.",
+                "text": "Spiele diese Karte nur als deine erste Aktion.\nWähle einen noch nicht enthüllten Ort, der mit einem bereits enthüllten Ort verbunden ist, und bewege dich dorthin. Befindet sich an diesem Ort mindestens 1 Hinweis, führe eine Ermitteln-<br>Aktion aus. Falls die Fertigkeitsprobe misslingt, nimm 2 Horror.",
+                "traits": "Geist. Mutig."
+            }
+        },
+        "bd61dc6c-0577-443b-abfd-c9b78825f789": {
+            "name": "Komplette Übersicht",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Das ist kein Glücksspiel! Das ist einfach nur ... zählen.“",
+                "subtitle": "Mitzählen",
+                "text": "<for> Am Ende deines Zuges: Führe eine <intellect>-Probe (X) durch, wobei X die Anzahl der Marker ist, die auf <name> versiegelt sind. Falls die Probe misslingt, lege alle hier versiegelten Marker zurück in den Chaosbeutel.\n<reaction> Sobald ein Nicht-<auto_fail>-Chaosmarker zurück in den Chaosbeutel gelegt werden würde, falls es nicht von einer Karte entfernt wurde, erschöpfe <name>: Versiegle diesen Marker stattdessen hier.",
+                "traits": "Talent. Illegal."
+            }
+        },
+        "bd93f78d-6e18-49e6-b970-c6c4814d9ccb": {
+            "name": "Exorzismus",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Du gehörst nicht in diese Welt!“",
+                "text": "<action>: <b>Kampf.</b> Dieser Angriff verwendet <willpower> statt <combat>. Falls du während einer Fertigkeitsprobe einen <blessing>- oder <elder_sign>-Marker abhandelst oder falls dieser Angriff einen <t>Geist</t> oder <t>Yokai</t>-Gegner als Ziel hat, fügt er +1 Schaden zu. ",
+                "traits": "Zauber. Gesegnet."
+            }
+        },
+        "bd9954b9-1fdf-4645-a381-6af114856601": {
+            "name": "Jetzt oder nie",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Eine Niederlage ist keine Schande, solange der Geist ungebrochen bleibt.",
+                "text": "Max. 1 pro Fertigkeitsprobe beitragen.\n<name> erhält <wild> <wild>, falls dem ausführenden Ermittler in dieser Runde bereits mindestens eine Fertigkeitsprobe misslungen ist.",
+                "traits": "Angeboren."
+            }
+        },
+        "be2bc66f-ade3-4d65-9379-f6b15a5eb65d": {
+            "front": {
+                "flavor_text": "„Die Wahrheit wird dich befreien.“",
+                "subtitle": "Die Kurtisane",
+                "text": "Verringere die Schwierigkeit von Fertigkeitsproben während Verhandlungen um 1.\n<reaction> Nachdem ein Nicht-<t>Elite</t>-Gegner ins Spiel kommt: Löse dich von diesem Gegner, falls möglich. Der Gegner kann dich bis zum Ende der Runde nicht in einen Kampf verwickeln. <i>(Max. ein Mal pro Runde.)</i>\n<elder_sign>-Effekt: +X. X ist die Zahl der Gegner im Spiel.",
+                "traits": "Künstler. Salonlöwe."
+            },
+            "back": {
+                "entries": [
+                    [
+                        "<b>Deckgröße:</b>",
+                        "30"
+                    ],
+                    [
+                        "<b>Secondary Class Choice:</b>",
+                        ""
+                    ],
+                    [
+                        "<b>Deckbau-Optionen:</b>",
+                        "Sucherkarten (<seeker>) Stufe 0-5, Überlebenderkarten (<survivor>) Stufe 0-1, <t>Patron</t>-Karten Stufe 0-5, <t>Schachzug</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5."
+                    ],
+                    [
+                        "<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße):",
+                        "Das unendliche Okulus, Porzellan-Trugbild, 1 zufällige Grundschwäche."
+                    ],
+                    [
+                        "<b>Zusätzliche Einschränkungen:</b>",
+                        "Keine Nicht-<t>Patron</t>-Vorteilskarten, die einen Verbündeter-Slot benötigen."
+                    ]
+                ],
+                "flavor_text": "Makoto hat ein kleines Vermögen angehäuft, indem sie ihre Dienste als „Begleiterin“ an die zahlungskräftige Elite von Arkham vermietet. Obwohl ihre Fachkenntnisse in Massagetherapie und exotischen Musikinstrumenten beachtlich sind, wird sie bei weitem am meisten wegen ihrer Einsicht als Beraterin und einfühlsame Vertraute empfohlen. Doch ihre unheimliche Fähigkeit, in die Gedanken der Reichen und Mächtigen zu blicken und die wahren Wünsche ihrer Herzen zu erahnen, ist kein bloßer Salontrick; als ihre Großmutter starb, erbte Makoto eine Reihe von Familienerbstücken, darunter einen seltsamen Zierkopfschmuck. Als sie ihn zum ersten Mal aufsetzte, stellte Makoto fest, dass sie plötzlich in der Lage war, eine Ebene der Realität wahrzunehmen, die den meisten verborgen bleibt. So viele lange Nächte hat sie damit verbracht, in diesen Abgrund zu blicken, dass er nun ebenfalls begonnen hat, in sie zurückzublicken ...",
+                "illustration_pan_x": -54.0,
+                "illustration_pan_y": 47.0,
+                "illustration_scale": 1.056,
+                "text": "<b>Deckgröße:</b> 30\n<b>Deckbau-Optionen:</b> Sucherkarten (<seeker>) Stufe 0-5, Überlebenderkarten (<survivor>) Stufe 0-1, <t>Patron</t>-Karten Stufe 0-5, <t>Schachzug</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Das unendliche Okulus, Porzellan-Trugbild, 1 zufällige Grundschwäche.\n<b>Zusätzliche Einschränkungen:</b> Keine Nicht-<t>Patron</t>-Vorteilskarten, die einen Verbündeter-Slot benötigen."
+            }
+        },
+        "c0fd489e-316a-42d5-ba84-0f969c32af3b": {
+            "name": "Preis des Teufels",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Es machte mir ein Angebot, das ich nicht ablehnen konnte.“",
+                "text": "Als zusätzliche Kosten, um Preis des Teufels zu spielen, nimm 1 direkten Schaden. \n<for> Zu Beginn deines Zuges: Bezahle 1 Ressource oder erschöpfe Preis des Teufels.\nFalls Preis des Teufels spielbereit ist, darfst du den ersten Gelegenheitsangriff in der Runde ignorieren.",
+                "traits": "Brandzeichen."
+            }
+        },
+        "c1e0e8f0-3497-453c-b4fa-3c4b6fb385bd": {
+            "name": "Durch das Schwert sterben",
+            "front": {
+                "flavor_text": "Lieber der Tod als die Schande.",
+                "text": "<rev> Bringe <name> in deiner Bedrohungszone ins Spiel.\nGegner in deiner Bedrohungszone erhalten +1 Kampf und du fügst +1 Schaden zu, falls dir eine Fertigkeitsprobe gegen einen Gegner misslingt, der mit einem anderen Ermittler in einen Kampf verwickelt ist.\n<action>: Nimm 2 Schaden oder lege eine <t>Verbündeter</t>-Vorteilskarte von deiner Hand oder aus deiner Spielzone ab: Lege Durch das Schwert sterben ab.",
+                "traits": "Bündnis."
+            }
+        },
+        "c4130872-028f-46a7-9acc-67f61daf21ca": {
+            "name": "Spiegelbild",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Glaube nicht alles, was du siehst.",
+                "illustrator": "Illus. Unbekannt",
+                "text": "Schnell. Spiele diese Karte nur sobald dein Zug beginnt.\nEcho 1 <i>(bis zum Ende der Runde kann jeder Ermittler <name> aus dem Ablagestapel des Besitzers einmal spielen.)</i> \nBis zum Ende der Runde darfst du, wann immer du eine Basisaktion für Kampf, Entkommen oder Bewegen verwendest, diese Aktion ein weiteres Mal ausführen <i>(es sei denn, diese Aktion wurde durch diesen Effekt genommen)</i>.",
+                "traits": "Trick. Mutig. Tandem."
+            }
+        },
+        "c4afb4d5-31dc-4072-b26e-a60424540ef6": {
+            "front": {
+                "flavor_text": "„Du wirst nicht lange genug leben, um dich an meinen Namen zu erinnern.“",
+                "subtitle": "Die Wandernde",
+                "text": "<reaction> Sobald du eine <t>Geist</t>-Karte ausspielst: Verringere die Ressourcenkosten um 1 oder erhalte 1 Ressource.\n<elder_sign> Effekt: +1. Du kannst eine <t>Geist</t>-Karte aus deinem Ablagestapel zurück in dein Deck mischen.",
+                "traits": "Herumtreiber. Wanderer."
+            },
+            "back": {
+                "entries": [
+                    [
+                        "<b>Deckgröße:</b>",
+                        "30"
+                    ],
+                    [
+                        "<b>Secondary Class Choice:</b>",
+                        ""
+                    ],
+                    [
+                        "<b>Deckbau-Optionen:</b>",
+                        "Überlebenderkarten (<survivor>) Stufe 0-5, Schurkenkarten (<rogue>) Stufe 0-1, <t>Geist</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5."
+                    ],
+                    [
+                        "<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße):",
+                        "Mit dem Schwert leben, Mit dem Schwert sterben, 1 zufällige Grundschwäche."
+                    ],
+                    [
+                        "<b>Zusätzliche Einschränkungen:</b>",
+                        "Keine <t>Feuerwaffe</t>-Vorteilskarten."
+                    ]
+                ],
+                "flavor_text": "Sakura, die schon in jungen Jahren unter mysteriösen Umständen zur Waise geworden war, wurde von einem abergläubischen Schmied adoptiert und aufgezogen, der in einem abgelegenen Dorf außerhalb von Arkham lebte. Eines Tages verfiel der Schmied in tiefe Verzweiflung, als er seine junge Pflegetochter dabei erwischte, wie sie mit einer von ihm geschmiedeten Klinge „spielte“, und gab bald darauf sein Handwerk auf. Sakura vermutete den Einfluss böser Geister und verließ das Dorf nach dem Tod des Schmieds, nahm jedoch das Schwert mit und schwor, dafür zu sorgen, dass das Meisterwerk ihres Pflegevaters gegen die Mächte der Finsternis eingesetzt würde, die das Leben Unschuldiger bedrohen, wo auch immer diese lauern mögen.",
+                "illustration_pan_x": 4.0,
+                "illustration_pan_y": 49.0,
+                "illustration_rotation": "-10",
+                "illustration_scale": 0.933,
+                "subtitle": "Die Wandernde",
+                "text": "<b>Deckgröße:</b> 30\n<b>Deckbau-Optionen:</b> Überlebenderkarten (<survivor>) Stufe 0-5, Schurkenkarten (<rogue>) Stufe 0-1, <t>Geist</t>-Karten Stufe 0-5, Neutrale Karten Stufe 0-5.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Mit dem Schwert leben, Mit dem Schwert sterben, 1 zufällige Grundschwäche.\n<b>Zusätzliche Einschränkungen:</b> Keine <t>Feuerwaffe</t>-Vorteilskarten."
+            }
+        },
+        "c5753b2b-3b4b-4091-a59f-6f74cb2015de": {
+            "name": "Hannya Maske",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Es ist besser, ein Krieger im Garten zu sein<br> als ein Gärtner im Krieg.“",
+                "text": "Du bekommst +1 <agility>, solange du zu entkommen versuchst. \n<reaction> Sobald ein Nicht-<t>Elite</t>-Gegner dich in einen Kampf verwickeln würde, lege <name> ab: Erschöpfe diesen Gegner stattdessen.",
+                "traits": "Gegenstand. Maske."
+            }
+        },
+        "c834d25a-05bb-42b4-a20e-bf6c8f088bdf": {
+            "name": "Verborgene Klinge",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Ich bin unbewaffnet, siehst du? Schau doch mal genauer hin ...“",
+                "text": "Anwendungen (3 Vorräte). \n<free> Gib 1 Vorrat aus und erschöpfe <name>: <b>Kampf</b>. Dieser Angriff verwendet <agility> anstatt <combat>. Dieser Angriff darf nur gegen einen Gegner ausgeführt werden, der nicht mit dir in einen Kampf verwickelt ist, und ist automatisch erfolgreich, wenn der Gegner nur noch 1 verbliebene Ausdauer hat.",
+                "traits": "Gegenstand. Werkzeug. Illegal."
+            }
+        },
+        "ccf302ef-4c6f-4d53-84ee-f21136e892aa": {
+            "name": "Molochischer Usurpator",
+            "front": {
+                "flavor_text": "Gefangen im ewigen Zwielicht von Onigawa hatte Mayus Zwillingsschwester Äonen Zeit, um die Macht ihrer heiligen Blutlinie zu erkennen ... und das untergegangene Reich für sich zurückzugewinnen.",
+                "text": "Jäger 2.\n<prey> Nur der Träger.\nMolochischer Usurpator kann kein Schaden zugefügt werden, solange es nicht erschöpft ist.",
+                "traits": "Avatar. Außerdimensional."
+            }
+        },
+        "cd37a9a4-764e-4f0c-8bb5-0f95f6d76ca6": {
+            "name": "Saphir und Lapis",
+            "amount": 2,
+            "front": {
+                "subtitle": "Zwei Seelen",
+                "text": "<action>: Falls Saphir und Lapis spielbereit ist: <b>Kampf.</b> Füge deinen <agility>-Wert zu deinem Fertigkeitswert für diesen Angriff hinzu. Falls die Probe um 2 oder mehr gelingt, fügt dieser Angriff +1 Schaden zu und du kannst Saphir und Lapis erschöpfen um diese Kampfaktion erneut auszuführen. \n<reaction> Nachdem du von einem Gegner in der Gegnerphase angegriffen wurdest, erschöpfe Saphir und Lapis: <b>Kampf.</b> Füge deinen <agility>-Wert zu deinem Fertigkeitswert für diesen Angriff hinzu. Dieser Angriff richtet sich auf den angreifenden Gegner.",
+                "traits": "Gegenstand. Relikt. Waffe. Nahkampf."
+            }
+        },
+        "ceaadf70-fd61-4fc2-8a06-cc090dc18b6b": {
+            "enumerated": "ignored"
+        },
+        "d278b0dc-26db-4cec-8700-588ee1a52d79": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "Gesegnet sind die Friedenswächter.",
+                "subtitle": "Gläubiger Deputy",
+                "text": "Du bekommst +1 <willpower>. \n<reaction> Nachdem eine Fertigkeitsprobe gelingt, in der du einen <blessing>-Marker abgehandelt hast, erschöpfe Sofia Wallace: Füge einem Gegner an deinem Ort 1 Schaden zu.",
+                "traits": "Verbündeter. Polizei. Gesegnet."
+            }
+        },
+        "d2e1b60c-d351-4661-a00d-0aa79c0129f2": {
+            "name": "Schicksalsband",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Unsere Bande wuchsen wie Wurzeln unter der Erde zusammen, bis wir schließlich feststellten, dass wir ein einziger Baum waren und nicht zwei.“",
+                "illustration_pan_y": 8.0,
+                "text": "Schnell. Spiele diese Karte nur in deinem Zug.\nWähle einen Ermittler. Die nächste Aktion, die du ausführst, darf so durchgeführt werden, als wenn du am Ort des ausgewählten Ermittlers wärst. Entferne <name> aus dem Spiel."
+            }
+        },
+        "d834f3cc-ee71-470a-8d3c-38e0a78de733": {},
+        "dabeca85-ba12-4f5d-a0be-4c6f43754dbb": {
+            "name": "Flackern",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Warte. Irgendetwas ist hier faul ...“",
+                "text": "Schnell. Spiele diese Karte in einem beliebigen <free>-Fenster.\nWähle eine Nicht-Schwäche-Karte, die du kontrollierst, und füge sie wieder der Hand ihres Besitzers zu.",
+                "traits": "Weissagung."
+            }
+        },
+        "ddd23753-0f4e-47b0-92c6-1497efb38f19": {
+            "name": "Apotheose",
+            "front": {
+                "flavor_text": "Die heilige Blutlinie der Göttin Amaterasu wurde sorgfältig bewahrt, bis ein geeignetes Gefäß für ihre Essenz gefunden werden konnte.",
+                "subtitle": "Lebendige Heiligkeit",
+                "text": "Nur für das Deck von Yuki Yagami.\n<reaction> Sobald dein Zug beginnt: Füge dem Chaosbeutel 1<blessing>-Marker hinzu.\n<reaction> Am Ende deines Zuges: Durchsuche den Chaosbeutel nach 1<curse>-Marker und lege ihn in den Markervorrat zurück.",
+                "traits": "Avatar. Gesegnet."
+            }
+        },
+        "e4cccd71-ea9b-4b5c-af27-3f477cd3df39": {
+            "front": {
+                "flavor_text": "„Ich habe meiner Schwester ein Versprechen gegeben ...“",
+                "subtitle": "Der Zwilling",
+                "text": "<reaction> Nachdem einem Gegner an deinem Ort entkommen wurde: Ziehe 1 Karte.\n<free>: Bewege 1 Ladung von Camera Obscura auf eine andere Vorteilskarte, die du kontrollierst mit „Anwendungen (Ladungen).“ <i>(Max. ein Mal pro Runde.)</i>\n<elder_sign>-Effekt: +1. Falls die Probe gelingt, darfst du eine Ladung auf Camera Obscura platzieren."
+            },
+            "back": {
+                "entries": [
+                    [
+                        "<b>Deckgröße:</b>",
+                        "30"
+                    ],
+                    [
+                        "<b>Wahl der Klassen:</b>",
+                        "Wähle beim Deckbau entweder Sucher (<seeker>) oder Überlebender (<survivor>)."
+                    ],
+                    [
+                        "<b>Deckbau-Optionen:</b>",
+                        "Mystikerkarten (<mystic>) Stufe 0-5, Neutrale Karten Stufe 0-5, Karten deiner gewählten Klasse Stufe 0-2."
+                    ],
+                    [
+                        "<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße):",
+                        "Camera Obscura, Molochischer Usurpator, 1 zufällige Grundschwäche."
+                    ],
+                    [
+                        "<b>Zusätzliche Einschränkungen:</b>",
+                        "Keine <t>Gelassenheit</t>-Vorteilskarten."
+                    ]
+                ],
+                "flavor_text": "Mayu wuchs zusammen mit ihrer Schwester Miyu fernab von Arkham auf, in dem abgelegenen Dorf Minakami. Durch den Tod ihrer Mutter wurden die Zwillinge schon in jungen Jahren zu Waisen, doch die hilfsbereiten Dorfbewohner setzten sich gemeinsam dafür ein, dass die Mädchen gut versorgt waren, sodass sie glücklich und unbeschwert aufwachsen konnten. In der Nacht ihres dreizehnten Geburtstags änderte sich jedoch alles, als die Zwillinge in ein geheimnisvolles Portal gezogen wurden, das im Wald außerhalb des Ortes verborgen war, und in einer schrecklichen „Zeitschleife“ gefangen waren. Mayu gelang es schließlich, unversehrt zu entkommen, doch Miyu wurde nie wieder gesehen. Mayu zog nach Arkham, um etwas Abstand zwischen sich und den Erinnerungen an diesen Tag zu bringen, doch seit kurzem wird sie von einem geheimnisvollen purpurroten Schmetterling heimgesucht, der sie scheinbar nach Hause ruft ...",
+                "text": "<b>Deckgröße:</b> 30\n<b>Wahl der Klassen:</b> Wähle beim Deckbau entweder Sucher (<seeker>) oder Überlebender (<survivor>).\n<b>Deckbau-Optionen:</b> Mystikerkarten (<mystic>) Stufe 0-5, Neutrale Karten Stufe 0-5, Karten deiner gewählten Klasse Stufe 0-2.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Camera Obscura, Molochischer Usurpator, 1 zufällige Grundschwäche.\n<b>Zusätzliche Einschränkungen:</b> Keine <t>Gelassenheit</t>-Vorteilskarten."
+            },
+            "enumerated": "manual"
+        },
+        "e4d5aed2-b844-4d0d-bab2-253ca9a105ea": {
+            "name": "Mit Haut und Haaren dabei",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Jede Narbe erzählt eine Geschichte ... Manche sind besser als andere.“",
+                "subtitle": "Herz auf der Zunge",
+                "text": "Dauerhaft. Kann nur beim Deckbau erworben werden.\nDie zusätzlichen Einschränkungen für den Deckbau deines Ermittlers erhalten: „Keine <t>Kleidung</t>-Vorteilskarten, die einen Körperslot benötigen.“\nDu hast 2 zusätzliche Körperslots, die nur für <t>Brandzeichen</t>-Vorteilskarten verwendet werden können.",
+                "traits": "Zustand."
+            }
+        },
+        "e55db522-ca9d-4824-bc09-0230f5ba1c8f": {
+            "name": "Papier-Laterne",
+            "amount": 2,
+            "front": {
+                "illustrator": "Illus. Unbekannt",
+                "text": "Anwendungen (2 Vorräte). Falls <name> keine Vorräte auf sich hat, lege sie ab.\n<for> Sobald ein Ermittler an deinem Ort einen <cultist>-, <elder_thing>-, oder <auto_fail>-Marker während einer Fertigkeitsprobe enthüllt: Entferne 1 Vorrat von <name>. \n<free> Erschöpfe <name>: Dein aktueller Ort erhält –1 Schleierwert bis zum Ende der Runde.",
+                "traits": "Gegenstand. Werkzeug."
+            }
+        },
+        "e67b2dc9-3ac5-4ccd-be48-0fbcabcbb08d": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Blut treibt die Räder der Geschichte an; hab keine Angst, etwas davon zu vergießen.“",
+                "text": "<reaction> Nachdem ein Gegner dich in einen Kampf verwickelt hat, erschöpfe <name>: Ziehe 1 Karte. \n<free> Nimm 1 direkten Schaden und lege <name> ab: Ziehe 2 Karten.",
+                "traits": "Ritual. Okkult."
+            }
+        },
+        "e7150dac-bd9f-43ee-a4f5-fc312a421812": {
+            "name": "Starker Sonnenschein",
+            "amount": 2,
+            "front": {
+                "flavor_text": "Die frühen Pioniere der Luftfahrt stellten fest, dass ihnen das Vokabular fehlte, um den ungewöhnlichen Zustand der „uneingeschränkten Sicht“ zu beschreiben, der mit einem außergewöhnlich klaren Tag einherging.",
+                "text": "Hänge <name> an deinen aktuellen Ort an. Max. 1 pro Ort.\nDer Ort und jeder benachbarte Ort erhalten –1 Schleierwert.",
+                "traits": "Glücksfall."
+            }
+        },
+        "e746e416-965a-44e1-bc10-d92550a07be6": {
+            "front": {
+                "flavor_text": "Nur einer von Hidekis Schülern hat jemals wirklich vielversprechendes Potenzial gezeigt.",
+                "text": "Nur für das Deck von Hideki Honda.\nDu bekommst +1 <agility>.\n<free> Lege Nabiki Nagata ab: <b>Entkommen.</b> Entkomme allen Nicht-<t>Elite</t>-Gegnern an deinem Ort automatisch.",
+                "traits": "Verbündeter. Jäger."
+            }
+        },
+        "e7720128-2dd5-4aca-afd6-7ae2a1c88a27": {
+            "enumerated": "ignored"
+        },
+        "f3abd9e9-86f7-4457-8a14-64667e8ec6ef": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Raus aus meiner Küche!“",
+                "subtitle": "Manischer Mixologe",
+                "text": "Du hast 1 zusätzlichen Handslot, der nur für <t>Werkzeug</t>-Vorteilskarten verwendet werden kann. \n<action><action>: Heile 1 Schaden. Diese Fähigkeit kann von jedem Ermittler an deinem Ort aktiviert werden.",
+                "traits": "Verbündeter. Besessen."
+            }
+        },
+        "f60f61c7-ff99-448c-a343-7dfbc1ed63ec": {
+            "name": "Unantastbar",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Mut bedeutet einfach, dass man vor den richtigen Dingen Angst hat.“",
+                "text": "Trage <name> nur zu einer Fertigkeitsprobe bei, die du durchführst.\nFalls diese Probe misslingt, kannst du 1 direkten Schaden nehmen, um die Probe erneut zu versuchen <i>(nachdem alle Effekte der fehlgeschlagenen Probe abgehandelt wurden)</i> und dabei <name> dafür einsetzen.",
+                "traits": "Angeboren. Entwickelt."
+            }
+        },
+        "f94d27dd-cc86-4081-9ab4-cfaf7a56b1b4": {
+            "name": "Austauschbares Schicksal",
+            "amount": 2,
+            "front": {
+                "cost": null,
+                "flavor_text": "Mach dir keine Gedanken über das „Schicksal“, mein Kind ... In dieser Welt gibt es kein anderes Schicksal als das, das wir selbst gestalten.",
+                "text": "Dauerhaft.\nDu hast 1 zusätzlichen Tarotslot.",
+                "traits": "Zustand."
+            }
+        },
+        "fd3f62cd-92b6-4083-af7c-ce7a8bbbf433": {
+            "name": "Fernwahrnehmung",
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Ich habe überall Augen.“",
+                "text": "<free> Erschöpfe <name>: Schaue dir entweder die oberste Karte des Begegnungsdecks, die oberste Karte eines Ermittlerdecks oder die enthüllte Seite eines verhüllten benachbarten Ortes an.",
+                "traits": "Zauber. Weissagung. "
+            }
+        },
+        "fdedf4b7-c35c-4527-a3d9-a972e26d52a4": {
+            "amount": 2,
+            "front": {
+                "flavor_text": "„Ich werde die Ehre meines Hauses wiederherstellen, koste es, was es wolle.“",
+                "subtitle": "Letzter Förster des Augusts",
+                "text": "Du bekommst +1 <agility>.\n<action> Falls du nicht mit einem Gegner in einen Kampf verwickelt bist, erschöpfe Kasumi Katsura: Füge einem Gegner an deinem oder einem verbundenen Ort 1 Schaden zu.",
+                "traits": "Verbündeter. Jäger. Gesegnet."
+            }
+        }
+    },
+    "encounter_sets": {},
+    "guides": {},
+    "parent": "Investigator.json",
+    "project": {
+        "meta": {
+            "language": "de"
+        },
+        "export_profiles": [
+            {
+                "name": "Default",
+                "id": "ae901fba-010f-43d7-b1e3-1dd162f15f0c",
+                "entries": [
+                    {
+                        "id": "976441fe-ab7c-465c-86a4-95e6d38899e7",
+                        "scope": {
+                            "card_ids": [],
+                            "encounter_set_ids": [],
+                            "type": "all"
+                        },
+                        "settings": {
+                            "azao_format": "jpeg",
+                            "azao_quality": 95,
+                            "back_output_path": null,
+                            "export_images": true,
+                            "flavor": "pdf",
+                            "folder": "C:/Users/cdpog/Desktop/Die-Geister-von-Onigawa",
+                            "format": "png",
+                            "include_backs": false,
+                            "output_path": "C:/Users/cdpog/Desktop/Ghosts of Onigawa Investigator.pdf",
+                            "quality": 100,
+                            "rounded": false,
+                            "size_label": "FFG 1453×2079 px",
+                            "vector_text": false
+                        },
+                        "type": "pdf"
+                    }
+                ]
+            }
+        ]
+    },
+    "type": "modification"
+}

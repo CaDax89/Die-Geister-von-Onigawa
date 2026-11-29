@@ -1,5 +1,6 @@
 {
     "id": "c6ca7107-c54a-42dd-ae75-ab25271486e8",
+    "version": 1,
     "cards": {
         "005db21e-1b34-4146-99d5-501ea9fb7ed5": {
             "name": "Salz in die Wunde streuen",
@@ -113,8 +114,9 @@
             "name": "Last des Gläubigen",
             "amount": 2,
             "front": {
+                "cost": "1",
                 "flavor_text": "„Anfangs war es viel kleiner, doch dann fiel mir auf, dass das Netzwerk aus Runen jedes Mal, wenn ich anfing zu zweifeln, immer verwirrender wurde ...“",
-                "text": "Als zusätzliche Kosten, um Last des Gläubigen zu spielen, nimm 1 direkten Schaden. \n<for> Nachdem dir eine Fertigkeitsprobe misslungen ist: Falls Last des Gläubigen spielbereit ist, füge dem Chaosbeutel 1<curse>-Marker hinzu oder erschöpfe Last des Gläubigen.\nFalls Last des Gläubigen spielbereit ist, bekommst du +1 <willpower>.",
+                "text": "<for> Nachdem dir eine Fertigkeitsprobe misslungen ist: Falls Last des Gläubigen spielbereit ist, füge dem Chaosbeutel 1<curse>-Marker hinzu oder erschöpfe Last des Gläubigen.\nFalls Last des Gläubigen spielbereit ist, bekommst du +1 <willpower>.",
                 "traits": "Brandzeichen."
             }
         },
@@ -210,8 +212,9 @@
             "name": "Ketzerei des Eremiten",
             "amount": 2,
             "front": {
+                "cost": "1",
                 "flavor_text": "„Wir alle werfen unseren Schatten.“",
-                "text": "Als zusätzliche Kosten, um Ketzerei des Eremiten zu spielen, nimm 1 direkten Schaden.\n<for> Nachdem dir eine Fertigkeitsprobe gelingt: Füge dem Chaosbeutel 1<blessing>- und 1<curse>-Marker hinzu.\nFalls sich mindestens 4<blessing>- oder 4<curse>-Marker im Chaosbeutel befinden, bekommst du +1<intellect>, solange du ermittelst.",
+                "text": "<for> Nachdem dir eine Fertigkeitsprobe gelingt: Füge dem Chaosbeutel 1<blessing>- und 1<curse>-Marker hinzu.\nFalls sich mindestens 4<blessing>- oder 4<curse>-Marker im Chaosbeutel befinden, bekommst du +1<intellect>, solange du ermittelst.",
                 "traits": "Brandzeichen."
             }
         },
@@ -280,8 +283,9 @@
             "name": "Opfer der Schlange",
             "amount": 2,
             "front": {
+                "cost": "1",
                 "flavor_text": "„Es gibt niemanden wie mich. Nicht mehr.“",
-                "text": "Als zusätzliche Kosten, um Opfer der Schlange zu spielen, nimm 1 direkten Schaden.\n<for> Falls Opfer der Schlange spielbereit ist, wenn du einen Gegner besiegst: Nimm 1 Schaden oder erschöpfe Opfer der Schlange.\nFalls Opfer der Schlange spielbereit ist, musst du deinen <agility>-Wert, anstatt deines <combat>-Wert zum Kämpfen verwenden.",
+                "text": "<for> Falls Opfer der Schlange spielbereit ist, wenn du einen Gegner besiegst: Nimm 1 Schaden oder erschöpfe Opfer der Schlange.\nFalls Opfer der Schlange spielbereit ist, musst du deinen <agility>-Wert, anstatt deines <combat>-Wert zum Kämpfen verwenden.",
                 "traits": "Brandzeichen."
             }
         },
@@ -355,8 +359,9 @@
             "name": "Schicksal des Phönix",
             "amount": 2,
             "front": {
+                "cost": "1",
                 "flavor_text": "Ob du Asche bleibst oder zum Phönix wirst, liegt ganz bei dir.",
-                "text": "Als zusätzliche Kosten, um Schicksal des Phönix zu spielen, nimm 1 direkten Schaden.\n<for> Nachdem ein Gegner an deinem Ort Schaden nimmt: Erschöpfe Schicksal des Phönix.\nFalls Schicksal des Phönix spielbereit ist und ein Gegner an deinem oder einem verbundenen Ort ist, erhälst du +1 <intellect>, solange du ermittelst.",
+                "text": "<for> Nachdem ein Gegner an deinem Ort Schaden nimmt: Erschöpfe Schicksal des Phönix.\nFalls Schicksal des Phönix spielbereit ist und ein Gegner an deinem oder einem verbundenen Ort ist, erhälst du +1 <intellect>, solange du ermittelst.",
                 "traits": "Brandzeichen."
             }
         },
@@ -410,9 +415,10 @@
             "name": "Dogma des Drachen",
             "amount": 2,
             "front": {
+                "cost": "1",
                 "flavor_text": "Dieses schmerzhafte Brandzeichen macht es unmöglich, deine Gelübde zu vergessen.",
                 "subtitle": "Eine bleibende Erinnerung",
-                "text": "Als zusätzliche Kosten, um Dogma des Drachen zu spielen, nimm 1 direkten Schaden. \n<for> Nachdem du einem Gegner entkommen bist: Falls Dogma des Drachen spielbereit ist, erschöpfe es.\nFalls Dogma des Drachen spielbereit ist, bekommst du +1 <combat>.",
+                "text": "<for> Nachdem du einem Gegner entkommen bist: Falls Dogma des Drachen spielbereit ist, erschöpfe es.\nFalls Dogma des Drachen spielbereit ist, bekommst du +1 <combat>.",
                 "traits": "Brandzeichen."
             }
         },
@@ -496,7 +502,7 @@
             "amount": 2,
             "front": {
                 "flavor_text": "Wenn du sie nicht besiegen kannst, f'taghn.",
-                "text": "Schnell. Spiele diese Karte nur während deines Zuges.\nAls zusätzliche Kosten, um Dem Wahnsinn hingeben zu spielen, erleidest du 1 seelisches Trauma.\nBis zum Ende der Runde entspricht der Basiswert jeder deiner Fähigkeiten dem Horrorwert deines Ermittlers.",
+                "text": "Schnell. Spiele diese Karte nur während deines Zuges.\nNimm X Horror (bis zu einem Maximum von 3). Bis zum Ende deines Zuges erhältst du +X auf alle Fertigkeitswerte.",
                 "traits": "Schachzug. Okkult."
             }
         },
@@ -729,7 +735,7 @@
             "front": {
                 "flavor_text": "„Der Quellcode des Universums beschreibt ein rein geometrisches Operationssystem.“",
                 "subtitle": "Das letzte Theorem",
-                "text": "<reaction> Nachdem du erfolgreich ermittelt hast, erschöpfe Geometrische Einheit: Entdecke einen zusätzlichen Hinweis von einem beliebigen enthüllten Ort mit einem geringeren Schleierwert als jene Orte, von denen du in diesem Zug bereits Hinweise entdeckt hast.",
+                "text": "<reaction> Nachdem du erfolgreicht ermittelt hast, erschöpfe Geometrische Einheit: Entdecke einen Hinweis an einem enthüllten Ort mit einem geringeren Schleierwert als alle Orte von denen du in diesem Zug Hinweise entdeckt hast.",
                 "traits": "Weissagung. Okkult."
             }
         },
@@ -838,8 +844,9 @@
             "name": "Preis des Teufels",
             "amount": 2,
             "front": {
+                "cost": "1",
                 "flavor_text": "„Es machte mir ein Angebot, das ich nicht ablehnen konnte.“",
-                "text": "Als zusätzliche Kosten, um Preis des Teufels zu spielen, nimm 1 direkten Schaden. \n<for> Zu Beginn deines Zuges: Bezahle 1 Ressource oder erschöpfe Preis des Teufels.\nFalls Preis des Teufels spielbereit ist, darfst du den ersten Gelegenheitsangriff in der Runde ignorieren.",
+                "text": "<for> Zu Beginn deines Zuges: Bezahle 1 Ressource oder erschöpfe Preis des Teufels.\nFalls Preis des Teufels spielbereit ist, darfst du den ersten Gelegenheitsangriff in der Runde ignorieren.",
                 "traits": "Brandzeichen."
             }
         },
@@ -1065,7 +1072,7 @@
             }
         },
         "f60f61c7-ff99-448c-a343-7dfbc1ed63ec": {
-            "name": "Unbezwingbar",
+            "name": "Unantastbar",
             "amount": 2,
             "front": {
                 "flavor_text": "„Mut bedeutet einfach, dass man vor den richtigen Dingen Angst hat.“",

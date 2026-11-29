@@ -352,13 +352,13 @@
                 "illustration_pan_y": 269.0,
                 "illustration_scale": 1.182,
                 "illustrator": "Illus. Unbekannt",
-                "level": "3",
+                "level": "4",
                 "slot": "1 Hand",
                 "slots": [
                     "hand"
                 ],
                 "subtitle": "Das verlorene Evangelium",
-                "text": "<action> Falls Iscariots Apokryphen spielbereit ist: <b>Ermitteln.</b> Du bekommst +1 <intellect> für diese Ermittlung. Falls diese Ermittlung erfolgreich ist und dabei ein <blessing>- oder <elder_sign>-Marker abgehandelt wurde, entdecke 1 zusätzlichen Hinweis an deinem Ort. Als zusätzliche Kosten, um diese Fähigkeit zu initiieren, darfst du Iscariots Apokryphen erschöpfen, um dem Chaosbeutel einen <blessing>-Marker hinzuzufügen.",
+                "text": "<action>: <b>Ermitteln.</b> Du bekommst für diese Ermittlung +2<intellect>. Falls diese Ermittlung gelingt, entdecke 1 weiteren Hinweis. Schicke jeden bei dieser Ermittlung enthüllten -Marker in den Chaosbeutel zurück. Bevor für diese Ermittlung Chaosmarker enthüllt werden, darfst du <name> erschöpfen, um dem Chaosbeutel 2<blessing>-Marker hinzuzufügen.",
                 "title": "<unique><name>",
                 "traits": "Gegenstand. Buch. Gesegnet. ",
                 "type": "asset"

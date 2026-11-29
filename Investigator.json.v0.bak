@@ -1,0 +1,2851 @@
+{
+    "name": "Ghosts of Onigawa Investigator",
+    "id": "359b2763-08b7-4593-8fb7-ecd25df10cfd",
+    "icon": "./images/The Ghosts of Onigawa.png",
+    "meta": {
+        "dirty": []
+    },
+    "cards": [
+        {
+            "name": "Yuki Yagami",
+            "id": "4b161ec2-9d28-4e63-a825-6a5c2de80f91",
+            "investigator": "Yuki Yagami",
+            "project_number": 1,
+            "front": {
+                "name": "<unique><name>",
+                "agility": "3",
+                "classes": [
+                    "guardian"
+                ],
+                "combat": "1",
+                "flavor_text": "\"I must perform my sacred duty... No matter the cost.\"",
+                "health": "7",
+                "illustration": "./images/image-removebg-preview (1).png",
+                "illustration_pan_x": 26.0,
+                "illustration_pan_y": 198.0,
+                "illustration_scale": 2.838,
+                "illustrator": "Illus. Li Miao",
+                "intellect": "4",
+                "sanity": "7",
+                "subtitle": "The Priestess",
+                "text": "<reaction>: After you resolve at least 1 <blessing> token during a successful skill test: Draw 1 card.\n<elder_sign> effect: +1. You may search the chaos bag for a <curse> token and return it to the token pool.",
+                "title": "<unique><name>",
+                "traits": "Believer. Cursed.",
+                "type": "investigator",
+                "willpower": "4"
+            },
+            "back": {
+                "illustration": "./images/HD-wallpaper-fantasy-art-magic-anime-girls-dark-hair-red-fantasy-girl-gufeng_2.jpg",
+                "illustration_pan_x": 16.0,
+                "illustration_pan_y": 46.0,
+                "illustration_rotation": "-10",
+                "illustration_scale": 0.432,
+                "type": "investigator_back"
+            }
+        },
+        {
+            "name": "Apotheosis",
+            "id": "ddd23753-0f4e-47b0-92c6-1497efb38f19",
+            "investigator": "Yuki Yagami",
+            "project_number": 2,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "3",
+                "flavor_text": "The sacred bloodline of the goddess Amaterasu was carefully preserved until a suitable vessel for her essence could be found.",
+                "health": "2",
+                "icons": "WQ",
+                "illustration": "./images/feig-felipe-perez-238-amaterasu-rgb.jpg",
+                "illustration_pan_x": -376.0,
+                "illustration_pan_y": 66.0,
+                "illustration_scale": 1.894,
+                "illustrator": "Illus. Feig Felipe Perez",
+                "level": "None",
+                "sanity": "2",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "subtitle": "Living Sainthood",
+                "text": "Yuki Yagami deck only.\n<reaction> When your turn begins: Add 1 <blessing> token to the chaos bag.\n<reaction>  After your turn ends: Search the chaos bag for 1 <curse> token and return it to the token pool.",
+                "title": "<unique><name>",
+                "traits": "Avatar. Blessed.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "The Succession",
+            "id": "5858396b-6d8a-4f49-a101-b8771761b11c",
+            "investigator": "Yuki Yagami",
+            "project_number": 3,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "weakness"
+                ],
+                "flavor_text": "<size 7.5>Many who undergo the shrine maiden \"training\" are unable to speak of it.",
+                "illustration": "./images/audrius-mitkus-kuuro-don-t-stop-art.jpg",
+                "illustration_pan_x": 46.0,
+                "illustration_pan_y": 206.0,
+                "illustration_scale": 0.793,
+                "illustrator": "Illus. Audrius Mitkus",
+                "level": "None",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "subtitle": "That August Night",
+                "text": "<rev> Put <name> into play and seal all <blessing> tokens in the chaos bag on it.\n<for> When a <blessing> token would be added to the chaos bag: Seal it on this and add a <curse> token to the chaos bag, instead.\n<action>: Test <willpower> (4). If you succeed, release all tokens sealed here and discard <name>.",
+                "title": "<unique><name>",
+                "traits": "Curse.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Makoto Miyazaki",
+            "id": "be2bc66f-ade3-4d65-9379-f6b15a5eb65d",
+            "investigator": "Makoto Miyazaki",
+            "project_number": 4,
+            "front": {
+                "name": "<unique><name>",
+                "agility": "4",
+                "classes": [
+                    "seeker"
+                ],
+                "combat": "2",
+                "flavor_text": "\"The truth will set you free.\"",
+                "health": "6",
+                "illustration": "./images/geisha3-trans.png",
+                "illustration_pan_x": 92.0,
+                "illustration_pan_y": 303.0,
+                "illustration_scale": 2.612,
+                "illustrator": "Illus. G. Host Lee",
+                "intellect": "4",
+                "sanity": "8",
+                "subtitle": "The Courtesan",
+                "text": "Reduce the difficulty of skill tests you perform during parley actions by 1.\n<reaction> After a non-<t>Elite</t> enemy enters play: Disengage from that enemy, if able. That enemy cannot engage you until the end of the round. (Limit once per round.)\n<elder_sign> effect: +X. X is the number of enemies in play.",
+                "title": "<unique><name>",
+                "traits": "Performer. Socialite.",
+                "type": "investigator",
+                "willpower": "2"
+            },
+            "back": {
+                "illustration": "./images/geisha3-bg_2.jpg",
+                "illustration_pan_x": -22.0,
+                "illustration_pan_y": 59.0,
+                "illustration_rotation": "-10",
+                "illustration_scale": 0.875,
+                "type": "investigator_back"
+            }
+        },
+        {
+            "name": "The Infinite Oculus",
+            "id": "6bd84c4a-85f0-434b-9f5b-f927bb677a96",
+            "investigator": "Makoto Miyazaki",
+            "project_number": 5,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "2",
+                "flavor_text": "All secrets are laid bare beneath the mask's withering gaze.",
+                "icons": "WIQ",
+                "illustration": "./images/H2f02df0cebd84e1aa8093317a6c097caz_2.jpg",
+                "illustration_pan_x": -70.0,
+                "illustration_pan_y": -217.0,
+                "illustration_scale": 1.444,
+                "illustrator": "Illus. Gu Ge Li",
+                "level": "None",
+                "subtitle": "Myriad Truths",
+                "text": "Makoto Miyazaki deck only.\nLimit 1 <t>Headgear</t> per investigator.\nYou get +1 <intellect> for each enemy at your location.\n<reaction> When the investigation phase begins, if there is at least one enemy at your location: Gain 1 resource.",
+                "title": "<unique><name>",
+                "traits": "Item. Headgear. Relic. Occult.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Porcelain Mirage",
+            "id": "2b081341-00d7-4f17-8263-9196a81e8afc",
+            "investigator": "Makoto Miyazaki",
+            "project_number": 6,
+            "front": {
+                "classes": [
+                    "weakness"
+                ],
+                "flavor_text": "Whatever truth there may be in beauty, \nit remains only skin deep.",
+                "illustration": "./images/othon-nikolaidis-kwaidan.jpg",
+                "illustration_pan_x": -414.0,
+                "illustration_pan_y": -15.0,
+                "illustration_scale": 1.148,
+                "illustrator": "Illus. Othon Nikolaidis",
+                "text": "<rev> Put <name> into play in your threat area.\nYour location gets +1 shroud.\n<action> Spend 4 resources: Discard Porcelain Mirage.",
+                "traits": "Flaw.",
+                "type": "treachery"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Hideki Honda",
+            "id": "9a373a8a-7a1c-4dfa-9936-364320e93d08",
+            "investigator": "Hideki Honda",
+            "project_number": 7,
+            "front": {
+                "name": "<unique><name>",
+                "agility": "4",
+                "classes": [
+                    "rogue"
+                ],
+                "combat": "4",
+                "flavor_text": "\"Though I may strike from the shadows, do not think I lack the courage to stand in the light.\"",
+                "health": "8",
+                "illustration": "./images/shinobi-2.png",
+                "illustration_pan_x": -19.0,
+                "illustration_pan_y": 23.0,
+                "illustration_scale": 3.619,
+                "illustrator": "Illus. Anarch Fox",
+                "intellect": "2",
+                "sanity": "6",
+                "subtitle": "The Shinobi",
+                "text": "<free>: Deal 1 damage to an enemy at your location that is not engaged with you. (Limit once per round)\n<elder_sign> effect: +2. You may automatically evade 1 non-<t>Elite</t> enemy at your location.",
+                "title": "<unique><name>",
+                "traits": "Hunter. Syndicate.",
+                "type": "investigator",
+                "willpower": "2"
+            },
+            "back": {
+                "illustration": "./images/shinobi.jpg",
+                "illustration_pan_x": -2.0,
+                "illustration_pan_y": -66.0,
+                "type": "investigator_back"
+            }
+        },
+        {
+            "name": "Nabiki Nagata",
+            "id": "e746e416-965a-44e1-bc10-d92550a07be6",
+            "investigator": "Hideki Honda",
+            "project_number": 8,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "4",
+                "flavor_text": "Only one of Hideki's pupils has ever shown real promise.",
+                "health": "2",
+                "icons": "CA",
+                "illustration": "./images/ninja6_2.jpg",
+                "illustration_pan_x": 40.0,
+                "illustration_pan_y": 52.0,
+                "illustration_scale": 1.879,
+                "illustrator": "Illus. Allen Hsieh",
+                "level": "None",
+                "sanity": "2",
+                "slot": "Ally",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Killer Kunoichi",
+                "text": "Hideki Honda deck only.\nYou get +1 <agility>\n<free> Discard <name>: <b>Evade.</b> Automatically evade all non-<t>Elite</t> enemies at your location.",
+                "title": "<unique><name>",
+                "traits": "Ally. Hunter.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Survivor's Guilt",
+            "id": "629f7359-563e-4814-b4ec-7d4d1a8fc7e7",
+            "investigator": "Hideki Honda",
+            "project_number": 9,
+            "front": {
+                "name": "<name>",
+                "classes": [
+                    "weakness"
+                ],
+                "flavor_text": "He couldn't save anyone. He can't even save himself.",
+                "illustration": "./images/omid-goudarzi-harakiri.jpg",
+                "illustration_pan_x": 78.0,
+                "illustration_pan_y": -226.0,
+                "illustration_scale": 0.734,
+                "illustrator": "Illus. Omid Goudarzi",
+                "text": "<rev> Put <name> into play in your threat area.\n<for> The first time each round you succeed at a skill test: Take 1 direct horror.\n<action><action>: Discard Survivor's Guilt. You may activate this ability only if you control an <t>Ally</t> asset.\n",
+                "traits": "Madness.",
+                "type": "treachery"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Akira Arisato",
+            "id": "15245605-8dc0-4595-89fb-6f242ea9a351",
+            "investigator": "Akira Arisato",
+            "project_number": 10,
+            "front": {
+                "name": "<unique><name>",
+                "agility": "1",
+                "classes": [
+                    "mystic"
+                ],
+                "combat": "2",
+                "flavor_text": "<size 7.2>\"A thousand generations live on in me.\"",
+                "health": "5",
+                "illustration": "./images/image-removebg-preview (5).png",
+                "illustration_pan_x": 5.0,
+                "illustration_pan_y": 323.0,
+                "illustration_scale": 2.333,
+                "illustrator": "Illus. Celestial Fang",
+                "intellect": "4",
+                "sanity": "9",
+                "subtitle": "The Medium",
+                "text": "<reaction> When a non-weakness skill card would be placed in the discard pile of an investigator at your location: Shuffle that card into its owner's deck instead. (Limit once per round.)\n<elder_sign> effect: +1. You may return a card from your discard pile to your hand.",
+                "title": "<unique><name>",
+                "traits": "Sorcerer. Dreamer.",
+                "type": "investigator",
+                "willpower": "5"
+            },
+            "back": {
+                "illustration": "./images/celestial-fang-53bfc5f3-febc-492e-95be-9d37cd1ad8c5.jpg",
+                "illustration_pan_x": -20.0,
+                "illustration_pan_y": 80.0,
+                "illustration_scale": 0.429,
+                "type": "investigator_back"
+            }
+        },
+        {
+            "name": "Living Memory",
+            "id": "7c1f330b-4041-4bda-a1ad-569e26ed29de",
+            "investigator": "Akira Arisato",
+            "project_number": 11,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "3",
+                "flavor_text": "\"Nothing is truly lost until it is forgotten.\"",
+                "icons": "WQ",
+                "illustration": "./images/vera-velichko-1.jpg",
+                "illustration_pan_x": -52.0,
+                "illustration_pan_y": 281.0,
+                "illustration_scale": 1.028,
+                "illustrator": "Illus. Vera Velichko",
+                "level": "None",
+                "subtitle": "Total Recall",
+                "text": "Akira Arisato deck only.\nYou may commit the top-most skill card in your discard pile as through it were in your hand. If that card would be discarded when the test ends, place it on the bottom of your deck, instead. <i>(Limit once per turn.) </i>",
+                "title": "<unique><name>",
+                "traits": "Talent. Occult.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Liminal Breach",
+            "id": "582d8abc-3cac-469e-ac97-abd88a61ae7c",
+            "investigator": "Akira Arisato",
+            "project_number": 12,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "weakness"
+                ],
+                "flavor_text": "Many souls that have passed from our world \nwould do anything to return to it.",
+                "illustration": "./images/HeeDo-Park-onmyo.png",
+                "illustration_pan_x": -367.0,
+                "illustration_pan_y": 306.0,
+                "illustration_scale": 1.021,
+                "illustrator": "Illus. HeeDo Park",
+                "level": "None",
+                "slot": "1 Arcane",
+                "slots": [
+                    "arcane"
+                ],
+                "subtitle": "The Sundered Veil",
+                "text": "<rev> Put <name> into play with 1 doom on it.\n<action> If there is no doom on <name>: Discard it.\n<action>: Test <willpower> (5). If you succeed, remove 1 doom from <name>.",
+                "title": "<unique><name>",
+                "traits": "Blunder. Omen.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Sakura Sanada",
+            "id": "c4afb4d5-31dc-4072-b26e-a60424540ef6",
+            "investigator": "Sakura Sanada",
+            "project_number": 13,
+            "front": {
+                "name": "<unique><name>",
+                "agility": "2",
+                "classes": [
+                    "survivor"
+                ],
+                "combat": "5",
+                "flavor_text": "\"You won't live long enough to remember my name.\"",
+                "health": "9",
+                "illustration": "./images/image-removebg-preview (4).png",
+                "illustration_pan_x": -57.0,
+                "illustration_pan_y": 287.0,
+                "illustration_scale": 3.258,
+                "illustrator": "Illus. Puppeteer Lee",
+                "intellect": "2",
+                "sanity": "5",
+                "subtitle": "The Wanderer",
+                "text": "<reaction>When you play a <t>Spirit</t> card: Reduce its resource cost by 1 or gain 1 resource.\n<elder_sign> effect: +1. You may shuffle a <t>Spirit</t> card from your discard pile back into your deck.",
+                "title": "<unique><name>",
+                "traits": "Drifter.Wayfarer.",
+                "type": "investigator"
+            },
+            "back": {
+                "illustration": "./images/the-art-of-puppeteer-lee-9.jpg",
+                "illustration_pan_x": 11.0,
+                "illustration_pan_y": 67.0,
+                "type": "investigator_back"
+            }
+        },
+        {
+            "name": "Live by the Sword",
+            "id": "bb0f6eba-9550-4d2e-9fe1-e482c8449ae4",
+            "investigator": "Sakura Sanada",
+            "project_number": 14,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "4",
+                "flavor_text": "\"Anyone can die. It's living that requires courage.\"",
+                "icons": "WC",
+                "illustration": "./images/the-art-of-puppeteer-lee-6.jpg",
+                "illustration_pan_x": 117.0,
+                "illustration_pan_y": -96.0,
+                "illustration_scale": 1.879,
+                "illustrator": "Illus. Puppeteer Lee",
+                "level": "None",
+                "subtitle": "The Warrior's Code",
+                "text": "Sakura Sanada deck only.\nYou gain an additional action during your turn which can only be used to engage or fight an enemy.",
+                "title": "<unique><name>",
+                "traits": "Spirit. Pact.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Die by the Sword",
+            "id": "c1e0e8f0-3497-453c-b4fa-3c4b6fb385bd",
+            "investigator": "Sakura Sanada",
+            "project_number": 15,
+            "front": {
+                "classes": [
+                    "weakness"
+                ],
+                "flavor_text": "Death before dishonor.",
+                "illustration": "./images/rachid-lotf-rachid-lotf-paysage-267.jpg",
+                "illustration_pan_x": -137.0,
+                "illustration_pan_y": -82.0,
+                "illustration_scale": 0.883,
+                "illustrator": "Illus. Rachid Lotf",
+                "text": "<rev> Put <name> into play in your threat area.\nEnemies in your threat area get +1 fight and you deal +1 damage when you fail a skill test while fighting an enemy engaged with another investigator.\n<action> Take 2 damage or discard an <t>Ally</t> asset from your hand or play area: Discard <name>.",
+                "traits": "Pact.",
+                "type": "treachery"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Mayu Tachibana",
+            "id": "e4cccd71-ea9b-4b5c-af27-3f477cd3df39",
+            "investigator": "Mayu Tachibana",
+            "project_number": 16,
+            "front": {
+                "name": "<unique><name>",
+                "agility": "4",
+                "classes": [
+                    "parallel_mystic"
+                ],
+                "combat": "2",
+                "flavor_text": "\"I made a promise to my sister...\"",
+                "health": "7",
+                "illustration": "./images/mayu-2.png",
+                "illustration_pan_x": -73.0,
+                "illustration_pan_y": 294.0,
+                "illustration_scale": 2.52,
+                "illustrator": "Illus. Kuvshinov Ilya",
+                "intellect": "2",
+                "sanity": "7",
+                "subtitle": "The Twin",
+                "text": "<reaction> After an enemy at your location is evaded: Draw 1 card.\n<free>: Move 1 charge from Camera Obscura to another asset you control with \"uses (charges).\" (Limit once per round.)\n<elder_sign> effect: +1. If you succeed, you may place 1 charge on Camera Obscura.",
+                "title": "<unique><name>",
+                "traits": "Miskatonic. Student.",
+                "type": "investigator",
+                "willpower": "4"
+            },
+            "back": {
+                "illustration": "./images/59092ecf6b60d1d11465e21de487ebe1.jpg",
+                "illustration_pan_x": 146.0,
+                "illustration_pan_y": 97.0,
+                "type": "investigator_back"
+            }
+        },
+        {
+            "name": "Camera Obscura",
+            "id": "39d3f679-414a-4a65-acce-3c3c8aebca2d",
+            "investigator": "Mayu Tachibana",
+            "project_number": 17,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "3",
+                "flavor_text": "",
+                "icons": "WI",
+                "illustration": "./images/joan-campos-portada.jpg",
+                "illustrator": "Illus. Joan Campos",
+                "level": "None",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "subtitle": "Ethereal Viewfinder",
+                "text": "Mayu Tachibana deck only.\nYou get +1 <willpower>.\nUses (4 charges.)\n<action>: <b>Evade.</b> Add your <willpower> to your skill value for this test. If you succeed by 2 or more, you may spend 1 charge to deal 1 damage to the evaded enemy. ",
+                "title": "<unique><name>",
+                "traits": "Item. Tool. Relic. Occult.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Molochean Usurper",
+            "id": "ccf302ef-4c6f-4d53-84ee-f21136e892aa",
+            "investigator": "Mayu Tachibana",
+            "project_number": 18,
+            "front": {
+                "name": "<unique><name>",
+                "attack": "3",
+                "classes": [
+                    "weakness"
+                ],
+                "combat": "3",
+                "damage": 0,
+                "evade": "3",
+                "flavor_text": "Trapped within the perpetual twilight of Onigawa, Mayu's twin sister had aeons to realize the power of their sacred bloodline...and reclaim the fallen empire as her own.",
+                "health": "3",
+                "horror": 1,
+                "illustration": "./images/celestial-fang-descending-angel-s.jpg",
+                "illustration_pan_x": -851.0,
+                "illustration_pan_y": 1088.0,
+                "illustration_scale": 1.764,
+                "illustrator": "Illus. Celestial Fang",
+                "text": "Hunter 2.\n<pre> Bearer only.\n<name> cannot be damaged unless it is exhausted.",
+                "title": "<unique><name>",
+                "traits": "Avatar. Extradimensional.",
+                "type": "enemy"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Ancestral Favor",
+            "id": "08fbd68c-16de-4653-922c-25f6c50443e9",
+            "project_number": 23,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "flavor_text": "\"We all must pay for the violence of our ancestors.\"",
+                "icons": "Q",
+                "illustration": "./images/hou-china-2.jpg",
+                "illustration_pan_x": -1574.0,
+                "illustration_pan_y": -306.0,
+                "illustration_scale": 1.428,
+                "illustrator": "Illus. Hou China",
+                "level": "0",
+                "text": "After you commit <name> to a skill test, you may add a <blessing> token to the chaos bag.\nThe performing investigator may return all <blessing> tokens resolved during this test to the chaos bag instead of the token pool after this test ends.",
+                "traits": "Boon. Blessed.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Iscariot's Apocrypha",
+            "id": "62acfd78-89d9-4d07-ab43-a3008f07a20f",
+            "project_number": 19,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "3",
+                "flavor_text": "Even the greatest story ever told has two sides.",
+                "icons": "WI",
+                "illustration": "./images/sacredtext.png",
+                "illustration_pan_x": -48.0,
+                "illustration_pan_y": 269.0,
+                "illustration_scale": 1.182,
+                "illustrator": "Illus. Unknown",
+                "level": "0",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "subtitle": "The Lost Gospel",
+                "text": "<action> If <name> is ready: <b>Investigate.</b> If this investigation is successful and you resolved a <blessing> or <elder_sign> token, discover an additional clue from your location. As an additional cost to initiate this ability, you may exhaust this to add a <blessing> token to the chaos bag.",
+                "title": "<unique><name>",
+                "traits": "Item. Tome. Blessed. ",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Nothing Else Matters",
+            "id": "3a29ffc9-10ae-4722-89aa-4ccd89fc46bc",
+            "project_number": 24,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "flavor_text": "\"We're alive...and we're together.\"",
+                "icons": "WCA",
+                "illustration": "./images/tianqi-wang-bomb-bear-kesulu.jpg",
+                "illustration_pan_x": -1113.0,
+                "illustration_pan_y": -355.0,
+                "illustration_scale": 1.785,
+                "illustrator": "Illus. Tianqi Wang",
+                "level": "0",
+                "text": "If this test is successful, you may add Nothing Else Matters to the hand of another investigator at your location instead of discarding it after this test ends.",
+                "traits": "Innate.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Parabellum",
+            "id": "449fc1c7-54c2-4239-ac62-2f3e26a3acac",
+            "project_number": 20,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "2",
+                "flavor_text": "If you desire peace, you must prepare for war.",
+                "icons": "WC",
+                "illustration": "./images/hou-china-6.jpg",
+                "illustration_pan_x": -66.0,
+                "illustration_pan_y": 237.0,
+                "illustrator": "Illus. Hou China",
+                "level": "0",
+                "slot": "1 Arcane",
+                "slots": [
+                    "arcane"
+                ],
+                "text": "Parabellum does not ready during the upkeep phase.\n<reaction> After you fail a skill test while fighting during your turn, exhaust Parabellum: You gain an additional action this turn which can only be used to fight or engage an enemy. \n<action>: Ready Parabellum.",
+                "traits": "Ritual. Spirit.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Safe Haven",
+            "id": "168df8cc-4d34-4ea0-96eb-ab3f3fa6816e",
+            "project_number": 22,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "3",
+                "flavor_text": "",
+                "icons": "WC",
+                "illustration": "./images/florent-lebrun-shrine-path.jpg",
+                "illustration_pan_x": -1165.0,
+                "illustration_pan_y": 3.0,
+                "illustration_scale": 0.959,
+                "illustrator": "Illus. Florent Lebrun",
+                "level": "0",
+                "text": "Attach <name> to your current location. Limit 1 per location.\n<reaction> When your turn begins, if there are no enemies at the attached location: Add 1 <blessing> token to the chaos bag.\n<reaction> If <name> is ready when an enemy enters the attached location: Reveal a random token from the chaos bag. If you reveal a <blessing> token, exhaust <name> and deal 1 damage to that enemy.",
+                "traits": "Boon. Blessed.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Sofia Wallace",
+            "id": "d278b0dc-26db-4cec-8700-588ee1a52d79",
+            "project_number": 21,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "4",
+                "flavor_text": "Blessed are the peacekeepers.",
+                "health": "2",
+                "icons": "WC",
+                "illustration": "./images/george-redreev-08.jpg",
+                "illustration_pan_x": -956.0,
+                "illustration_pan_y": 169.0,
+                "illustration_scale": 0.713,
+                "illustrator": "Illus. George Redreev",
+                "level": "0",
+                "sanity": "2",
+                "slot": "Ally",
+                "subtitle": "Devout Deputy",
+                "text": "You get +1 <willpower>. \n<reaction> After you succeed at a skill test in which you resolved a <blessing> token, exhaust Sofia Wallace: Deal 1 damage to an enemy at your location.",
+                "title": "<unique><name>",
+                "traits": "Ally. Police. Blessed.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Coordinated Infiltration",
+            "id": "61dde81d-a4eb-48b3-b071-0aad0e696c7d",
+            "project_number": 26,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "0",
+                "flavor_text": "\"They'll never see us coming.\"",
+                "icons": "WA",
+                "illustration": "./images/rudy-parfaite-sevenninja-lyinginambush-03.jpg",
+                "illustration_pan_x": -143.0,
+                "illustration_pan_y": -218.0,
+                "illustration_scale": 1.567,
+                "illustrator": "Illus. Rudy Parfaite",
+                "level": "1",
+                "text": "Echo 1 <i>(until the end of the round, each other investigator may play <name> from its owner's discard pile once.) </i>\nChoose a connecting location. Each investigator may pay 1 resource to move one location towards the chosen location.",
+                "traits": "Tactic. Tandem.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Someone Your Own Size",
+            "id": "0973d633-0bd7-4222-a024-95de00f9397c",
+            "project_number": 25,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "2",
+                "flavor_text": "\"You'll have to go through me, first.\"",
+                "icons": "WC",
+                "illustration": "./images/z-w-gu-12web.jpg",
+                "illustration_pan_x": -31.0,
+                "illustration_pan_y": 242.0,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "1",
+                "text": "Limit 1 <t>Posture</t> per investigator. \n<reaction> When an enemy would attack another investigator at your location <i>(before resolving that attack)</i>, exhaust <name>: <b>Fight.</b> This action targets the attacking enemy. Ignore the retaliate keyword for this attack.",
+                "traits": "Posture.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Better Late Than Never",
+            "id": "b60c03f5-1c2f-4dfd-a2cd-a4f6bda86794",
+            "project_number": 27,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "5",
+                "flavor_text": "\"They always did have a penchant for the dramatic...\"",
+                "icons": "WQ",
+                "illustration": "./images/david-benzal-batlle-sam.jpg",
+                "illustration_pan_x": -479.0,
+                "illustration_pan_y": -81.0,
+                "illustration_scale": 1.839,
+                "illustrator": "Illus. David Benzai",
+                "level": "2",
+                "text": "Echo 1 <i>(until the end of the round, each other investigator may play <name> from its owner's discard pile once.) </i>\nSearch your deck for an <t>Ally</t> asset, then set it aside, shuffle your deck, and place the set-aside card on top of your deck. Reduce the cost of <name> by 1 for each doom in play.",
+                "traits": "Tactic. Tandem.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "The Obsidian Manifold",
+            "id": "580377bd-7222-4c67-8f6b-3f7473ea8de8",
+            "project_number": 28,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "3",
+                "flavor_text": "The surface of the cube writhes \nas it struggles to contain infinite possibilities.",
+                "icons": "QQQ",
+                "illustration": "./images/forgotten_black_cube_by_thegameworld_ddtvzfl-fullview.jpg",
+                "illustration_pan_x": -24.0,
+                "illustration_pan_y": -173.0,
+                "illustration_scale": 0.783,
+                "illustrator": "Illus. TheGameWorld",
+                "level": "3",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "subtitle": "Noneuclidean Conduit",
+                "text": "Limit 1 per deck. \n<free> Discard The Obsidian Manifold: Search your deck for an asset that takes up at least 1 hand slot and draw it. You may immediately play that asset, reducing its cost by 3. Shuffle your deck.",
+                "title": "<unique><name>",
+                "traits": "Item. Relic. Occult.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Untouchable",
+            "id": "f60f61c7-ff99-448c-a343-7dfbc1ed63ec",
+            "project_number": 29,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "flavor_text": "\"Bravery simply means <br>that you are afraid of the right things.\"",
+                "icons": "QQ",
+                "illustration": "./images/K6FfNIp.jpeg",
+                "illustration_pan_x": 83.0,
+                "illustration_pan_y": -505.0,
+                "illustration_scale": 1.217,
+                "illustrator": "Illus. Mingchen Shen",
+                "level": "2",
+                "text": "Commit only to a skill test you are performing.\nIf this test fails, you may take 1 direct damage to attempt this test again <i>(after resolving all effects from the failed test)</i>, committing Indomitable to it.",
+                "traits": "Innate. Developed.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Martyrdom",
+            "id": "7fcc44e2-f4d5-4e3d-a718-ee35be18dcf9",
+            "project_number": 30,
+            "front": {
+                "classes": [
+                    "guardian"
+                ],
+                "cost": "0",
+                "flavor_text": "You always have something left to lose.",
+                "icons": "QQ",
+                "illustration": "./images/download_2.jpg",
+                "illustration_pan_x": -248.0,
+                "illustration_pan_y": -501.0,
+                "illustration_scale": 0.658,
+                "illustrator": "Illus. Alice Rose",
+                "level": "1",
+                "text": "Fast. Play only when another investigator would be assigned damage and/or horror that would defeat them.\nInstead you take the damage and/or horror. For each point of damage or horror taken this way add 1<blessing> token to the chaos bag. You are defeated.",
+                "traits": "Tactic. Blessed.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Adopt and Adapt",
+            "id": "9c0caf3b-7a5b-484f-a15c-b8f7cc282e82",
+            "project_number": 36,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "flavor_text": "\"No one knows what it means to hunt well like the hunted.\"",
+                "icons": "IA",
+                "illustration": "./images/floris-van-der-peet-deer-final-web.jpg",
+                "illustration_pan_x": -28.0,
+                "illustration_pan_y": -43.0,
+                "illustration_scale": 1.703,
+                "illustrator": "Illus. Floris van der Peet",
+                "level": "0",
+                "text": "Adopt and Adapt gains <wild> for each enemy at the performing investigator's location and each connecting location.\nNon-<t>Elite</t> enemies at the performing investigator's location lose retaliate and alert for the duration of this skill test.",
+                "traits": "Practiced.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "First Principles",
+            "id": "7cc5dd71-8417-4b19-b0cd-42cee41c71e8",
+            "project_number": 32,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "0",
+                "flavor_text": "All death is certain.",
+                "icons": "WI",
+                "illustration": "./images/z-wu--fp.jpg",
+                "illustration_pan_x": -328.0,
+                "illustration_pan_y": -97.0,
+                "illustration_scale": 0.585,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "0",
+                "text": "Fast. Play after you assign damage to your investigator.\nDiscover 1 clue from your location.",
+                "traits": "Insight.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Kasumi Katsura",
+            "id": "fdedf4b7-c35c-4527-a3d9-a972e26d52a4",
+            "project_number": 31,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "4",
+                "flavor_text": "\"I will restore the honor of my house, \nno matter what it takes.\"",
+                "health": "2",
+                "icons": "WA",
+                "illustration": "./images/femaleninja5.jpg",
+                "illustration_pan_x": -69.0,
+                "illustration_pan_y": 275.0,
+                "illustration_scale": 0.483,
+                "illustrator": "Illus. Hou China",
+                "level": "0",
+                "sanity": "2",
+                "slot": "Ally",
+                "subtitle": "Last Ranger of August",
+                "text": "You get +1 <agility>.\n<action> If you are not engaged with an enemy, exhaust <name>: Deal 1 damage to an enemy at your location or a connecting location.",
+                "title": "<unique><name>",
+                "traits": "Ally. Hunter. Blessed.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "One Way to Find Out",
+            "id": "bc0f6eb7-5e8e-4598-a0aa-39f1f5bfaf00",
+            "project_number": 33,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "2",
+                "flavor_text": "Fortune favors the bold.",
+                "icons": "II",
+                "illustration": "./images/Trust Your Gut_2.png",
+                "illustration_pan_x": -21.0,
+                "illustration_pan_y": -533.0,
+                "illustration_scale": 2.072,
+                "illustrator": "Illus. Jeffrey Smith",
+                "level": "1",
+                "text": "Play only as your first action.\nChoose an unrevealed location that is connected to a revealed location and move to it. Then, if there is at least 1 clue at that location, take an investigate action. If this investigation fails, take 2 horror.",
+                "traits": "Spirit. Bold.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Symbolic Enigma",
+            "id": "a714c1ad-75f0-4808-898f-613e490cd516",
+            "project_number": 34,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "X",
+                "flavor_text": "\"The mind of your enemy \nwraps its secrets in its symbols.\"",
+                "icons": "Q",
+                "illustration": "./images/imx-ud-din-watchful.jpg",
+                "illustration_pan_x": -418.0,
+                "illustration_pan_y": -8.0,
+                "illustration_scale": 0.814,
+                "illustrator": "Illus. Imad Awan",
+                "level": "0",
+                "text": "Investigators at your location draw a total of X cards, distributed as you wish. X is the shroud value of your current location.",
+                "traits": "Insight. Occult.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Visual Calculus",
+            "id": "3132710c-f541-4999-8ace-b68dd97ce3a7",
+            "project_number": 35,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "1",
+                "flavor_text": "All you need is a change in perspective.",
+                "icons": "IA",
+                "illustration": "./images/insight.png",
+                "illustration_pan_x": 11.0,
+                "illustration_pan_y": -564.0,
+                "illustration_scale": 2.349,
+                "illustrator": "Illus. Jodeee",
+                "level": "0",
+                "text": "<b>Investigate.</b> Choose a connecting location with the most clues and add the shroud value of the chosen location to your location's shroud value for this test. If you succeed, discover an additional clue from a connecting location.",
+                "traits": "Insight.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Field Autopsy",
+            "id": "725b6e3a-bd05-4599-bdfa-8bfc1ee03342",
+            "project_number": 38,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "X",
+                "flavor_text": "<size 7.3>\"All I need is a sharp knife and some smelling salts...\"",
+                "icons": "WI",
+                "illustration": "./images/vladyslava-hladkova-authopsy01.jpg",
+                "illustration_pan_x": 0.0,
+                "illustration_pan_y": 0.0,
+                "illustration_scale": 0.856,
+                "illustrator": "Illus. Vladyslava Hladkova",
+                "level": "3",
+                "text": "Fast. Play after an enemy is defeated at your location.\n<b>Investigate.</b> You get +X <intellect> for this investigation and if you succeed, you may discover up to X additional clues from your location. X is the defeated enemy's printed horror value. ",
+                "traits": "Insight. Science.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Trailblazer",
+            "id": "03c2040d-e209-4b29-a1a5-a5d2fec310b2",
+            "project_number": 37,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "2",
+                "flavor_text": "\"What's the worst that could happen?\"",
+                "icons": "IA",
+                "illustration": "./images/hou-china-.jpg",
+                "illustration_pan_x": -462.0,
+                "illustration_pan_y": 225.0,
+                "illustration_scale": 0.527,
+                "illustrator": "Illus. Hou China",
+                "level": "1",
+                "text": "Limit 1 <t>Posture</t> per investigator. \n<reaction> When an enemy would attack you, place 1 of your clues on your location and exhaust <name>: Cancel that attack.",
+                "traits": "Posture.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Reason to Believe",
+            "id": "4172b6a8-367d-49d2-82fd-b6b8117953c0",
+            "project_number": 39,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "2",
+                "flavor_text": "Some things defy rational explanation.",
+                "icons": "WQ",
+                "illustration": "./images/xiaofan-zhang-marchofthespirits-resized.jpg",
+                "illustration_pan_x": -41.0,
+                "illustration_pan_y": 232.0,
+                "illustrator": "Illus. Xiaofan Zhang",
+                "level": "2",
+                "text": "<reaction> After you resolve at least 1 <blessing> or <elder_sign> token during a successful investigation, exhaust <name>: Discover an additional clue from your location.",
+                "traits": "Paradox. Blessed.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Method to the Madness",
+            "id": "85bd2459-a888-4022-b30e-968d5b53a243",
+            "project_number": 40,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "2",
+                "flavor_text": "\"No, I don't know what I'm doing... That's why it's going to work.\"",
+                "icons": "QQ",
+                "illustration": "./images/ihor-reshetnikov-aberrance-10-x2.jpg",
+                "illustration_pan_x": 11.0,
+                "illustration_pan_y": -1002.0,
+                "illustration_scale": 0.957,
+                "illustrator": "Illus. Ihor Reshetnikov",
+                "level": "3",
+                "text": "Fast. Uses (2 secrets).\n<reaction> After you assign any amount of horror to your investigator: Place that many secrets on <name>.\n<free> Spend X secrets and exhaust <name>: You get +X skill value for this test.",
+                "traits": "Talent.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Terrible Symmetry",
+            "id": "9f49320c-abfb-4040-9919-bda07d157682",
+            "project_number": 41,
+            "front": {
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "0",
+                "flavor_text": "Nothing ever ends.",
+                "icons": "WIQ",
+                "illustration": "./images/olga-orlova-l3-a.jpg",
+                "illustration_pan_x": -236.0,
+                "illustration_pan_y": 22.0,
+                "illustration_scale": 1.172,
+                "illustrator": "Illus. Olga Orlova",
+                "level": "4",
+                "text": "Fast. Play only when your turn begins.\nDiscard all non-weakness cards from your hand. Until the end of the round, you may play other event cards in your discard pile as though they were in your hand. If you do and they would be discarded, shuffle them into your deck instead.",
+                "traits": "Insight. Spirit.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Geometric Unity",
+            "id": "b560e7b0-fddd-42d6-a791-c7b7c954b5cd",
+            "project_number": 42,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "seeker"
+                ],
+                "cost": "3",
+                "flavor_text": "\"The source code of the universe describes \na purely geometric operating system.\"",
+                "icons": "WIQ",
+                "illustration": "./images/emilio-grasso-grand-armillary.jpg",
+                "illustration_pan_x": -744.0,
+                "illustration_pan_y": -65.0,
+                "illustration_scale": 1.3,
+                "illustrator": "Illus. Emilio Grasso",
+                "level": "5",
+                "slot": "1 Arcane",
+                "slots": [
+                    "arcane"
+                ],
+                "subtitle": "The Final Theorem",
+                "text": "<reaction> After you successfully investigate, exhaust <name>: Discover a clue from a revealed location with a shroud value lower than the lowest shroud value among all locations you discovered a clue from this turn.",
+                "title": "<unique><name>",
+                "traits": "Augury. Occult.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "“Banzai\" Stiletto",
+            "id": "5140d76b-e248-4141-abb9-a4fe50f430c2",
+            "project_number": 52,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "4",
+                "flavor_text": "\"What do we say to the tariff collectors, boys? Not today!\"",
+                "health": "2",
+                "icons": "CA",
+                "illustration": "./images/hou-china-8.jpg",
+                "illustration_pan_x": -356.0,
+                "illustration_pan_y": 234.0,
+                "illustration_scale": 0.537,
+                "illustrator": "Illus. Hou China",
+                "level": "0",
+                "sanity": "2",
+                "slot": "Ally",
+                "subtitle": "Savvy Smuggler",
+                "text": "You get +1 <combat>.\n<reaction> After you defeat an enemy, exhaust \"Banzai\" Stiletto: Gain 1 resource.",
+                "title": "<unique><name>",
+                "traits": "Ally. Sailor. Criminal.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Escape Rope",
+            "id": "b023a06f-2ec7-48ab-87c1-07022f7a09d3",
+            "project_number": 49,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "\"You'll be fine. Just don't look down.\"",
+                "icons": "A",
+                "illustration": "./images/fantasy-girl-climbing-through-the-waterfall-fe.jpg",
+                "illustration_pan_x": -847.0,
+                "illustration_pan_y": -22.0,
+                "illustration_scale": 1.37,
+                "illustrator": "Illus. Dennis Fröhlich",
+                "level": "0",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "text": "<free> If you are not engaged with an enemy, exhaust <name>: Choose a revealed connecting location and test <agility> (X), where X is the chosen location's shroud value. If you succeed, move to the chosen location.",
+                "traits": "Item. Tool.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Honed Shuriken",
+            "id": "19b2b8f5-2f00-412d-b74a-3413c6353979",
+            "project_number": 50,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "Before their use was outlawed and the art became largely forgotten, over fifty different schools of shurikenjutsu were practiced.",
+                "icons": "CA",
+                "illustration": "./images/a609a01d6262346edbcc03ca3f4110ba.jpg",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": -134.0,
+                "illustration_scale": 1.879,
+                "illustrator": "Illus. Joel Hustak",
+                "level": "0",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "text": "Uses (4 ammo). If <name> has no ammo, discard it.\n<action> If you are not engaged with an enemy, spend 1 ammo: <b>Fight.</b> Add your <agility> to your skill value for this attack. If you succeed by 2 or more, this attack deals +1 damage.",
+                "traits": "Item. Tool. Weapon. Ranged. Illicit.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Make My Own Luck",
+            "id": "2edf73d2-88e1-4d29-8e39-695d1dbc991f",
+            "project_number": 54,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "flavor_text": "\"Read ’em and weep!\"",
+                "icons": "Q",
+                "illustration": "./images/Hanley-Leng-3d-art-mahjong-Маджонг-3934270.jpeg",
+                "illustration_pan_x": -628.0,
+                "illustration_pan_y": -194.0,
+                "illustration_scale": 1.529,
+                "illustrator": "Illus. Hanley Leng",
+                "level": "0",
+                "text": "Before resolving chaos tokens for this test, the performing investigator may return one revealed chaos token to the chaos bag and reveal two additional chaos tokens. If this skill test is successful, the performing investigator gains 2 resources.",
+                "traits": "Fortune. Gambit.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Marked for Death",
+            "id": "708d3c69-2d92-4461-91a3-260102ba6919",
+            "project_number": 53,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "0",
+                "flavor_text": "It is only dishonorable to attack an unaware \nadversary if you aren't getting paid for it.",
+                "icons": "A",
+                "illustration": "./images/inshadows_by_davidhueso_d5y3pvz-fullview_2.jpg",
+                "illustration_pan_x": -60.0,
+                "illustration_pan_y": -146.0,
+                "illustration_scale": 0.672,
+                "illustrator": "Illus. David Hueso",
+                "level": "0",
+                "text": "Fast. Play only when a non-<t>Elite</t> enemy enters play. Attach <name> to that enemy. Limit 1 per enemy.\nThe attached enemy gets –1 fight. \n<reaction> After you defeat the attached enemy: Gain 2 resources.",
+                "traits": "Task. Illicit.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Trick Limb",
+            "id": "2c58fd16-3eeb-4423-9b0a-3e29fa49bba3",
+            "project_number": 51,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "rogue"
+                ],
+                "flavor_text": "<size 7.6>The clockwork appendage contains several hidden compartments.",
+                "illustration": "./images/jonathon-bick-cinematic.jpg",
+                "illustration_pan_x": -375.0,
+                "illustration_pan_y": -46.0,
+                "illustration_scale": 1.3,
+                "illustrator": "Illus. Jonathon Bick",
+                "level": "0",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "subtitle": "Disarmed and Dangerous",
+                "text": "Permanent. Purchase at deck creation.\nWhen you purchase <name>, suffer 2 physical trauma.\nYou have 3 additional hand slots, which can only be used to hold <t>Tool</t> assets that take up exactly 1 hand slot.",
+                "title": "<unique><name>",
+                "traits": "Item. Prosthesis.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Charcoal Grease",
+            "id": "3407777e-4d5b-473c-bc24-3289354c7c56",
+            "project_number": 55,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "\"A gauntlet packed with gunpowder can be a \npowerful tool...in the right hands.\"",
+                "icons": "IC",
+                "illustration": "./images/anthony-lozada-jwarrior2100.jpg",
+                "illustration_pan_x": 116.0,
+                "illustration_pan_y": 20.0,
+                "illustration_scale": 1.281,
+                "illustrator": "Illus. Anthony Lozada",
+                "level": "1",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "text": "<reaction> When you initiate a fight ability on a <t>Melee</t> asset you control, exhaust Charcoal Grease: This attack deals +1 damage. ",
+                "traits": "Item. Tool.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Insult to Injury",
+            "id": "005db21e-1b34-4146-99d5-501ea9fb7ed5",
+            "project_number": 56,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "Sometimes, it's just about sending a message.",
+                "icons": "WA",
+                "illustration": "./images/4876f9b0948fb9c9755d10a11da7064d.png",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": -129.0,
+                "illustration_scale": 1.409,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "1",
+                "text": "Limit 1 <t>Posture</t> per investigator. \n<reaction> After dealing damage to a non-<t>Elite</t> enemy while fighting, exhaust <name>: Automatically evade the damaged enemy.",
+                "traits": "Posture.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Hidden Blade",
+            "id": "c834d25a-05bb-42b4-a20e-bf6c8f088bdf",
+            "project_number": 57,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "\"I'm unarmed, see? Have a closer look...\"",
+                "icons": "CA",
+                "illustration": "./images/pickman7546958583026548744.png",
+                "illustration_pan_x": -290.0,
+                "illustration_pan_y": 199.0,
+                "illustration_scale": 1.321,
+                "illustrator": "Illus. Qi Nan Kam",
+                "level": "2",
+                "slot": "1 Hand",
+                "text": "Uses (3 supplies). \n<free> Spend 1 supply and exhaust <name>: Fight. This attack uses <agility> instead of  <combat>. This attack may only target an enemy that is not engaged with you and automatically succeeds if targeting an enemy with 1 remaining health.",
+                "traits": "Item. Tool. Illicit.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Mirror Image",
+            "id": "c4130872-028f-46a7-9acc-67f61daf21ca",
+            "project_number": 58,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "Don't believe everything you see.",
+                "icons": "AQ",
+                "illustration": "./images/2335ff67d5cb47879da832319404ab57.jpg",
+                "illustration_pan_x": -37.0,
+                "illustration_pan_y": 16.0,
+                "illustration_scale": 1.387,
+                "illustrator": "Illus. Unknown",
+                "level": "3",
+                "text": "Fast. Play only when your turn begins.\nEcho 1 <i>(until the end of the round, each other investigator may play <name> from its owner's discard pile once.)</i> \nUntil the end of the round, whenever you take a basic fight, basic evade, or move action, you may take that action again <i>(unless that action was taken via this effect)</i>.",
+                "traits": "Trick. Bold. Tandem.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Sapphire and Lapis",
+            "id": "cd37a9a4-764e-4f0c-8bb5-0f95f6d76ca6",
+            "project_number": 59,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "4",
+                "flavor_text": "",
+                "icons": "CCAA",
+                "illustration": "./images/Untitled-new.png",
+                "illustration_pan_x": 119.0,
+                "illustration_pan_y": 77.0,
+                "illustration_scale": 2.606,
+                "illustrator": "Illus. Team Ninja",
+                "level": "4",
+                "slot": "2 Hands",
+                "slots": [
+                    "hands"
+                ],
+                "subtitle": "Two Souls",
+                "text": "<action> If <name> is ready: <b>Fight.</b> Add your <agility> to your skill value for this attack. If you succeed by 2 or more, this attack deals +1 damage and you may exhaust <name> to fight again. \n<reaction> After you are attacked by an enemy during the enemy phase, exhaust <name>: <b>Fight.</b> Add your <agility> to your skill value for this attack. This attack targets the attacking enemy.",
+                "title": "<unique><name>",
+                "traits": "Item. Relic. Weapon. Melee.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Full Count",
+            "id": "bd61dc6c-0577-443b-abfd-c9b78825f789",
+            "project_number": 60,
+            "front": {
+                "classes": [
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "\"It's not gambling! It's just...counting.\"",
+                "icons": "WIQ",
+                "illustration": "./images/cardcounting_2.png",
+                "illustration_pan_x": 62.0,
+                "illustration_pan_y": -189.0,
+                "illustration_scale": 1.346,
+                "illustrator": "Illus. Fay Dalton",
+                "level": "5",
+                "subtitle": "Keeping Score",
+                "text": "<For> At the end of your turn: Test <intellect> (X), where X is the number of tokens sealed on <name>. If you fail, release all tokens sealed here. \n<reaction> When a non-<fail> chaos token would be returned to the chaos bag, if it was not released from a card, exhaust <name>: Seal that token here, instead.",
+                "title": "<unique><name>",
+                "traits": "Talent. Illicit.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Akane Amada",
+            "id": "0dee601f-4223-4fb0-8101-5d872bcbf92f",
+            "project_number": 61,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "2",
+                "flavor_text": "<size 7>Akane's appreciation of live music began as a child, when she observed a beautiful young bard banish a vengeful spirit from her village.",
+                "health": "2",
+                "icons": "Q",
+                "illustration": "./images/spiritcaller-main.jpg",
+                "illustration_pan_x": 33.0,
+                "illustration_pan_y": -168.0,
+                "illustration_scale": 1.115,
+                "illustrator": "Illus. Shinotamar",
+                "level": "0",
+                "sanity": "2",
+                "slot": "Ally",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Mother of Melodies",
+                "text": "<reaction> When an enemy would perform an attack of opportunity against an investigator at your location, exhaust <name>: Cancel that attack.\n<reaction> After an enemy is evaded at your location, exhaust <name>: Gain 1 resource.",
+                "title": "<unique><name>",
+                "traits": "Ally. Patron. Performer.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Exorcism",
+            "id": "bd93f78d-6e18-49e6-b970-c6c4814d9ccb",
+            "project_number": 62,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "3",
+                "flavor_text": "\"You don't belong in this world!\"",
+                "icons": "WC",
+                "illustration": "./images/FHsCXei.jpg",
+                "illustration_pan_x": -120.0,
+                "illustration_pan_y": -51.0,
+                "illustration_scale": 0.987,
+                "illustrator": "Illus. Coffeedog7",
+                "level": "0",
+                "slot": "1 Arcane",
+                "slots": [
+                    "arcane"
+                ],
+                "text": "<action>: <b>Fight.</b> This attack uses <willpower> instead of <combat>. If you resolve a <blessing> or <elder_sign> token during this skill test or if this attack targets a <t>Spectral</t> or <t>Yokai</t> enemy, it deals +1 damage. ",
+                "traits": "Spell. Blessed.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Hidden Potential",
+            "id": "92ee06dc-841f-4dee-b070-7ba1c2f9f00e",
+            "project_number": 66,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "0",
+                "flavor_text": "\"There are no limits. Everything is permitted.\"",
+                "icons": "W",
+                "illustration": "./images/connie-bi-1.jpg",
+                "illustration_pan_x": -364.0,
+                "illustration_pan_y": -114.0,
+                "illustration_scale": 1.592,
+                "illustrator": "Illus. Connie Bi",
+                "level": "0",
+                "text": "As an additional cost to play <name>, discard 2 non-weakness cards from your hand or play area.\nDraw 3 cards. This action does not provoke attacks of opportunity.",
+                "traits": "Spirit.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Parasitic Host",
+            "id": "b2c4b5c6-4273-4c51-900f-bcfa14570049",
+            "project_number": 63,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "4",
+                "flavor_text": "",
+                "health": "3",
+                "icons": "C",
+                "illustration": "./images/tooth-wu-daoshi-2-1-23232332336666 (1).jpg",
+                "illustration_pan_x": -692.0,
+                "illustration_pan_y": 225.0,
+                "illustration_scale": 1.185,
+                "illustrator": "Illus. Tooth Wu",
+                "level": "0",
+                "sanity": "<dash>",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "subtitle": "Dark Passenger",
+                "text": "<action> If <name> is ready: <b>Fight.</b> You get +2 <combat> for this attack. If this attack is successful, you may take 1 damage to have this attack deal +1 damage, and if this attack defeats an enemy, you may exhaust <name> to heal 1 damage from it.\n<for> When your turn ends: If you did not successfully fight with Parasitic Host this turn, test <willpower> (3). If you fail, Parasitic Host deals 1 damage to you.",
+                "title": "<unique><name>",
+                "traits": "Symbiote. Pact.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Remote Viewing",
+            "id": "fd3f62cd-92b6-4083-af7c-ce7a8bbbf433",
+            "project_number": 64,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "3",
+                "flavor_text": "\"I have eyes everywhere.\"",
+                "icons": "Q",
+                "illustration": "./images/benjamin-weustemaat-eye-of-chaos-final-assmall.jpg",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": 4.0,
+                "illustration_scale": 0.734,
+                "illustrator": "Illus. Benjamin Weustemaat",
+                "level": "0",
+                "slot": "1 Arcane",
+                "slots": [
+                    "arcane"
+                ],
+                "text": "<free> Exhaust <name>: Look at either the top card of the encounter deck, the top card of an investigator's deck, or the revealed side of an unrevealed connecting location.",
+                "traits": "Spell. Augury. ",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Spellbinding Seance",
+            "id": "9b13cd9e-e6f9-4c4b-a04b-84916d8ebfcb",
+            "project_number": 65,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "2",
+                "flavor_text": "Taking a secret to your grave just isn't enough these days.",
+                "icons": "WI",
+                "illustration": "./images/livia-prima-princess-of-ghouls-x.jpg",
+                "illustration_pan_x": -207.0,
+                "illustration_pan_y": -294.0,
+                "illustration_scale": 1.015,
+                "illustrator": "Illus. Livia Prima",
+                "level": "0",
+                "slot": "1 Arcane",
+                "slots": [
+                    "arcane"
+                ],
+                "text": "Uses (3 charges). \n<reaction> When an enemy is defeated at your location, spend 1 charge from <name>: Discover 1 clue at your location.",
+                "traits": "Spell. Ritual.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Fan the Flames",
+            "id": "03b8a342-ceaa-425e-b011-497bc98fa8e3",
+            "project_number": 67,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "2",
+                "flavor_text": "\"You've already given me everything I need.\"",
+                "icons": "W",
+                "illustration": "./images/hou-china-4.jpg",
+                "illustration_pan_x": -54.0,
+                "illustration_pan_y": 245.0,
+                "illustration_scale": 0.574,
+                "illustrator": "Illus. Hou China",
+                "level": "1",
+                "text": "Limit 1 <t>Posture</t> per investigator. \n<reaction> After an enemy engages you, exhaust <name>: Choose a <mystic> asset you control with \"uses (charges)\" and test <willpower> (X), where X is the number of charges on the chosen asset. If you succeed, place a charge on the chosen asset.  ",
+                "traits": "Posture.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Rope Effigy",
+            "id": "76a8cc35-40be-45a3-bc91-c6501d165644",
+            "project_number": 68,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "2",
+                "flavor_text": "Wara ningy? are used in a number of rituals, most often combined with something from the intended recipient of a curse, such as a piece of hair. ",
+                "icons": "WC",
+                "illustration": "./images/nevoangelo-art-jigoku-shoujo-2017.jpg",
+                "illustration_pan_x": -871.0,
+                "illustration_pan_y": 206.0,
+                "illustration_scale": 1.247,
+                "illustrator": "Illus. Nevoangelo",
+                "level": "1",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "text": "<reaction> After an enemy enters play, exhaust <name>: Seal 1 <curse> token from the chaos bag on that enemy.\n<action> Choose an enemy with a <curse> token sealed on it: <b>Parley.</b> Deal 1 damage to the chosen enemy. If this effect defeats an enemy, you may return a <curse> token sealed on it to the token pool.",
+                "traits": "Item. Occult. Cursed.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Flicker",
+            "id": "dabeca85-ba12-4f5d-a0be-4c6f43754dbb",
+            "project_number": 69,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "1",
+                "flavor_text": "\"Wait. Something's wrong...\"",
+                "icons": "WQ",
+                "illustration": "./images/FDwYWPNVgAEAc56.jpeg",
+                "illustration_pan_x": 0.0,
+                "illustration_pan_y": 3.0,
+                "illustration_scale": 1.142,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "2",
+                "text": "Fast. Play during any <free> window.\nChoose a non-weakness asset you control and return it to its owner's hand.",
+                "traits": "Augury.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Surrender to Madness",
+            "id": "78839405-6dc5-4f69-9b3f-951d850977a6",
+            "project_number": 70,
+            "front": {
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "X",
+                "flavor_text": "If you can't beat them, f'taghn.",
+                "icons": "QQ",
+                "illustration": "./images/martin-de-diego-eldritch-whisper15-by-almanegra-db5jgo8.jpg",
+                "illustration_pan_x": -1.0,
+                "illustration_pan_y": -110.0,
+                "illustration_scale": 1.644,
+                "illustrator": "Illus. Martin de Diego",
+                "level": "2",
+                "text": "Fast. Play only during your turn.\nTake X horror (to a maximum of 3).\nUntil the end of your turn, you get +X to all skills.",
+                "traits": "Gambit. Occult.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Sidereal Schism",
+            "id": "72c854fc-e31b-415f-bcd8-0f8c7ac0d6d4",
+            "project_number": 71,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "mystic"
+                ],
+                "flavor_text": "As above, so below.",
+                "illustration": "./images/eternity.jpg",
+                "illustration_pan_x": 72.0,
+                "illustration_pan_y": -250.0,
+                "illustration_scale": 1.072,
+                "illustrator": "Illus. Unknown",
+                "level": "4",
+                "subtitle": "Defy the Stars",
+                "text": "Permanent. \n<reaction> When the game begins: Reveal tokens from the chaos bag until you reveal a <skull>-, <cultist>-, <tablet>-, or <elder_thing>-token. You may seal that token here. ",
+                "title": "<unique><name>",
+                "traits": "Fortune.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Eventide",
+            "id": "a2b00555-4c7b-4753-b0b5-3ccb1a7ec0be",
+            "project_number": 72,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "mystic"
+                ],
+                "cost": "4",
+                "flavor_text": "In brightest day, or blackest night.",
+                "icons": "WCQ",
+                "illustration": "./images/gwyneth-n-skehan-moonlight-02.jpg",
+                "illustration_pan_x": -267.0,
+                "illustration_pan_y": 261.0,
+                "illustration_scale": 0.961,
+                "illustrator": "Illus. Gwyneth Skehan",
+                "level": "5",
+                "slot": "2 Hands",
+                "slots": [
+                    "hands"
+                ],
+                "subtitle": "Moonlight Cleaver",
+                "text": "<for> When <name> enters play: Place 1 doom on it.\n<action>: <b>Fight.</b> Add your <willpower> to your skill value for this attack. If Eventide has doom on it, this attack deals +2 damage. Otherwise, this attack deals +1 damage. If this attack defeats an enemy with doom on it, you may move that doom to Eventide.",
+                "title": "<unique><name>",
+                "traits": "Item. Relic. Weapon.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Bury the Light",
+            "id": "3f1f2fd8-4c94-4707-bea9-ca76cb2b79b5",
+            "project_number": 75,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "0",
+                "flavor_text": "Those who never love give no hostage to fortune.",
+                "icons": "WIA",
+                "illustration": "./images/543064-warrior-fantasy_art-armor-sword-samurai-Japanese_kimono_2.jpg",
+                "illustration_pan_x": -188.0,
+                "illustration_pan_y": 12.0,
+                "illustration_scale": 1.328,
+                "illustrator": "Illus. Dao Trong Le",
+                "level": "0",
+                "text": "Fast. Play only during your turn.\nAs an additional cost to play <name>, discard a non-weakness asset that takes up at least 1 ally slot from your hand or play area.\nGain X resources, where X is the discarded asset's printed resource cost.",
+                "traits": "Spirit.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Give and Take",
+            "id": "b5b76592-8122-4f8a-a69f-f22f30ea4429",
+            "project_number": 73,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "0",
+                "flavor_text": "\"C'mon! Just let me hold it for a minute...\"",
+                "icons": "Q",
+                "illustration": "./images/hou-china-5.jpg",
+                "illustration_pan_x": -503.0,
+                "illustration_pan_y": 160.0,
+                "illustration_scale": 0.677,
+                "illustrator": "Illus. Hou China",
+                "level": "0",
+                "text": "<free> Give control of <name> to another investigator at your location and exhaust <name>: Take control of a <t>Item</t> asset controlled by that investigator.",
+                "traits": "Favor.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Kentaro Kobayashi",
+            "id": "f3abd9e9-86f7-4457-8a14-64667e8ec6ef",
+            "project_number": 74,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "3",
+                "flavor_text": "\"Get out of my kitchen!\"",
+                "health": "2",
+                "icons": "Q",
+                "illustration": "./images/mingchen-shen-spicy32final.jpg",
+                "illustration_pan_x": -79.0,
+                "illustration_pan_y": 230.0,
+                "illustration_scale": 0.856,
+                "illustrator": "Illus. Mingchen Shen",
+                "level": "0",
+                "sanity": "2",
+                "slot": "Ally",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Manic Mixologist",
+                "text": "You have 1 additional hand slot, which can only be used to hold a <t>Tool</t> asset. \n<action><action>: Heal 1 damage. This ability may be activated by any investigator at your location.",
+                "title": "<unique><name>",
+                "traits": "Ally. Possessed.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Light the Way",
+            "id": "75dfcb27-2c9d-4900-bd30-319182e1e3a9",
+            "project_number": 76,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "1",
+                "flavor_text": "Caution is a luxury you simply cannot afford.",
+                "icons": "WIA",
+                "illustration": "./images/2883182-fantasy-art-digital-art-artwork-women-lantern-sea-rock-clouds-trees-dark-lights___fantasy-wallpapers.jpg",
+                "illustration_pan_x": -82.0,
+                "illustration_pan_y": 5.0,
+                "illustration_scale": 0.972,
+                "illustrator": "Illus. Unknown",
+                "level": "0",
+                "text": "Fast. Play when the investigation phase begins.\nUntil the end of the round, other investigators may commit cards to tests you perform as though they were at your location and cards committed by other investigators to tests you perform gain <wild>.",
+                "traits": "Spirit. Bold.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Now or Never",
+            "id": "bd9954b9-1fdf-4645-a381-6af114856601",
+            "project_number": 78,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "flavor_text": "There is no shame in defeat, \nso long as the spirit remains unconquered.",
+                "icons": "Q",
+                "illustration": "./images/orly-wanders-samuka.jpg",
+                "illustration_pan_x": -987.0,
+                "illustration_pan_y": 238.0,
+                "illustration_scale": 1.824,
+                "illustrator": "Illus. Orly Wanders",
+                "level": "0",
+                "text": "Max 1 committed per skill test.\n<name> gains <wild> <wild> if the performing investigator has failed at least one skill test this round.",
+                "traits": "Innate.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Trawl the Shallows",
+            "id": "acb6f2e0-8dad-4454-a0a0-a068aa2e606a",
+            "project_number": 77,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "0",
+                "flavor_text": "Time and tide wait for no one.",
+                "icons": "IA",
+                "illustration": "./images/EyIkZAhUYAAWNa6_2.jpeg",
+                "illustration_pan_x": -203.0,
+                "illustration_pan_y": -1214.0,
+                "illustration_scale": 1.904,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "0",
+                "text": "Discard the top X cards of your deck, where X is your location's shroud value. If any weaknesses are discarded in this way, shuffle them back into your deck. Then, choose a card from among the top X cards in your discard pile and add it to your hand.",
+                "traits": "Fortune.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Limit Break",
+            "id": "9d8d40d0-911d-4fec-9e00-ebff01c3c2d4",
+            "project_number": 80,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "0",
+                "flavor_text": "\"Failure is an excellent teacher.\"",
+                "icons": "WCA",
+                "illustration": "./images/loeumvxwr6091.png",
+                "illustration_pan_x": -114.0,
+                "illustration_pan_y": 14.0,
+                "illustration_scale": 1.074,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "1",
+                "text": "Fast. Play only during your turn.\nYou gain an additional action this turn. If you have 3 or fewer remaining health, remove <name> from the game. Otherwise, exile <name>.",
+                "traits": "Spirit. Desperate.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Reckless Abandon",
+            "id": "508c4fa5-ba0c-4062-8782-c8eb4c73c232",
+            "project_number": 79,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "2",
+                "flavor_text": "\"The greatest warrior need never fear the second \ngreatest warrior; they need only fear the novice \nwho has never held a weapon before.\"",
+                "icons": "CC",
+                "illustration": "./images/hou-china-1.jpg",
+                "illustration_pan_x": -277.0,
+                "illustration_pan_y": 154.0,
+                "illustration_scale": 0.581,
+                "illustrator": "Illus. Hou China",
+                "level": "1",
+                "text": "Limit 1 <t>Posture</t> per investigator. \n<free> Before revealing a chaos token during a fight action you are performing, take 1 damage and exhaust <name>: This attack deals +1 damage.",
+                "traits": "Posture.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Turn from the Ruin",
+            "id": "7daf88a5-2279-48d3-97e7-568021962561",
+            "project_number": 81,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "X",
+                "flavor_text": "Time heals all wounds. It will cause many more.",
+                "icons": "WQ",
+                "illustration": "./images/jeffreysmith-turnaway.png",
+                "illustration_pan_x": -151.0,
+                "illustration_pan_y": -808.0,
+                "illustration_scale": 2.905,
+                "illustrator": "Illus. Jeffrey Smith",
+                "level": "2",
+                "text": "Fast. Play after an investigator fails a skill test. X is the amount they failed by.\nThe performing investigator may draw up to X cards. ",
+                "traits": "Insight.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Destiny Bond",
+            "id": "d2e1b60c-d351-4661-a00d-0aa79c0129f2",
+            "project_number": 82,
+            "front": {
+                "classes": [
+                    "survivor"
+                ],
+                "cost": "1",
+                "flavor_text": "<size 7.6>\"Our bonds grew together like roots underground until at last we found that we were one tree and not two.\"",
+                "icons": "WW",
+                "illustration": "C:/Users/cdpog/Documents/GitHub/Die-Geister-von-Onigawa/images/1185799_2.png",
+                "illustration_pan_x": -143.0,
+                "illustration_pan_y": -131.0,
+                "illustration_scale": 1.344,
+                "illustrator": "Illus. moni158",
+                "level": "3",
+                "text": "Fast. Play only during your turn.\nChoose an investigator. The next action you perform this turn may be performed as if you were at the chosen investigator's location. Remove <name> from the game.",
+                "traits": "Paradox. ",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Selective Memory",
+            "id": "6e7ac194-feec-4700-87d4-7d79b53a82a6",
+            "project_number": 83,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "survivor"
+                ],
+                "flavor_text": "The best defense the mind has \nis simply forgetting to remember.",
+                "illustration": "./images/e6018bbd808266a067ebb1aa527deaf1_2.jpg",
+                "illustration_pan_x": 115.0,
+                "illustration_pan_y": -18.0,
+                "illustration_scale": 1.435,
+                "illustrator": "Illus. Marta Nael",
+                "level": "4",
+                "subtitle": "Before I Forget",
+                "text": "Permanent. Exceptional. \n<reaction> Before you draw your opening hand: Search your deck for up to 5 non-weakness cards and discard them. Shuffle your deck.",
+                "title": "<unique><name>",
+                "traits": "Condition.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Wanderlust",
+            "id": "943990cd-fd44-42bf-a829-bb99b6a8bc40",
+            "project_number": 84,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "survivor"
+                ],
+                "flavor_text": "Not all who wander are lost.",
+                "illustration": "./images/I'm Never Going Back_2.png",
+                "illustration_pan_x": -477.0,
+                "illustration_pan_y": 222.0,
+                "illustration_scale": 1.707,
+                "illustrator": "Illus. Jeffrey Smith",
+                "level": "5",
+                "subtitle": "Nomadic Impulse",
+                "text": "Permanent. \n<reaction> When your turn ends, if your current location is not the same one where you started your turn: Draw 1 card.",
+                "title": "<unique><name>",
+                "traits": "Condition.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Harakiri",
+            "id": "e67b2dc9-3ac5-4ccd-be48-0fbcabcbb08d",
+            "project_number": 92,
+            "front": {
+                "classes": [
+                    "rogue",
+                    "mystic"
+                ],
+                "cost": "2",
+                "flavor_text": "\"Blood moves the wheels of history; \ndon't be afraid to spill some.\"",
+                "icons": "WC",
+                "illustration": "./images/knifecuts.jpg",
+                "illustration_pan_x": -62.0,
+                "illustration_pan_y": 104.0,
+                "illustration_scale": 1.354,
+                "illustrator": "Illus. LYU",
+                "level": "0",
+                "slot": "1 Arcane",
+                "slots": [
+                    "arcane"
+                ],
+                "text": "<reaction> After an enemy becomes engaged with you, exhaust <name>: Draw 1 card. \n<free> Take 1 direct damage and discard <name>: Draw 2 cards.",
+                "traits": "Ritual. Occult.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Hermetic Abacus",
+            "id": "8b9320d9-a2c4-4a75-9203-d1bdb9875a05",
+            "project_number": 90,
+            "front": {
+                "classes": [
+                    "seeker",
+                    "mystic"
+                ],
+                "cost": "5",
+                "flavor_text": "Utilized as a specialized \"calculator\" to forecast future events, the exact mechanics of this esoteric device are understood only by a select few.",
+                "icons": "WI",
+                "illustration": "./images/i-m-gibney-physmeter-concepts2.jpg",
+                "illustration_pan_x": -143.0,
+                "illustration_pan_y": -968.0,
+                "illustration_scale": 3.096,
+                "illustrator": "Illus. I.M. Gibney",
+                "level": "0",
+                "slot": "2 Hands",
+                "slots": [
+                    "hands"
+                ],
+                "text": "<reaction> After the last clue is discovered at your location, exhaust <name>: Look at the top X cards of the encounter deck, where X is your location's shroud value. \n<action> If <name> is ready: <b>Investigate.</b> Add your <willpower> to your skill value for this investigation. If you fail, exhaust <name>.",
+                "traits": "Item. Tool. Occult. ",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Keening Katana",
+            "id": "a4c0c44f-4694-4107-84b2-bad41fcf9f8e",
+            "project_number": 86,
+            "front": {
+                "classes": [
+                    "guardian",
+                    "rogue"
+                ],
+                "cost": "3",
+                "flavor_text": "Those who have attained true mastery of the sword \nwill never find themselves without a blade.",
+                "icons": "CA",
+                "illustration": "./images/pavel-golubev-1-edit.jpg",
+                "illustration_pan_x": -422.0,
+                "illustration_pan_y": 105.0,
+                "illustration_scale": 1.053,
+                "illustrator": "Illus. Pavel Golubev",
+                "level": "0",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "text": "<action> If <name> is ready: <b>Fight.</b> For this attack, you may use <agility> instead of <combat> and you get +1 skill value. If you succeed by 2 or more, this attack deals +1 damage. If you fail by 2 or more, exhaust <name>.",
+                "traits": "Item. Weapon. Melee.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Sulfuric Censer",
+            "id": "6671b389-0d16-4ab8-b5bf-31fceedeb12b",
+            "project_number": 87,
+            "front": {
+                "classes": [
+                    "guardian",
+                    "mystic"
+                ],
+                "cost": "4",
+                "flavor_text": "\"Its purpose is to remind us that we are always dangerously close to something better left unknown.\"",
+                "icons": "W",
+                "illustration": "./images/censer_2.png",
+                "illustration_pan_x": 109.0,
+                "illustration_pan_y": -1463.0,
+                "illustration_scale": 2.499,
+                "illustrator": "Illus. Lukasz Jaskolski",
+                "level": "0",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "text": "Limit 1 per investigator.\nYou get +1 <willpower>. \n<reaction> After <name> enters play: Add up to 2 <blessing> tokens to the chaos bag.",
+                "traits": "Item. Charm. Blessed. ",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "The Believer's Burden",
+            "id": "17c966d6-21b4-4484-9adf-311798bc36d0",
+            "project_number": 88,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "guardian",
+                    "survivor"
+                ],
+                "cost": "2",
+                "flavor_text": "\"It was much smaller, at first, but then I noticed that every time \nI began to doubt, the lattice of runes grew more labyrinthine...\"",
+                "icons": "WA",
+                "illustration": "./images/2nm7yl44cyk51.jpg",
+                "illustration_pan_x": 7.0,
+                "illustration_pan_y": -776.0,
+                "illustration_scale": 1.289,
+                "illustrator": "Illus. Sara Badday",
+                "level": "0",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "text": "As an additional cost to play <name>, take 1 direct damage. \n<for> After you fail a skill test: If <name> is ready, add 1 <curse> token to the chaos bag or exhaust The Believer's Burden.\nWhile The Believer's Burden is ready, you get +1 <willpower>.",
+                "title": "<unique><name>",
+                "traits": "Brand.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "The Devil's Due",
+            "id": "c0fd489e-316a-42d5-ba84-0f969c32af3b",
+            "project_number": 89,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "seeker",
+                    "rogue"
+                ],
+                "cost": "2",
+                "flavor_text": "\"It made me an offer I couldn't refuse.\"",
+                "icons": "IA",
+                "illustration": "./images/mist-xg-srs.jpg",
+                "illustration_pan_x": -465.0,
+                "illustration_pan_y": -667.0,
+                "illustration_scale": 1.845,
+                "illustrator": "Illus. Mist XG",
+                "level": "0",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "text": "As an additional cost to play this <name>, take 1 direct damage. \n<for> At the start of your turn: Pay 1 resource or exhaust <name>.\nWhile <name> is ready, you may ignore the first attack of opportunity you would take each turn.",
+                "title": "<unique><name>",
+                "traits": "Brand.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "The Dragon's Dogma",
+            "id": "6a932fd2-287a-4987-ba8b-0ddf26ecc81d",
+            "project_number": 94,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "mystic",
+                    "survivor"
+                ],
+                "cost": "3",
+                "flavor_text": "This painful rendering makes it impossible to forget your vows.",
+                "icons": "WC",
+                "illustration": "./images/countryside_by_guweiz_dbp0h38-fullview.jpg",
+                "illustration_pan_x": 114.0,
+                "illustration_pan_y": 75.0,
+                "illustration_scale": 1.376,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "0",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "subtitle": "A Permanent Reminder",
+                "text": "As an additional cost to play <name>, take 1 direct damage. \n<for> After you evade an enemy: If <name> is ready, exhaust The Dragon's Dogma.\nWhile The Dragon's Dogma is ready, you get +1 <combat>.",
+                "title": "<unique><name>",
+                "traits": "Brand.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "The Hermit's Heresy",
+            "id": "3f507114-4842-46a3-abe2-7500b94a2513",
+            "project_number": 85,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "guardian",
+                    "seeker"
+                ],
+                "cost": "2",
+                "flavor_text": "\"We all cast our own shadows.\"",
+                "icons": "WI",
+                "illustration": "./images/rionor_the_grey_cat_by_lorandesore_ddk8j7e-fullview.jpg",
+                "illustration_pan_x": 122.0,
+                "illustration_pan_y": -305.0,
+                "illustration_scale": 1.762,
+                "illustrator": "Illus. LoranDeSore",
+                "level": "0",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "text": "As an additional cost to play this, take 1 direct damage.\n<for> After you succeed at a skill test: Add 1 <blessing> token and 1 <curse> token to the chaos bag.\nWhile there are at least 4 <blessing> or 4 <curse> tokens in the chaos bag, you get +1 <intellect> while investigating.",
+                "title": "<unique><name>",
+                "traits": "Brand.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "The Phoenix's Pathos",
+            "id": "5e2f2b4c-ab89-477b-81cb-f444e86f0a16",
+            "project_number": 91,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "seeker",
+                    "survivor"
+                ],
+                "cost": "2",
+                "flavor_text": "Whether you remain the ash or become the phoenix is up to you.",
+                "icons": "IA",
+                "illustration": "./images/saiyre-illustration-and-design-prejudice.jpg",
+                "illustration_pan_x": -1645.0,
+                "illustration_pan_y": -1081.0,
+                "illustration_scale": 2.556,
+                "illustrator": "Illus. Saiyre",
+                "level": "0",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "text": "As an additional cost to play <name>, take 1 direct damage.\n<for> After an enemy at your location takes damage: Exhaust <name>.\nWhile <name> is ready and an enemy is at your location or a connecting location, you get +1 <intellect> while investigating.",
+                "title": "<unique><name>",
+                "traits": "Brand.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "The Serpent's Sacrifice",
+            "id": "4c39dcd1-ccb4-4a78-ac7d-bcec18cf0e7f",
+            "project_number": 93,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "rogue",
+                    "survivor"
+                ],
+                "cost": "2",
+                "flavor_text": "\"There are no people like me. Not anymore.\"",
+                "icons": "CA",
+                "illustration": "./images/4fea509807b7d19d771ff162eecee10c_2.jpg",
+                "illustration_pan_x": -546.0,
+                "illustration_pan_y": -76.0,
+                "illustration_scale": 1.505,
+                "illustrator": "Illus. Frank Hong",
+                "level": "0",
+                "slot": "Body",
+                "slots": [
+                    "body"
+                ],
+                "text": "As an additional cost to play <name>, take 1 direct damage. \n<for> If <name> is ready when you defeat an enemy: Take 1 damage or exhaust <name>.\nWhile <name> is ready, you must use <agility> instead of <combat> while fighting.",
+                "title": "<unique><name>",
+                "traits": "Brand.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Anticipatory Focus",
+            "id": "4d44f2f6-9abc-4c1a-8006-bbe5c3ba695f",
+            "project_number": 99,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "0",
+                "flavor_text": "It's not paranoia <br>if they really are out to get you.",
+                "icons": "WQ",
+                "illustration": "./images/FV8ObkNagAA1NEs.jpeg",
+                "illustration_pan_x": -4.0,
+                "illustration_pan_y": -525.0,
+                "illustration_scale": 1.142,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "0",
+                "text": "Fast. Play only during your turn.\nLook at the top 1<per> cards of the encounter deck. If there are any enemy cards among the looked at cards, you gain an additional action this turn.",
+                "traits": "Insight. Spirit. ",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Hell or High Water",
+            "id": "94cb0ff4-db27-400f-9b2b-4287597f3246",
+            "project_number": 95,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "flavor_text": "Many choices lie ahead. None of them will be easy.",
+                "illustration": "./images/xiaofan-zhang-possession-resized.jpg",
+                "illustration_pan_x": -595.0,
+                "illustration_pan_y": 222.0,
+                "illustrator": "Illus. Xiaofan Zhang",
+                "level": "0",
+                "subtitle": "Damned If You Do",
+                "text": "Permanent. Limit 1 <name> per deck. Purchase at deck creation.\n<reaction> After taking your initial mulligan: Take an additional mulligan for up to 2 cards.\nYou begin each game with 2 fewer resources.",
+                "traits": "Condition.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Hell or High Water",
+            "id": "5ae62cde-5ce8-458f-b0c2-e72e36464df5",
+            "project_number": 96,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "flavor_text": "Many choices lie ahead. None of them will be easy.",
+                "illustration": "./images/xiaofan-zhang-possession-resized.jpg",
+                "illustration_pan_x": -595.0,
+                "illustration_pan_y": 222.0,
+                "illustrator": "Illus. Xiaofan Zhang",
+                "level": "0",
+                "subtitle": "Damned If You Don't",
+                "text": "Permanent. Limit 1 <name> per deck. Purchase at deck creation.\nYou may not mulligan non-weakness cards from your opening hand. \nYour opening hand size is increased by 2.",
+                "traits": "Condition.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Papercut Lantern",
+            "id": "e55db522-ca9d-4824-bc09-0230f5ba1c8f",
+            "project_number": 97,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "1",
+                "flavor_text": "",
+                "icons": "I",
+                "illustration": "./images/lantern.png",
+                "illustration_pan_x": 47.0,
+                "illustration_pan_y": 249.0,
+                "illustration_scale": 2.432,
+                "illustrator": "Illus. Unknown",
+                "level": "0",
+                "slot": "1 Hand",
+                "slots": [
+                    "hand"
+                ],
+                "text": "Uses (2 supplies). If <name> has no supplies, discard it.\n<for> When an investigator at your location resolves a <cultist>, <elder_thing>, or <fail> token during a skill test: Remove 1 supply from <name>. \n<free> Exhaust <name>: Your current location gets –1 shroud until the end of your turn.",
+                "traits": "Item. Tool.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Skin in the Game",
+            "id": "e4d5aed2-b844-4d0d-bab2-253ca9a105ea",
+            "project_number": 98,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "flavor_text": "\"Every scar is a story... Some are better than others.\"",
+                "illustration": "./images/hou-china-13.jpg",
+                "illustration_pan_x": -28.0,
+                "illustration_pan_y": 280.0,
+                "illustration_scale": 0.473,
+                "illustrator": "Illus. Hou China",
+                "level": "0",
+                "subtitle": "Heart on Your Sleeve",
+                "text": "Permanent. Purchase at deck creation.\nYour investigator's Deckbuilding Restrictions gain: \"No <t>Clothing</t> assets that take up a body slot.\"\nYou have 2 additional body slots, which can only be used to hold <t>Brand</t> assets.",
+                "title": "<unique><name>",
+                "traits": "Condition.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Hannya Mask",
+            "id": "c5753b2b-3b4b-4091-a59f-6f74cb2015de",
+            "project_number": 101,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "2",
+                "flavor_text": "\"It is better to be a warrior in a garden <br>than a gardener in a war.\"",
+                "icons": "WA",
+                "illustration": "./images/hou-china-9.jpg",
+                "illustration_pan_x": -219.0,
+                "illustration_pan_y": 247.0,
+                "illustrator": "Illus. Hou China",
+                "level": "1",
+                "slots": [
+                    "hat"
+                ],
+                "text": "You get +1 <agility> while evading. \n<reaction> When a non-<t>Elite</t> enemy would engage you, discard <name>: Exhaust that enemy instead.",
+                "traits": "Item. Mask.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Rapid Release",
+            "id": "616768bf-0449-426e-9ca8-bce05838c9f4",
+            "project_number": 102,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "0",
+                "flavor_text": "Blink and you'll miss it.",
+                "icons": "WQ",
+                "illustration": "./images/FS4vN80agAAUVMO.jpeg",
+                "illustration_pan_x": 31.0,
+                "illustration_pan_y": 11.0,
+                "illustration_scale": 1.346,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "1",
+                "text": "Fast. Play during any <free> window.\nReady a non-weakness asset controlled by an investigator at your location. Exile <name>.",
+                "traits": "Tactic.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Koromaru",
+            "id": "86bf7a8a-a3aa-4228-a781-7094bc54d334",
+            "project_number": 103,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "3",
+                "flavor_text": "Local legends tell of a hound so loyal \nthat it took up its deceased master's mantle \nas protector of Minakami's shrines.",
+                "health": "1",
+                "icons": "WC",
+                "illustration": "./images/banicsidy-m-i-s-s-i-o-n-by-banicsidy-ddqciva.jpg",
+                "illustration_pan_x": -157.0,
+                "illustration_pan_y": 221.0,
+                "illustration_scale": 0.999,
+                "illustrator": "Illus. Banicsidy",
+                "level": "2",
+                "sanity": "3",
+                "slot": "Ally",
+                "slots": [
+                    "ally"
+                ],
+                "subtitle": "Sentinel of the Shrines",
+                "text": "<reaction> After an enemy is defeated at your location, exhaust Koromaru: Heal 1 horror from an investigator at your location.",
+                "title": "<unique><name>",
+                "traits": "Ally. Creature. Warden.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Fungible Fate",
+            "id": "f94d27dd-cc86-4081-9ab4-cfaf7a56b1b4",
+            "project_number": 104,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "<dash>",
+                "flavor_text": "\"Do not concern yourself with \"destiny,\" child... \nIn this world, there is no fate but the one we make.\"",
+                "illustration": "./images/mignon-zakuga-mignon-zakuga-officialsmall.jpg",
+                "illustration_pan_x": 116.0,
+                "illustration_pan_y": -100.0,
+                "illustration_scale": 1.286,
+                "illustrator": "Illus. Mignon Zakuga",
+                "level": "3",
+                "text": "Permanent.\nYou have 1 additional tarot slot.",
+                "traits": "Condition.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Severe Clear",
+            "id": "e7150dac-bd9f-43ee-a4f5-fc312a421812",
+            "project_number": 105,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "cost": "3",
+                "flavor_text": "Early pioneers in the field of aviation found \nthey lacked the vocabulary to describe the \nunnatural state of \"unlimited visibility\" that \naccompanied an exceptionally clear day.",
+                "icons": "IIAA",
+                "illustration": "./images/Severe Clear art.jpg",
+                "illustration_pan_x": -12.0,
+                "illustration_pan_y": -785.0,
+                "illustration_scale": 0.856,
+                "illustrator": "Illus. Hou China",
+                "level": "4",
+                "text": "Attach <name> to your current location. Limit 1 per location.\nThe attached location and each connecting location get –1 shroud.",
+                "traits": "Fortune.",
+                "type": "event"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        },
+        {
+            "name": "Through Thick and Thin",
+            "id": "7cce1b3c-44a8-43d2-82d0-f6a9c0bf65dc",
+            "project_number": 106,
+            "front": {
+                "name": "<unique><name>",
+                "classes": [
+                    "neutral"
+                ],
+                "flavor_text": "",
+                "illustration": "./images/z-w-gu-siremake2asmall.jpg",
+                "illustration_pan_x": 125.0,
+                "illustration_pan_y": 198.0,
+                "illustration_scale": 0.734,
+                "illustrator": "Illus. Gu Zheng Wei",
+                "level": "5",
+                "subtitle": "If It Means a Lot to You",
+                "text": "Permanent.\nYour investigator's Deckbuilding Restrictions gain: \"Exactly 1 asset that takes up ally slots.\" \n<reaction> Before you draw your opening hand or when your deck is empty: Search your deck and discard pile for an asset that takes up an ally slot and attach it to <name>.\nCards attached to <name> may be played as if they were in your hand.",
+                "title": "<unique><name>",
+                "traits": "Pact.",
+                "type": "asset"
+            },
+            "back": {
+                "type": "player"
+            }
+        },
+        {
+            "name": "Gods Be Good",
+            "id": "3a692339-69a3-4842-a2d6-2ae758c5fe4f",
+            "project_number": 100,
+            "front": {
+                "classes": [
+                    "neutral"
+                ],
+                "flavor_text": "\"If they don't answer your prayers... \nWhy do you worship them?\"",
+                "icons": "Q",
+                "illustration": "./images/johanna-rupprecht-2020-03-24-mononoke-pond.jpg",
+                "illustration_pan_x": -411.0,
+                "illustration_pan_y": 205.0,
+                "illustration_scale": 1.08,
+                "illustrator": "Illus. Johanna Rupprecht",
+                "level": "0",
+                "text": "After this skill test ends, add 2 <blessing> tokens to the chaos bag. If this skill test fails, also add 2 <curse> tokens to the chaos bag after this test ends.",
+                "traits": "Fortune.",
+                "type": "skill"
+            },
+            "back": {
+                "type": "player"
+            },
+            "encounter_number": "1"
+        }
+    ],
+    "encounter_sets": [],
+    "guides": [],
+    "translations": {
+        "de": "Investigator_de.json"
+    }
+}
