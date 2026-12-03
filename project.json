@@ -1,6 +1,7 @@
 {
     "name": "Ghosts of Onigawa SE",
     "id": "359b2763-08b7-4593-8fb7-ecd25df10cfd",
+    "version": 1,
     "icon": "./images/The Ghosts of Onigawa.png",
     "meta": {
         "dirty": []
@@ -136,7 +137,7 @@
             "project_number": 4,
             "front": {
                 "doom": "8",
-                "flavor_text": "\n<center><b> ...?</b>\n\n",
+                "flavor_text": "\n::: center\n<b> ...?</b>\n\n",
                 "illustration": "./images/jack-purdy-night-lit.jpg",
                 "illustration_pan_x": -1012.0,
                 "illustration_pan_y": -43.0,
@@ -1456,7 +1457,7 @@
             "encounter_set": "d8a0a331-ba19-4137-a79d-7aa938c77a3d"
         },
         {
-            "name": "Hitokiri Daimyo",
+            "name": "Hitokiri Daimyō",
             "id": "36c2617b-925e-4716-a38a-f48b18e2bdeb",
             "project_number": 43,
             "front": {

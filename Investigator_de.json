@@ -735,7 +735,7 @@
             "front": {
                 "flavor_text": "„Der Quellcode des Universums beschreibt ein rein geometrisches Operationssystem.“",
                 "subtitle": "Das letzte Theorem",
-                "text": "<reaction> Nachdem du erfolgreicht ermittelt hast, erschöpfe Geometrische Einheit: Entdecke einen Hinweis an einem enthüllten Ort mit einem geringeren Schleierwert als alle Orte von denen du in diesem Zug Hinweise entdeckt hast.",
+                "text": "<reaction> Nachdem du erfolgreicht ermittelt hast, erschöpfe Geometrische Einheit: Entdecke einen Hinweis an einem enthüllten Ort mit einem niedrigeren Schleier-<br>wert als alle Orte von denen du in diesem Zug Hinweise entdeckt hast.",
                 "traits": "Weissagung. Okkult."
             }
         },
