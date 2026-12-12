@@ -101,7 +101,7 @@
                 "difficulty": "EINFACH/NORMAL",
                 "entries": [
                     {
-                        "text": "–X. X ist die Zahl der aktuellen Szene.",
+                        "text": "–X. X ist die Nummer der aktuellen Szene.",
                         "token": [
                             "skull"
                         ]
@@ -113,13 +113,13 @@
                         ]
                     },
                     {
-                        "text": "–2. Wenn die Probe misslingt, füge <br>dem Chaosbeutel 1<curse>-Marker hinzu.",
+                        "text": "–2. Falls die Probe misslingt, füge <br>dem Chaosbeutel 1<curse>-Marker hinzu.",
                         "token": [
                             "tablet"
                         ]
                     },
                     {
-                        "text": "–3. Wenn die Probe misslingt, platziere einen deiner Hinweise auf deinen Ort.",
+                        "text": "–3. Wenn die Probe misslingt, platziere 1 deiner Hinweise auf<br> deinen Ort.",
                         "token": [
                             "elder_thing"
                         ]
@@ -910,7 +910,7 @@
             "name": "Bambusallee",
             "front": {
                 "flavor_text": "Du wirst hinuntergehen zu ...",
-                "text": "Ermittler müssen eine zusätzliche Aktion aufwenden, um sich von <name> zu entfernen.\n<action>: Erschöpfe eine <t>Nahkampf</t>-Vorteilskarte, die du kontrollierst. Teste deine Waffe am Bambus. Heile 2 Horror. <i>(Max. ein Mal pro Spiel.)</i>",
+                "text": "Du musst 1 zusätzliche Aktion ausgeben, um dich von hier wegzubewegen.\n<action> Erschöpfe eine <t>Nahkampf</t>-Vorteilskarte, die du kontrollierst: Teste deine Waffe am Bambus. Heile 2 Horror. <i>(Nur ein Mal pro Spiel.)</i>",
                 "traits": "Wälder."
             },
             "back": {
@@ -922,13 +922,13 @@
         },
         "41cd1854-9271-4f80-821d-0e70dfb51371": {
             "front": {
-                "flavor_text": "Du bist wie gebannt von dem geheimnisvollen Wesen, das aus Takeshis Grab aufgetaucht ist. Seine sanft flatternden Flügel strahlen ein warmes Leuchten aus, während es hypnotisch um dich herumtanzt, doch als du nach ihm greifst, schreckt es vor deiner Berührung zurück. Hat es Angst vor dir? Oder führt es dich irgendwohin ...?",
-                "text": "<obj> <i>Jage dem Schmetterling hinterher.</i>\nFalls die Ermittler sowohl den <i>Segen der Sonne</i> als auch <i>den Segen des Mondes erhalten haben</i>, rücke vor."
+                "flavor_text": "Du bist wie gebannt von dem geheimnis-<br>vollen Wesen, das aus Takeshis Grab aufgetaucht ist. Seine sanft flatternden Flügel strahlen ein warmes Leuchten aus, während es hypnotisch um dich herumtanzt, doch als du nach ihm greifst, schreckt es vor deiner Berührung zurück. Hat es Angst vor dir? Oder führt es dich irgendwohin ...?",
+                "text": "<obj> Falls die Ermittler sowohl den <i>Segen der Sonne</i> als auch <i>den Segen des Mondes erhalten haben</i>, rücke vor."
             },
             "back": {
                 "name": "Nacht und Tag",
                 "flavor_text": "Dank der Führung des Wesens gelang es dir, zwei tief im Wald verborgene Schreine aufzuspüren. Zwischen ihnen besteht eine seltsame und unheilvolle Symmetrie, doch du kannst nicht begreifen, welche Bedeutung sie – wenn überhaupt – haben könnten. Als du dich anschickst, den zweiten Schrein zu verlassen, bemerkst du einen Lichtstrahl, der durch das Blätterdach über dir herabfällt und auf dem alten Torii-Tor landet, an dem du zuvor vorbeigekommen bist. Plötzlich verschwindet der Lichtstrahl, und der Boden unter dir beginnt heftig zu beben, sodass du zu Boden geworfen wirst. Als das Beben nachlässt und du es schaffst, dich wieder aufzurappeln, hallt ein unheilvoller Schrei von irgendwo aus dem Wald herüber. Der Purpurrote Schmetterling beginnt nervös in der Luft hin und her zu schwanken ...",
-                "text": "Drehe das Torii-Tor <i>(Verlassen, Vergessen)</i> auf die Rückseite.\nBringe den beiseitegelegten Gegner Rachsüchtiges Echo ins Spiel.\n\n\n"
+                "text": "Drehe das Torii-Tor <i>(Verlassen, Vergessen)</i> um.\nBringe den beiseitegelegten Gegner Rachsüchtiges Echo ins Spiel.\n\n\n"
             }
         },
         "4298411b-de62-4b1f-b2b9-e8309d34ce06": {
@@ -1096,7 +1096,7 @@
             "name": "Grotte der Wächter",
             "front": {
                 "flavor_text": "Einige der Schreine sind zwar verfallen, doch man kann immer noch die unverwechselbaren Umrisse der Tiergeister erkennen, denen sie einst gewidmet waren.",
-                "text": "<free>: <i>Sprich ein Gebet.</i> Mache eine <b>Aspekt</b>-<br>Vorteilskarte bereit, die du kontrollierst. <i>(Max. ein Mal pro Spiel.)</i>",
+                "text": "<free>: Sprich ein Gebet. Mache eine <t>Aspekt</t>-<br>Vorteilskarte spielbereit, die du kontrollierst. <i>(Nur ein Mal pro Spiel.)</i>",
                 "traits": "Wälder. Heiligtum."
             },
             "back": {
@@ -1209,13 +1209,14 @@
         "5c6b6727-2a0f-47d7-86f2-dafe5bab40ce": {
             "name": "Beerdigung eines Freundes",
             "front": {
+                "clues": null,
                 "flavor_text": "Die Dorfbewohner erwähnten, dass Takeshi irgendwo in diesem Wald begraben sei, gingen aber nicht näher darauf ein. Irgendwie hast du das Gefühl, dass du seine letzte Ruhestätte erkennen wirst, sobald du sie siehst ...",
-                "text": "<obj> <i>Finde Takeshis Grabstätte.</i>\nNachdem jeder überlebende Ermittler <i>Takeshi die letzte Ehre erwiesen hat</i>, rücke vor."
+                "text": "<obj> Falls jeder überlebende Ermittler Takeshi die letzte Ehre erwiesen hat, rücke vor."
             },
             "back": {
                 "name": "Ruhe in Frieden",
                 "flavor_text": "Du verweilst einen Moment in stillem Gedenken, während du das Armengrab betrachtest, in dem sie deinen Freund begraben ließen. Eigentlich solltest du wohl dankbar sein, dass sie sich überhaupt die Mühe gemacht haben, ihn hierher zu schleppen, aber der Abstand zwischen seinem Grabstein und den anderen passt dir einfach nicht; es fühlt sich wie eine absichtliche Kränkung an. Vielleicht steckt hinter Takeshis Tod mehr, als man dir glauben machen wollte. Gerade als du beschließt, ins Dorf zurückzukehren und Antworten einzufordern, taucht hinter dem Steinhaufen ein geheimnisvolles Licht auf ...",
-                "text": "Bringe den beiseitegelegten Gegner Der Purpurrote Schmetterling <i>(Den Weg erhellend)<i> am Ort Der einsame Grabstein ins Spiel.\nEntferne den Ort Waldschwelle aus dem Spiel und wirf alle daran anliegenden Karten ab. Verschiebe alle Gegner oder Ermittler an diesem Ort in die Grotte der Wächter.\nBringe die beiden beiseitegelegten Orte Geheimer Schrein mit der verhüllten Seite ins Spiel.\n\n"
+                "text": "Der beiseitegelegte Gegner Der Purpurrote Schmetterling <i>(Den Weg erhellend)</i> erscheint an Der einsame Grabstein.\nLege alle Marker und Verstärkungen vom Ort Waldschwelle ab und entferne ihn aus dem Spiel. Bewege alle Ermittler und Gegner, die sich an diesem Ort befunden haben, auf die Grotte der Wächter.\nBringe die beiden beiseitegelegten Orte Geheimer Schrein verhüllt ins Spiel.\n\n"
             }
         },
         "5d2bb737-5ea6-4e86-aa63-b3ddf6d49f6c": {
@@ -1349,7 +1350,7 @@
             "back": {
                 "name": "Ein komisches Gefühl",
                 "flavor_text": "Hier geht etwas Seltsames vor sich; durch den erstickenden Nebel, der hereingezogen ist, lässt sich das zwar nicht mit Sicherheit sagen, aber es fühlt sich jetzt definitiv dunkler an als beim Betreten des Waldes. Ist die Sonne schon untergegangen?\nDer dumpfe Schmerz in deiner Schläfe hat sich zu einem rhythmischen Pochen verstärkt, und du stellst fest, dass es dir schwerfällt, klar zu denken, geschweige denn zu sprechen, obwohl auch das zunehmende Unbehagen im Rachen dir langsam Sorgen bereitet. Es fühlt sich an, als wäre deine Zunge auf das Doppelte ihrer normalen Größe angeschwollen ...",
-                "text": "Jeder Ermittler muss alle Karten von seiner Hand ablegen, die keine Schwächekarten sind, oder 2 Horror nehmen. Mische den Begegnungs-Ablagestapel in den Begegnungsstapel.\n\n"
+                "text": "Jeder Ermittler muss entweder jede Nicht-Schwäche-Karte von seiner Hand ablegen oder 2 Horror nehmen. Mische den Begegnungs-Ablagestapel in den Begegnungsstapel.\n\n"
             }
         },
         "61131bf5-d6cb-4bdd-8441-890403ba12ad": {
@@ -1417,12 +1418,13 @@
         "6278535d-8e8d-455f-9cb5-add6d1ecf9dd": {
             "name": "Stille Nacht",
             "front": {
-                "text": "Ermittler dürfen keine Karten zu Proben anderer Ermittler beisteuern. "
+                "flavor_text": "\n<br>\n::: center\n<b> ...?</b>\n:::\n<br><br>",
+                "text": "Ermittler können keine Karten zu Fertigkeitsproben anderer Spieler beitragen."
             },
             "back": {
                 "name": "Nicht einmal ein Flüstern",
                 "flavor_text": "Nach Luft ringend sinkst du auf die Knie. Jetzt spürst du es – die unsichtbare Schlinge, die sich um deinen Hals zusammenzieht –, doch deine verzweifelten Versuche, danach zu greifen, bleiben erfolglos. Während die Welt schwarz wird, ist das Letzte, was du siehst, ein purpurroter Schmetterling, der um deine Schläfe herumtanzt und dessen sanftes Leuchten die sich schlängelnde Gestalt einer großen Frau erhellt, die aus einer nahegelegenen Nebelbank auftaucht ...",
-                "text": "Jeder überlebende Ermittler wird besiegt und erleidet 1 physisches Trauma.\n\n"
+                "text": "Jeder überlebende Ermittler wird besiegt und erleidet 1 körperliches Trauma.\n\n"
             }
         },
         "64f06353-659a-4d32-b92f-802d013f3de2": {
@@ -1903,7 +1905,7 @@
             "name": "Waldschwelle",
             "front": {
                 "flavor_text": "Die ohrenbetäubende Stille des Waldes lässt einen unweigerlich etwas verunsichert zurück.",
-                "text": "<action>: Wenn Agenda 3a die aktuelle Agenda ist: <b>Aufgeben.</b> Du kehrst ins Dorf zurück.",
+                "text": "<action> Falls die aktuelle Agenda 3a ist: <b>Aufgeben.</b> Du kehrst ins Dorf zurück.",
                 "traits": "Wälder."
             },
             "back": {
@@ -3452,7 +3454,7 @@
             "name": "Zwischen Engeln und Insekten",
             "front": {
                 "flavor_text": "Im Wald ist etwas zum Leben erwacht, und Der Purpurrote Schmetterling ist davon sichtlich beunruhigt. Leider scheint sich der Wald, während du dich darin befandest, „neu geordnet“ zu haben, sodass der Ausgang nun irgendwie verborgen ist. Du hast das starke Gefühl, dass du den Weg zurück zum Tor finden musst – bevor das, was da draußen lauert, dich findet.",
-                "text": "<obj> Wenn sich Der Purpurrote Schmetterling am Torii-Tor befindet, rücke vor."
+                "text": "<obj> Falls sich Der Purpurrote Schmetterling am Torii-Tor befindet, rücke vor."
             },
             "back": {
                 "name": "Das verborgene Dorf",
