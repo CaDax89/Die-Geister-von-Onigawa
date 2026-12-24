@@ -17,6 +17,7 @@
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "15",
                 "flavor_text": "",
                 "illustration": "./images/HD-wallpaper-secret-lake-lake-king-frumusete-luminos-nymph-frog-water-vara-green-girl-waterfall-anastasia-evgrafova-summer-secret_2.jpg",
                 "illustration_pan_x": -113.0,
@@ -45,7 +46,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_number": "4",
+                "collection_number": "18",
                 "collection_total": "4/4",
                 "flavor_text": "",
                 "illustration": "./images/t-c-kua-heron.jpg",
@@ -75,6 +76,7 @@
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "17",
                 "flavor_text": "",
                 "illustration": "./images/anthony-christou-Kitsunesmall.jpg",
                 "illustrator": "Illus. Anthony Christou",
@@ -100,7 +102,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_number": "2",
+                "collection_number": "16",
                 "collection_total": "2/4",
                 "flavor_text": "",
                 "illustration": "./images/libby-nixon-ibby-nixon-glowy-snowy-leopard-web.jpg",
@@ -359,7 +361,7 @@
                 ],
                 "collection_number": "5",
                 "cost": "3",
-                "flavor_text": "Selbst die großartigste Geschichte, die je erzählt wurde, hat zwei Seiten.",
+                "flavor_text": "Selbst die großartigste Geschichte, die je erzählt wurde, <br>hat zwei Seiten.",
                 "icons": "WII",
                 "illustration": "./images/sacredtext.png",
                 "illustration_pan_x": -48.0,
@@ -372,7 +374,7 @@
                     "hand"
                 ],
                 "subtitle": "Das verlorene Evangelium",
-                "text": "<action>: <b>Ermitteln.</b> Du bekommst für diese Ermittlung +2<intellect>. Falls diese Ermittlung gelingt, entdecke 1 weiteren Hinweis. Schicke jeden bei dieser Ermittlung enthüllten -Marker in den Chaosbeutel zurück. Bevor für diese Ermittlung Chaosmarker enthüllt werden, darfst du <name> erschöpfen, um dem Chaosbeutel 2<blessing>-Marker hinzuzufügen.",
+                "text": "<action>: <b>Ermitteln.</b> Du bekommst für diese Ermittlung +2<intellect>. Falls diese Ermittlung gelingt, entdecke 1 weiteren Hinweis. Schicke jeden bei dieser Ermittlung enthüllten <blessing>-Marker in den Chaosbeutel zurück. Bevor für diese Ermittlung Chaosmarker enthüllt werden, darfst du <name> erschöpfen, um dem Chaosbeutel 2<blessing>-Marker hinzuzufügen.",
                 "title": "<unique><name>",
                 "traits": "Gegenstand. Buch. Gesegnet. ",
                 "type": "asset"
