@@ -34,8 +34,7 @@
                 "flavor_text": "Überall um dich herum flimmern gespenstische Nachstellungen einer erbitterten Schlacht; selbst im Tod bleiben Onigawas Verteidiger standhaft.",
                 "text": "<rev> Der Ermittlungsleiter muss Karten vom Begegnungsstapel ablegen, bis ein Gegner aufgedeckt wird, und diesen Gegner dann ziehen.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "8"
+            }
         },
         "03d2f354-8892-4d76-9937-7f147e95191c": {
             "name": "Theater im Kellergewöbe",
@@ -49,8 +48,7 @@
                 "name": "Versteckter Durchgang",
                 "flavor_text": "Eine Blutlache verschwindet unter den unebenen Dielen ...",
                 "traits": "Erdgeschoss. Durchgang."
-            },
-            "encounter_number": "19"
+            }
         },
         "05c55223-2a7c-4fe2-ab79-34bca7fab018": {
             "name": "Seichter Gleiter",
@@ -71,8 +69,7 @@
             "back": {
                 "flavor_text": "Dieser Geheimgang wurde für die Mitglieder des Königshofs angelegt, um in Krisenzeiten als geheimer Fluchtweg aus dem Palast zu dienen.",
                 "traits": "Ebene."
-            },
-            "encounter_number": "11"
+            }
         },
         "06323852-0c89-4530-b15c-7d8a6169d6db": {
             "name": "Überlaufendes Becken",
@@ -84,8 +81,7 @@
             "back": {
                 "flavor_text": "Inmitten der eisbedeckten Felsen des Berges Kokoro liegt eine natürliche Mulde, in der sich ein reinigender Teich befindet, von dem man sagt, er sei jene Quelle, an der die Wächter einst ihre erschöpften Seelen zur Ruhe kommen ließen.",
                 "traits": "Aquatisch. Zerstört."
-            },
-            "encounter_number": "15"
+            }
         },
         "07b6f393-c743-4e0d-b99c-9a47f6a2619c": {
             "name": "Das verborgene Dorf",
@@ -174,8 +170,7 @@
                 "flavor_text": "Eine dicht gedrängte Ansammlung verwitterter Steinmarkierungen fällt einem ins Auge.",
                 "text": "Ungepflegte Gräber ist mit dem Ort verbunden, der ihn ins Spiel gebracht hat und umgekehrt.",
                 "traits": "Friedhof."
-            },
-            "encounter_number": "8"
+            }
         },
         "0873cfe9-a584-4ff6-ae1c-37a65dac61dc": {
             "name": "Seichtgleiter",
@@ -267,8 +262,7 @@
                 "flavor_text": "Deine Hände fangen an, taub zu werden, während sich eine dünne Frostschicht auf deinen Fingern bildet ...",
                 "text": "<rev> Führe eine <willpower>-Probe (4) durch. Falls die Probe misslingt, bringe <name> in deiner Bedrohungszone ins Spiel.\nDu kannst keine <action>-, <free>- oder <reaction>-Fähigkeiten auf Vorteilskarten auslösen, die mindestens 1 Handslot benötigen.\n<reaction> Sobald dein Zug endet: Lege <name> ab.",
                 "traits": "Verletzung."
-            },
-            "encounter_number": "24-26"
+            }
         },
         "0a6de36a-40f0-494c-aa26-d4decae9811c": {
             "name": "Höheres Terrain",
@@ -288,8 +282,7 @@
                 "flavor_text": "Durch die intensive Hitze des Vulkans dehydriert, beginnst du, unheimliche Gestalten zu sehen, die aus den flackernden Flammen auftauchen ...",
                 "text": "<rev> Führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, verliere X Ressourcen, wobei X die Anzahl an Orten ist, die du von Aschgraue Felsnische entfernt bist.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "9-11"
+            }
         },
         "0c21c55c-7f95-414f-bea1-74128cbb3558": {
             "name": "<unique>Brodelnde Brut",
@@ -298,8 +291,7 @@
                 "subtitle": "Was im Feuer verloren ging",
                 "text": "<reaction> Sobald dem Chaosbeutel ein <blessing>-Marker hinzugefügt werden würde: Versiegle den Marker stattdessen hier. Ermittler können diese Reaktion von allen Orten auslösen.",
                 "traits": "Relikt. Okkult."
-            },
-            "encounter_number": "2"
+            }
         },
         "0c5b25e3-bfa8-4d14-b7f0-aa653b29aaf8": {
             "name": "Trostloser Ankerplatz",
@@ -311,8 +303,7 @@
             "back": {
                 "flavor_text": "Eine Flotte aus Papierlaternen tanzt in der Abendbrise davon.",
                 "traits": "Hafen."
-            },
-            "encounter_number": "16"
+            }
         },
         "0daacd92-de26-4c3d-a005-dab95fbf5460": {
             "name": "Fremdartige Gefahr",
@@ -339,8 +330,7 @@
                 "flavor_text": "Die Skelettreste eines uralten Kolosses umgeben einen Altar aus Knochen ...",
                 "text": "Der Weg ist versperrt. Ermittler können <name> nicht betreten.",
                 "traits": "Ritualstätte."
-            },
-            "encounter_number": "10"
+            }
         },
         "0e2d9875-5194-4f14-8f86-defcced63e48": {
             "name": "<unique>Mayu Tachibana",
@@ -357,8 +347,7 @@
                 "flavor_text": "Es war nicht ungewöhnlich, dass Mitglieder des Hofes ihre aus einfachen Verhältnissen stammenden Geliebten den Vögten des Augusts „spendeten“, nachdem sie fertig mit ihnen waren.",
                 "text": "<b>Opfer --</b> Jeder Ermittler muss 1 direkten Horror nehmen.",
                 "traits": "Yokai. Verflucht."
-            },
-            "encounter_number": "5-8"
+            }
         },
         "0f2b2fff-da68-45f5-aa4b-c162208c88bc": {
             "name": "Die Toten ehren",
@@ -366,8 +355,7 @@
                 "flavor_text": "Inmitten des Chaos der Belagerung griffen abtrünnige Elemente innerhalb der Stadt zu immer verzweifelteren und gefährlicheren Mitteln, um Onigawas Verteidigung zu stärken und ihre Verwundeten an die Front zurückzubringen.",
                 "text": "<rev> Bis zum Ende der Runde kannst du, wann immer ein Nicht-<t>Elite</t>-Gegner abgelegt werden soll, ihn stattdessen wieder in den Begegnungsstapel mischen. Wenn du dies tust, erhältst du einen Hinweis von seinem Ort.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "7"
+            }
         },
         "0f628908-cd97-4708-aa91-b738974a2ae6": {
             "name": "Atempause des Feiglings",
@@ -381,8 +369,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "7"
+            }
         },
         "1091ef93-7f71-41eb-bbe9-714b08543688": {
             "name": "<unique>Tsurugis Macht",
@@ -407,8 +394,7 @@
                 "flavor_text": "Bevor das Pantheon fiel, waren die Tengu die geschworenen Beschützer der Vögte des Augusts. Während der Belagerung wurden sie zurückgerufen, um die Stadt zu verteidigen, wodurch der Berg Kokoro schutzlos blieb.",
                 "text": "<rev> Führe eine <willpower>-Probe (X) durch, wobei X der Schleierwert deines Ortes ist. Falls die Probe misslingt, bringe 1 zusätzliche Karte oben vom Rally-Deck zu Beginn der nächsten Ermittlerphase ins Spiel <i>(und handle ihren Enthüllungseffekt ab).</i>",
                 "traits": "Falle."
-            },
-            "encounter_number": "5-6"
+            }
         },
         "12d4463b-5e43-4306-aa6b-6e188ac6b9e9": {
             "name": "Der Empfang",
@@ -439,8 +425,7 @@
             "back": {
                 "flavor_text": "Aus der brodelnden Lava unterhalb der schmalen Spalte steigen giftige Dämpfe auf.",
                 "traits": "Vulkan. Zentral."
-            },
-            "encounter_number": "5"
+            }
         },
         "164720a1-2d24-4fbe-aec8-ee2e4b4a5d4c": {
             "name": "<unique>Midoris List",
@@ -471,8 +456,7 @@
                 "subtitle": "<size 45>Vorbote der neuen Morgendämmerung",
                 "text": "Sobald ein Ermittler einen <blessing>- oder <curse>-Marker während einer Fertigkeitsprobe abhandelt, darf der Marker am Ende der Probe wieder dem Chaosbeutel hinzugefügt werden.\n<action>: Durchsuche den Chaosbeutel nach 1<blessing>- und 1<curse>-Marker und lege diese in den Markervorrat zurück: Füge dem Chaosbeutel 1<font \".\\fonts\\AHLCGHarmony.otf\">Y</font>-Marker hinzu. Ermittler können diese Fähigkeit von allen Orten aus auslösen.",
                 "traits": "Verbündeter. Avatar."
-            },
-            "encounter_number": "4"
+            }
         },
         "16df6dfc-c691-4a0e-9bbd-e85114c315a8": {
             "name": "Dünnes Eis",
@@ -480,8 +464,7 @@
                 "flavor_text": "„Das wird schon gut gehen ... wahrscheinlich.“",
                 "text": "<rev> Hänge <name> an den nächstgelegenen nicht enthüllten <t>Berg</t>-Ort ohne Kopie von <name> an. Max. 1 pro Ort.\n<for> Sobald die Ermittlerphase endet: Jeder Ermittler an diesem Ort muss einen zufälligen Marker aus dem Chaosbeutel enthüllen. Falls ein <frost>-Marker enthüllt wird, nimm 2 Schaden.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "20-23"
+            }
         },
         "1905fdea-9de8-4c65-9512-d2b853871d0d": {
             "name": "<unique>Der blinde Wächter",
@@ -522,8 +505,7 @@
                 "subtitle": "Verloren und Gefunden",
                 "text": "Geschützt.\nEntferne kein Verderben von Miyu Tachibana, sobald die Agenda vorrückt.\n<for> Sobald die Gegnerphase beginnt: Falls 5 oder mehr Verderben auf Miyu Tachibana platziert sind und sie nicht im Opferbereich ist: Entferne alles Verderben von Miyu Tachibana und mische sie in das Opferdeck.\n<b>Opfer</b> -- (<resolution><b>A3</b>)",
                 "traits": "Humanoid. Elite. Unbeteiligter."
-            },
-            "encounter_number": "33"
+            }
         },
         "1bab62db-c088-4e76-b576-41bf3a0a9af5": {
             "name": "Endloser Aufstieg",
@@ -549,8 +531,7 @@
             "back": {
                 "flavor_text": "Man bemerkt, dass jede schwebende Insel ein eigenes Torii-Tor besitzt, das genau auf den Mond ausgerichtet ist ...",
                 "traits": "Tor."
-            },
-            "encounter_number": "12"
+            }
         },
         "1c64dcf7-c4ea-44b4-95a0-cff5805eae49": {
             "name": "Der letzte Widerstand",
@@ -575,8 +556,7 @@
                 "name": "Grünes Wäldchen",
                 "flavor_text": "Eine ehrwürdige Landschaft aus hohen Bäumen, Sträuchern und Steinmauern lockt dich tiefer in den Wald hinein.",
                 "traits": "Wälder."
-            },
-            "encounter_number": "19"
+            }
         },
         "1d7f1b20-4e4d-4c75-b10e-475db28ec8c5": {
             "name": "Jiraiyas Festung",
@@ -590,8 +570,7 @@
                 "name": "Grünes Wäldchen",
                 "flavor_text": "Eine ehrwürdige Landschaft aus hohen Bäumen, Sträuchern und Steinmauern lockt dich tiefer in den Wald hinein.",
                 "traits": "Wälder."
-            },
-            "encounter_number": "13"
+            }
         },
         "1f4851f0-dab7-47a7-b83d-e4d0c0c18ae2": {
             "name": "Lieber der Tod als die Schande",
@@ -599,8 +578,7 @@
                 "flavor_text": "Durch den Einfluss einer dunklen Macht in den Wahnsinn getrieben, griff der einst ehrenhafte Azurritter von Onigawa während der Belagerung zu brutalen Methoden, um die Moral zu stärken und mutmaßliche Verräter auszumerzen.",
                 "text": "<rev> Jeder Ermittler, an dessen Ort sich keine weiteren Ermittler befinden, zieht 1 Karte. Jeder andere Ermittler muss 1 Horror nehmen.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "9"
+            }
         },
         "2055f61e-c3ee-4b4c-a5bc-6e2683080ec3": {
             "name": "Alle an Bord",
@@ -685,8 +663,7 @@
                 "flavor_text": "Du ziehst einen Eimer hoch ... und findest darin nichts als fauliges, brackiges Wasser.",
                 "text": "<rev> Die Ermittler erleiden keine negativen Effekte.  Entferne <name> aus dem Spiel.",
                 "traits": "Patzer."
-            },
-            "encounter_number": "3-4"
+            }
         },
         "2c6de6ab-7ca8-4b98-81d0-7da3f0ff80a7": {
             "name": "Hypnotischer Strudel",
@@ -695,8 +672,7 @@
                 "illustrator": "Illus. Unbekannt",
                 "text": "<rev> Hänge <name> an den nächstgelegenen <t>Fluss</t>-Ort ohne eine Kopie von <name> an. Max. 1 pro Ort.\n<for> Am Ende der Ermittlerphase: Jeder Ermittler an diesem Ort muss eine <willpower>-Probe (4) durchführen. Falls die Probe misslingt, führe eine <agility>-Probe (3) durch. Falls auch diese Probe misslingt, nimm 1 Schaden.",
                 "traits": "Gefahr. "
-            },
-            "encounter_number": "2-5"
+            }
         },
         "2d664ee9-5ed4-44ea-9840-27f679b53ed9": {
             "name": "Camera Obscura",
@@ -719,8 +695,7 @@
                 "flavor_text": "Die Schreie, die du gehört hast, schienen aus dem Herrenhaus auf dem Hügel zu kommen ... Aber wie kommt man dorthin?",
                 "text": "Ermittler und Gegner können Finsteres Herrenhaus nicht betreten.",
                 "traits": "Dorf. Loge."
-            },
-            "encounter_number": "10"
+            }
         },
         "2dd3c88b-4669-4f97-8e0c-797ff0eeb365": {
             "name": "Feuer fangen",
@@ -763,8 +738,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "8"
+            }
         },
         "32b634c6-2544-4252-99e9-62d55afcb6d0": {
             "name": "Der letzte Spross",
@@ -778,8 +752,7 @@
                 "name": "Grünes Wäldchen",
                 "flavor_text": "Eine ehrwürdige Landschaft aus hohen Bäumen, Sträuchern und Steinmauern lockt dich tiefer in den Wald hinein.",
                 "traits": "Wälder."
-            },
-            "encounter_number": "11"
+            }
         },
         "36455389-f591-4243-9271-7f04dbc97a5d": {
             "name": "Verstummen lassen",
@@ -787,8 +760,7 @@
                 "flavor_text": "Da klingt etwas nicht ganz richtig ...",
                 "text": "<rev> Lege <name> in deine Bedrohungszone.\nBehandle Vorteile in deinem Spielbereich, die einen Verbündetenslot belegen, so, als wären ihre Textfelder leer (mit Ausnahme der Merkmale).\n<reaction> Am Ende der Runde: Lege <name> ab.",
                 "traits": "Verwünschung."
-            },
-            "encounter_number": "4-6"
+            }
         },
         "3648f28e-df43-4369-a8ce-9da06aa5d43b": {
             "name": "Ewiges Blau",
@@ -810,8 +782,7 @@
                 },
                 "traits": "Humanoid. Elite. Yokai. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "27"
+            }
         },
         "3aaf524c-3b56-4f1c-a609-03ebd26f4cb2": {
             "name": "Rache der Kodama",
@@ -819,8 +790,7 @@
                 "flavor_text": "Man sagt, wenn ein Baum ein Jahrhundert alt geworden ist, zieht ein göttlicher Geist in diesen ein. Einen solchen Baum aus welchem Grund auch immer zu fällen, würde katastrophales Unglück heraufbeschwören.",
                 "text": "<rev> Hänge <name> an den Ort mit den meisten Hinweisen an, an dem noch keine Kopie von <name> angehängt ist. Max. 1 pro Ort.\nErhöhe den Schwierigkeitsgrad der ersten Probe, die jeder Ermittler während seines Zuges an diesem Ort durchführt, um 1.",
                 "traits": "Fluch."
-            },
-            "encounter_number": "22-23"
+            }
         },
         "3ad31ed8-38f0-4f9f-be6b-665f2de7b166": {
             "name": "Jadegrüner Kavalier",
@@ -834,8 +804,7 @@
                 },
                 "traits": "Humanoid. Elite. Geist. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "11"
+            }
         },
         "3d56dd4e-ad81-49d3-b2f9-c3e66aa93b72": {
             "name": "<unique>Yuki-onna",
@@ -863,8 +832,7 @@
                 "name": "Unerforschte Feuchtgebiete",
                 "flavor_text": "Der mäandernde Fluss zweigt sich in mehrere kleine Nebenflüsse auf, die allerlei Gegenden von Interesse entlang des Deltas verbergen.",
                 "traits": "Fluss."
-            },
-            "encounter_number": "17"
+            }
         },
         "3fb3a216-8622-4d30-99d6-e13cf596ce87": {
             "name": "<unique>Onikuma",
@@ -903,8 +871,7 @@
                 "name": "Unerforschte Feuchtgebiete",
                 "flavor_text": "Der mäandernde Fluss zweigt sich in mehrere kleine Nebenflüsse auf, die allerlei Gegenden von Interesse entlang des Deltas verbergen.",
                 "traits": "Fluss."
-            },
-            "encounter_number": "7"
+            }
         },
         "41ba22ce-4a18-4c41-87e9-22836bbe19ba": {
             "name": "Bambusallee",
@@ -917,8 +884,7 @@
                 "name": "Grünes Wäldchen",
                 "flavor_text": "Eine ehrwürdige Landschaft aus hohen Bäumen, Sträuchern und Steinmauern lockt dich tiefer in den Wald hinein.",
                 "traits": "Wälder."
-            },
-            "encounter_number": "9"
+            }
         },
         "41cd1854-9271-4f80-821d-0e70dfb51371": {
             "front": {
@@ -951,8 +917,7 @@
                 "subtitle": "Wiedererstarkter Souverän",
                 "text": "Jäger 1. Zurückschlagen. \n<b>Opfer</b> -- Füge dem Chaosbeutel 1<per_large> <curse>-Marker hinzu.\n<b>Rache --</b> Mische Koi-Kaiser in das Opferdeck.",
                 "traits": "Humanoid. Elite. Tiefes Wesen. Verflucht."
-            },
-            "encounter_number": "1"
+            }
         },
         "44b0f217-9d48-4280-a6f1-701090c1eab2": {
             "name": "Entweihter Tempel",
@@ -964,8 +929,7 @@
             "back": {
                 "flavor_text": "Der kupferartige Geruch von Blut hängt noch immer in der Luft rund um diese uralte Ritualstätte.",
                 "traits": "Stadt. Tempel."
-            },
-            "encounter_number": "10"
+            }
         },
         "44eb4ef9-7108-4eca-b8f6-ec2afec9cc73": {
             "name": "Himmlische Kaskade",
@@ -986,8 +950,7 @@
             "back": {
                 "flavor_text": "Eine dichte Wand aus Nebel bewacht, was auch immer hinter der Mündung der gewundenen Schlucht liegt.",
                 "traits": "Fluss."
-            },
-            "encounter_number": "12"
+            }
         },
         "45b102ac-fd13-4aaf-a352-1bf51a4dc9cc": {
             "name": "Fokussierende Blende",
@@ -1001,16 +964,14 @@
             "back": {
                 "flavor_text": "Man nimmt an, dass das Feuer erstmals in dieses Land gelangte, als der Wächter Tsurugi, der eine Flamme zum Härten seiner Klinge benötigte, sein Großschwert in den unberührten Boden stieß und damit den Berg Kokoro aus der Landschaft schnitt ...",
                 "traits": "Vulkan. Vergessen."
-            },
-            "encounter_number": "7"
+            }
         },
         "46a7bf6c-9e0c-4e68-8458-3b6be9536cee": {
             "name": "Elfenbeindienerin",
             "front": {
                 "flavor_text": "Während sich das Wesen bewegt, blättert elfenbeinfarbene Asche von den Gliedmaßen ab und gibt den Blick auf verkohlte Haut frei, die unter der alabasterfarbenen Schicht verborgen war.",
                 "text": "<prey> Geringster <combat>-Wert.\nFalls <name> nicht erschöpft ist, erhält der Ort von <name> +1 Schleierwert."
-            },
-            "encounter_number": "6-8"
+            }
         },
         "479952c8-c4c7-4b8a-a6a2-3ebe88d4df0a": {
             "name": "Gehirnfrost",
@@ -1018,8 +979,7 @@
                 "flavor_text": "Du zitterst, als die Luft um dich herum spürbar kälter wird ...",
                 "text": "<rev> Enthülle einen zufälligen Marker aus dem Chaosbeutel. Falls es ein <auto_fail>- oder <frost>- Marker ist, nimm 1 Horror. Ansonsten füge dem Chaosbeutel 1 <frost>-Marker hinzu. Falls dies nicht möglich ist, füge der Agenda 1 Verderben hinzu.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "27-29"
+            }
         },
         "49695cc3-9d23-4feb-ba9c-b37dff436f45": {
             "name": "An die Grenzen stoßen",
@@ -1040,8 +1000,7 @@
                 "illustrator": "Illus. Unbekannt",
                 "text": "<rev> Jeder Ermittler muss eine <t>Aspekt</t>-<br>Storyvorteilskarte, die er kontrolliert, erschöpfen. Jeder Ermittler, der dies nicht kann, muss stattdessen 1 direkten Horror nehmen.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "3"
+            }
         },
         "4ff7cccf-705a-45ec-8797-f0a687a0228c": {
             "name": "Mondriss",
@@ -1080,8 +1039,7 @@
             "back": {
                 "flavor_text": "Die Abfallprodukte vieler Tätigkeiten der Gießerei werden alle zur Verbrennung in diese grauenhafte Abfallschleuse geleitet ...",
                 "traits": "Vulkan. Tiefen."
-            },
-            "encounter_number": "4"
+            }
         },
         "536545b4-d1ef-4696-ab80-37629269fe96": {
             "name": "Der Purpurrote Schmetterling",
@@ -1102,8 +1060,7 @@
             "back": {
                 "flavor_text": "Ein Bach mündet in ein kleines Spiegelbecken, das von einer Reihe von Schreinen umgeben ist.",
                 "traits": "Wälder. Heiligtum."
-            },
-            "encounter_number": "12"
+            }
         },
         "55af9a86-8a67-45bd-9660-e384a07c7328": {
             "name": "Überfluss oder Hungersnot",
@@ -1111,8 +1068,7 @@
                 "flavor_text": "Eine gespenstische Dienerin schreit auf, als das Monster, das in ihrem Haar lauert, beginnt, sich an verfaulten Abfällen zu laben ... und an allem anderen, was in Reichweite ist.",
                 "text": "<rev> Führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, musst du eine Nicht-Schwäche-<br>Vorteilskarte von deiner Hand oder aus deiner Spielzone ablegen. Falls du dies nicht kannst, nimm stattdessen 2 Schaden.",
                 "traits": "Schrecken."
-            },
-            "encounter_number": "29-31"
+            }
         },
         "55db0ebb-bc0b-44e2-bea5-9470a3090d5b": {
             "name": "Meditationskammer",
@@ -1127,8 +1083,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "14"
+            }
         },
         "591ca4de-bd4f-435a-a262-5b71de21bd82": {
             "name": "<unique>Königin Kaoru",
@@ -1162,8 +1117,7 @@
                 "flavor_text": "Eine Reihe von Feuerstellen in der Nähe flackert auf, als du dich dem Torhaus näherst, das in die Stadt führt.",
                 "illustrator": "Illus. Unbekannt",
                 "traits": "Stadt. Zugang."
-            },
-            "encounter_number": "18"
+            }
         },
         "5b1c2143-cef8-4a2d-b098-fd6b98f8c55b": {
             "name": "Tsurugis Rastplatz",
@@ -1231,8 +1185,7 @@
                 },
                 "traits": "Humanoid. Elite. Geist. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "12"
+            }
         },
         "5d85f780-224c-44b8-b12f-e3e6d21d7842": {
             "name": "Versengt",
@@ -1254,8 +1207,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "10"
+            }
         },
         "5de0f62a-f62f-4d8b-b315-ca6154e96eb5": {
             "name": "Gletscher-Arkade",
@@ -1269,8 +1221,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "13"
+            }
         },
         "5ece5310-e2a5-4e1a-b092-759177cd80a5": {
             "name": "Flammenwoge",
@@ -1278,8 +1229,7 @@
                 "flavor_text": "Heftige Flammen schlagen aus Fackeln und Laternen empor und breiten sich rasch bis in die Dachsparren des Palastes aus ...",
                 "text": "<rev> Führe eine <agility>-Probe (3) durch. Falls die Probe misslingt, hänge <name> an den nächstgelegenen Ort ohne eine Kopie von <name> an. Max. 1 pro Ort.\n<for> Wenn die Ermittlerphase beginnt: Jeder Gegner und jeder Ermittler an diesem Ort erleidet 1 Schaden.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "21-24"
+            }
         },
         "5f032760-f1c9-42ed-9b15-06e0a69d98dc": {
             "name": "Halbdunkel",
@@ -1359,8 +1309,7 @@
                 "flavor_text": "Als Onigawas Bündnis mit dem göttlichen Pantheon zerbrach, brachte dessen Königin spezielle Opfer dar, um das Überleben ihres Volkes zu sichern.",
                 "text": "<rev> Entferne alle Gegner, die keine <t>Elite</t>-Gegner sind, aus dem Spiel. Falls mindestens ein Gegner auf diese Weise entfernt wurde, lege 1 Verderben auf die aktuelle Agenda.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "5"
+            }
         },
         "614ad33b-d996-4907-b397-d5a98cdaf4fc": {
             "name": "Feuchtes Moor",
@@ -1373,8 +1322,7 @@
                 "name": "Unerforschte Feuchtgebiete",
                 "flavor_text": "Der mäandernde Fluss zweigt sich in mehrere kleine Nebenflüsse auf, die allerlei Gegenden von Interesse entlang des Deltas verbergen.",
                 "traits": "Fluss."
-            },
-            "encounter_number": "8"
+            }
         },
         "616c37e4-a3d7-40c4-a0d0-c3d6233b7b8a": {
             "name": "Schlackegrube",
@@ -1399,8 +1347,7 @@
                 },
                 "traits": "Monster. Elite. Yokai. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "7"
+            }
         },
         "6230d3c8-8021-4761-b930-4d7fbbc99f7c": {
             "name": "Modriger Flur",
@@ -1450,8 +1397,7 @@
             "back": {
                 "flavor_text": "Hinter dem Tempel ragt ein Feld mit Grabsteinen aus einer unebenen Erhebung hervor.",
                 "traits": "Stadt. Friedhof."
-            },
-            "encounter_number": "19"
+            }
         },
         "6756b924-ba2f-4582-9282-fc16c1441c9e": {
             "name": "Ein Licht in der Dunkelheit",
@@ -1485,8 +1431,7 @@
                 },
                 "traits": "Mysterium.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "1"
+            }
         },
         "6a0598b7-0e4d-477a-b1c7-e64629be146a": {
             "name": "Torii-Tor",
@@ -1529,8 +1474,7 @@
                 "flavor_text": "Anstatt sich der Gnade der Vögte des Augusts auszuliefern, zogen es viele angehende Schreinmaiden vor, ihr Schicksal selbst in die Hand zu nehmen.",
                 "text": "<b>Opfer --</b> Platziere einen Hinweis auf jeden Ort mit einem Ermittler <i>(aus dem Markervorrat)</i>. Der Ermittlungsleiter darf eine andere Karte im Opferbereich wählen und diese zurück in das Opferdeck mischen <i>(und dann die oberste Karte des Opferdecks ziehen und sie am Ende des Opferbereichs anlegen)</i>.",
                 "traits": "Humanoid. Verflucht."
-            },
-            "encounter_number": "13-16"
+            }
         },
         "6d94b443-7caf-4d26-9e6a-de1ab5630c78": {
             "name": "Greifende Gefahr",
@@ -1539,8 +1483,7 @@
                 "illustrator": "Illus. Unbekannt",
                 "text": "Wagnis.\n<rev> Wähle einen <t>Elite</t>-Gegner im Spiel aus. Verschiebe den ausgewählten Gegner um eine Position in Richtung deiner aktuellen Position und führe anschließend eine <Willpower>-Probe (X) durch, wobei X dem Entkommenswert des ausgewählten Gegners entspricht. Wenn die Probe nicht gelingt, lege 1 Verderben auf den ausgewählten Gegner.",
                 "traits": "Falle."
-            },
-            "encounter_number": "2-4"
+            }
         },
         "6dc8af8c-c5df-4d18-9b6f-4229852e9b3f": {
             "name": "Azurblauer Eiferer",
@@ -1554,8 +1497,7 @@
                 },
                 "traits": "Humanoid. Elite. Geist. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "7"
+            }
         },
         "6e8cf05a-4eb7-4291-b48a-e09c1589f2ae": {
             "name": "<unique>Bondage-Mannequin",
@@ -1569,8 +1511,7 @@
                 },
                 "traits": "Automata. Elite. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "5"
+            }
         },
         "6eccab33-f36e-4881-ac39-e6742c5895da": {
             "name": "Das Gefolge der Prinzessin",
@@ -1583,8 +1524,7 @@
                 },
                 "traits": "Mysterium.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "1"
+            }
         },
         "6eda89e6-3137-4e06-a457-a51d392dea38": {
             "name": "<unique>Koi-Prinzessin",
@@ -1607,8 +1547,7 @@
                 "flavor_text": "Sind das wirklich dieselben Torbögen, durch die du im Wald gegangen bist?",
                 "text": null,
                 "traits": "Dorf. Zentral."
-            },
-            "encounter_number": "12"
+            }
         },
         "70572c0e-83c3-47f5-a146-fd875e560d86": {
             "name": "Entweihtes Dojo",
@@ -1636,8 +1575,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "9"
+            }
         },
         "73f382bd-5ac8-40bc-b199-58ea0d2ff2c0": {
             "name": "Gästequartier",
@@ -1650,8 +1588,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "13"
+            }
         },
         "74367d78-4ecd-414d-a7bf-983991fb84ab": {
             "name": "Geheime Akkorde",
@@ -1659,8 +1596,7 @@
                 "flavor_text": "Die schrillen Akkorde einer eindringlichen Melodie werden lauter und leiser, während man von Raum zu Raum geht ...",
                 "text": "<rev> Füge dem Chaosbeutel 1<curse>-Marker hinzu, falls möglich. Anschließend führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, nimm 1 Horror. Lege alle <curse>-Marker, die während der Probe enthüllt wurden, nach der Probe in den Chaosbeutel zurück.",
                 "traits": "Mysterium."
-            },
-            "encounter_number": "25-28"
+            }
         },
         "75a6989a-0bba-4336-ae0b-0bd89a742f62": {
             "name": "Tränen für Tialoc",
@@ -1668,8 +1604,7 @@
                 "flavor_text": "Moloch war den Azteken als „Tialoc“ bekannt, und sie glaubten, dass man sich seine Gunst nur durch die Schreie von Kindern verdienen könne.",
                 "text": "<rev> Führe eine <intellect>-Probe (4) durch. Falls die Probe misslingt, platziere 1 Verderben auf <t>Elite</t>-Gegnern für jeden Punkt, um den die Probe misslungen ist, verteile dabei so gleichmäßig wie möglich auf alle <t>Elite</t>-Gegner im Spiel <i>(inklusive aller im Opferbereich).</i>",
                 "traits": "Schrecken."
-            },
-            "encounter_number": "29-31"
+            }
         },
         "75a7ae6e-148e-4cbc-93b5-7d02757dbfba": {
             "name": "Verräter des Augusts",
@@ -1677,8 +1612,7 @@
                 "flavor_text": "Die Schriftgelehrten des Augusts vertieften sich in die alten Apokryphen, um das Wesen der Bedrohung, der sie ausgesetzt waren, besser zu verstehen. Viele waren nicht stark genug, um mit der Wahrheit fertig zu werden.",
                 "text": "<b>Opfer --</b> Platziere 1 Verderben auf jedem <t>Elite</t>-Gegner im Spiel <i>(inklusive derer im Opferbereich)</i>.",
                 "traits": "Kultist. Verflucht."
-            },
-            "encounter_number": "17-20"
+            }
         },
         "75c089c4-d90d-4816-811b-e836c8bc8492": {
             "name": "Der Tod ist für jeden unvermeidlich",
@@ -1686,8 +1620,7 @@
                 "flavor_text": "Bevor es versenkt wurde, sorgte die Besatzung von Onigawas Flaggschiff, der Shingetsu, dafür, dass das Schlachtschiff auf seiner Jungfernfahrt so viele feindliche Schiffe wie möglich mit sich in den Untergang riss.",
                 "text": "<rev> Gegner erhalten +1 Entkommen bis zum Ende der Runde.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "4"
+            }
         },
         "76adc6f5-1ab5-466a-8cc1-485874e5482b": {
             "name": "Fürchte dich nicht vor dem Sensenmann",
@@ -1713,8 +1646,7 @@
             "back": {
                 "flavor_text": "Am oberen Rand der Schlucht kann man die Silhouette eines riesigen Schwertes erkennen, das die Erde spaltet ...",
                 "traits": "Vulkan. Tor."
-            },
-            "encounter_number": "6"
+            }
         },
         "785eea86-52d1-4a97-8fef-7f33229799bb": {
             "name": "Die schwarze Ernte",
@@ -1810,8 +1742,7 @@
                 },
                 "traits": "Mysterium.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "1"
+            }
         },
         "78c4f2f7-3b84-42d9-9404-31820f453c68": {
             "name": "Fischerkai",
@@ -1823,8 +1754,7 @@
             "back": {
                 "flavor_text": "Am Ufer eines nahegelegenen Flusses zeichnet sich durch eine dünne Nebelschicht die Silhouette eines Holzgebäudes ab, das über einem baufälligen Steg thront.",
                 "traits": "Dorf. Hafen."
-            },
-            "encounter_number": "11"
+            }
         },
         "7944d6b8-ef13-4fc5-89bb-492234139ed1": {
             "name": "<unique>Der reumütige Beobachter",
@@ -1832,8 +1762,7 @@
                 "subtitle": "Segen der Okami",
                 "text": "Dauerhaft.\nNur, wenn Der reumütige Beobachter spielbereit ist, kann ihm Schaden oder Horror zugewiesen werden. \n<for> Nachdem du einen Nicht-<elder_sign>- oder <blessing>-Marker während einer Fertigkeitsprobe abgehandelt hast, erschöpfe Der reumütige Beobachter.<br>",
                 "traits": "Aspekt."
-            },
-            "encounter_number": "4"
+            }
         },
         "79a48286-40e0-44c7-b28c-d2d0b4324219": {
             "name": "<unique>Der listige Bandit",
@@ -1841,8 +1770,7 @@
                 "subtitle": "Segen der Tanuki",
                 "text": "Dauerhaft.\n<reaction> Nachdem du einem Gegner entkommen bist, erschöpfe Der listige Bandit: Erhalte X Ressourcen, wobei X dem Entkommenswert des entkommenen Gegners entspricht. \n<for> Zu Beginn deines Zuges: Du musst entweder 1 Ressource bezahlen oder Der listige Bandit erschöpfen.",
                 "traits": "Aspekt."
-            },
-            "encounter_number": "3"
+            }
         },
         "79d129d2-5fdc-400b-9b90-6655c521ba55": {
             "name": "Steigende Flut",
@@ -1863,8 +1791,7 @@
                 "flavor_text": "Die Feuer der heiligen Gießerei brannten die Verunreinigungen aus vielen verschiedenen „Materialien“ heraus ...",
                 "text": "<rev> Führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, musst du entweder eine zufällige Nicht-Schwäche-Karte von deiner Hand ablegen oder 2 Schaden nehmen. Falls die Probe um 3 oder mehr misslingt, mache stattdessen beides.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "15-17"
+            }
         },
         "7c4277c9-fe20-4af9-815b-8ba1e99fde96": {
             "name": "<unique>Mayu Tachibana",
@@ -1886,8 +1813,7 @@
                 "name": "Weg zum Kokoro",
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "traits": "Berg."
-            },
-            "encounter_number": "18"
+            }
         },
         "7e6590be-ef73-4eeb-b23e-f5e0c228f3c5": {
             "name": "Schatten der Vergangenheit",
@@ -1912,8 +1838,7 @@
                 "flavor_text": "Ein schlichter Steinbogen heißt dich in dieser Oase der Ruhe willkommen.",
                 "illustrator": "Illus. Deniz Erkli",
                 "traits": "Wälder."
-            },
-            "encounter_number": "20"
+            }
         },
         "82058f90-8a27-4edd-84a0-91623144d259": {
             "name": "Untergehen oder schwimmen",
@@ -1935,8 +1860,7 @@
             "back": {
                 "flavor_text": "Über dem Magmameer schwebt eine geheimnisvolle Granitplattform, die das Gewicht eines geschwärzten Ambosses trägt ...",
                 "traits": "Vulkan. Uralt."
-            },
-            "encounter_number": "5"
+            }
         },
         "8298f149-5397-438e-93ef-f2784bc876ec": {
             "name": "Sterbebett-Begleitung",
@@ -1944,8 +1868,7 @@
                 "flavor_text": "Viele Krieger suchten am Vorabend einer großen Schlacht Trost bei solchen Jungfrauen, und die Trauer um so viele gefallene Geliebte lastet schwer auf ihren Seelen, selbst im Tod.",
                 "text": "Jäger 1.\nX ist die Anzahl der Ressourcen in deinem Vorrat.\n<for> Nachdem <name> dich angegriffen hat: Verliere 1 Ressource.",
                 "traits": "Humanoid. Yokai. Verflucht."
-            },
-            "encounter_number": "31-33"
+            }
         },
         "82d92699-60c8-4360-81e2-d4557a817213": {
             "name": "Pilzbefall",
@@ -1953,8 +1876,7 @@
                 "flavor_text": "Der widerliche Gestank von Verwesung, der den Boden unter deinen Füßen nährt, hängt schwer in der Luft.",
                 "text": "<rev> Hänge <name> an den nächstgelegenen Ort an, an dem noch kein Exemplar von <name> angehängt ist. Max. 1 pro Ort.\n<for> Am Ende der Ermittlerphase: Jeder Ermittler an diesem Ort nimmt 1 Schaden.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "10-13"
+            }
         },
         "838631ab-1ef1-48eb-baef-1f5607891edf": {
             "name": "<unique>Shishios Tücke",
@@ -1977,8 +1899,7 @@
             "back": {
                 "flavor_text": "Ein einsames Tor steht in völliger Stille auf einer Sandbank am hinteren Ende der Höhle.",
                 "traits": "Heiligtum."
-            },
-            "encounter_number": "13"
+            }
         },
         "8abb8940-67c4-4f20-9c05-44353bbb9380": {
             "name": "Werkzeuge des Meisters",
@@ -2010,8 +1931,7 @@
             "front": {
                 "flavor_text": "„Es gibt kein größeres Unglück als maßlose Begierden.“             -- Lao Tzu",
                 "text": "Hinterhalt.\n<b>Rache --</b> Ziehe eine Karte. "
-            },
-            "encounter_number": "28-30"
+            }
         },
         "8e0b0b9b-6e5c-4c75-9da3-ad26edb22775": {
             "name": "Siedepunkt",
@@ -2027,8 +1947,7 @@
                 "flavor_text": "Das Winden der Schlange hat den Boden aufgelockert; man hört das Rauschen des Windes, nur wenige Augenblicke bevor man spürt, wie der Boden unter den Füßen bebt ...",
                 "text": "<rev> Führe eine <agility>-Probe (3) durch. Falls die Probe misslingt, nimm 1 Schaden und bewege dich für jeden Punkt, um den die Probe misslungen ist, in Richtung des nächstgelegenen <t>Ebene</t>-Ortes.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "5-8"
+            }
         },
         "9346c103-4c38-4380-9160-2fa68ae95073": {
             "name": "<unique>Neo-Kanon",
@@ -2037,8 +1956,7 @@
                 "subtitle": "Adel verpflichtet",
                 "text": "Während Chaosmarker in Fertigkeitsproben abgehandelt werden, können Ermittler <blessing>-Marker behandeln, als wären sie <elder_sign>-Marker.\n<action>: Durchsuche den Chaosbeutel nach 1<blessing>- und 1<curse>-Marker und lege diese in den Markervorrat zurück: Füge dem Chaosbeutel 1<font \".\\fonts\\AHLCGHarmony.otf\">Y</font>-Marker hinzu. Ermittler können diese Fähigkeit von allen Orten aus auslösen.",
                 "traits": "Verbündeter. Avatar."
-            },
-            "encounter_number": "6"
+            }
         },
         "94879729-7ffa-40d8-86a9-4658e6a2e9c0": {
             "name": "Gefrorener Altar",
@@ -2054,8 +1972,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "12"
+            }
         },
         "96a5fb4e-5015-4336-bee7-ed73047af125": {
             "name": "<unique>Midori Mirai",
@@ -2064,8 +1981,7 @@
                 "subtitle": "Da wo Rauch ist",
                 "text": "Ermittler erhalten eine zusätzliche Aktion während ihres Zuges.\n<action>: Durchsuche den Chaosbeutel nach 1<blessing>- und 1<curse>-Marker und lege diese in den Markervorrat zurück: Füge dem Chaosbeutel 1<font \".\\fonts\\AHLCGHarmony.otf\">Y</font>-Marker hinzu. Ermittler können diese Fähigkeit von allen Orten aus auslösen.",
                 "traits": "Verbündeter. Avatar."
-            },
-            "encounter_number": "5"
+            }
         },
         "96d20545-9636-4620-8aa0-2c8887717a71": {
             "name": "Urzeitlicher Dirigent",
@@ -2101,8 +2017,7 @@
                 "flavor_text": "Die Schutzbarrieren, die Onigawa umgaben, wurden geschwächt, als der ungestüme Prinz des göttlichen Pantheons auf dem Berg Kokoro gefangen gehalten wurde.",
                 "text": "<rev> Erschöpfe jede <t>Aspekt</t>-Storyvorteils-<br>karte, die von einem Ermittler kontrolliert wird. <t>Aspekt</t>-Vorteilskarten, die von Ermittlern kontrolliert werden, werden in der Unterhaltsphase nicht spielbereit gemacht.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "2"
+            }
         },
         "9b347204-55b3-4088-9b53-fdcc7a0110c6": {
             "name": "Erinnerungen an Miyu",
@@ -2147,8 +2062,7 @@
             "back": {
                 "flavor_text": "Obwohl das Gebäude schwer beschädigt ist, lässt die schiere Menge an Waffen, die in den Trümmern verstreut liegen, darauf schließen, dass hier einst Krieger untergebracht waren.",
                 "traits": "Dorf. Festung."
-            },
-            "encounter_number": "13"
+            }
         },
         "9e2567cb-3860-4f23-af37-d06485e14cfc": {
             "name": "Ätzendes Echo",
@@ -2156,8 +2070,7 @@
                 "flavor_text": "Die Geister der geschändeten Leichen wandern durch das Dorf und ahmen dabei die Monotonie des Alltags nach. Sind sie real oder nur Erinnerungen ...?",
                 "text": "<rev> Führe eine <intellect>-Probe (X) durch.  X ist der Schleierwert deines Ortes. Falls die Probe misslingt, nimm 1 Schaden oder platziere einen deiner Hinweise auf dem Ort. Falls die Probe um 2 oder mehr misslingt, mache beides.",
                 "traits": "Schrecken."
-            },
-            "encounter_number": "24-26"
+            }
         },
         "a0c0ee2e-96a0-42d4-b1eb-2dcba652dee6": {
             "name": "In der Halle des Bergkönigs",
@@ -2165,8 +2078,7 @@
                 "flavor_text": "Als die Kräfte der Gießereischmiede nachließen, bestand ihre letzte vorgeschriebene Aufgabe darin, das Feuer noch ein letztes Mal anzufachen.",
                 "text": "<rev> Bringe entweder <name> angehängt an die aktuelle Agenda ins Spiel oder füge jedem Ermittler und jeder <t>Verbündeter</t>-Vorteilskarte im Spiel 1 Horror zu.\nJeder <t>Vulkan</t>-Ort erhält +1 Schleierwert.\n<for> Am Ende der Runde: Lege <name> ab.",
                 "traits": "Macht."
-            },
-            "encounter_number": "12-14"
+            }
         },
         "a0e9ce5d-77ae-4a1c-b76b-8a19548cee37": {
             "name": "Phantomwirbel",
@@ -2174,8 +2086,7 @@
                 "flavor_text": "Die Haare im Nacken stehen dir zu Berge, während das Wasser in der Nähe brodelt, als würde es von einem unsichtbaren Schiff aufgewühlt, und die Galeere gerät in den Sog ...",
                 "text": "<rev> Falls Tyrische Galeere erschöpft ist, erhält <name> Nachrüsten. Ansonsten führe eine <willpower>-Probe (3) durch. Falls die Probe misslingt, nimm 1 Horror und erschöpfe Tyrische Galeere.",
                 "traits": "Schrecken."
-            },
-            "encounter_number": "6-7"
+            }
         },
         "a0faa4ad-2e93-4646-9ebf-7d82fb447d52": {
             "name": "Zerstörte Kathedrale",
@@ -2188,8 +2099,7 @@
                 "flavor_text": "Schwebende Säulen und umgestürzte Türme sind alles, was von dem verborgenen Tempel übrig geblieben ist ...",
                 "text": "Der Weg ist versperrt. Ermittler können <name> nicht betreten.",
                 "traits": "Heiligtum. Ruinen."
-            },
-            "encounter_number": "14"
+            }
         },
         "a3214816-08a1-461c-9688-2d4d04516ca8": {
             "name": "<unique>„Sensei“ Kanuti",
@@ -2211,8 +2121,7 @@
                 "subtitle": "<size 50>Das Feuer wird niemals erlöschen",
                 "text": "Jede Nicht-Schwäche-Karte, die sich auf deiner Hand befindet oder zu einer Fertigkeitsprobe beigetragen wird, erhält <wild> <wild>. \n<action>: Durchsuche den Chaosbeutel nach 1<blessing>- und 1<curse>-Marker und lege diese in den Markervorrat zurück: Füge dem Chaosbeutel 1<font \".\\fonts\\AHLCGHarmony.otf\">Y</font>-Marker hinzu. Ermittler können diese Fähigkeit von allen Orten aus auslösen.",
                 "traits": "Verbündeter. Avatar."
-            },
-            "encounter_number": "8"
+            }
         },
         "a6673e45-23ec-4a0c-b957-04677c373608": {
             "name": "Die geschmolzene Waffenkammer",
@@ -2285,8 +2194,7 @@
             "back": {
                 "flavor_text": "Der Eingangsbereich ist überraschend beengt; er erinnert eher an eine Wohnung als an einen Palast.",
                 "traits": "Erdgeschoss. Zentral."
-            },
-            "encounter_number": "12"
+            }
         },
         "a822c879-b2dd-4819-9434-af650da3c371": {
             "name": "Schweflige Quellen",
@@ -2300,8 +2208,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "16"
+            }
         },
         "a8ccc2f8-7e81-4976-ba26-35ad45fec701": {
             "name": "Nimm nur das, was du brauchst",
@@ -2324,8 +2231,7 @@
                 "flavor_text": "Über dem versperrten Durchgang hängt eine geheimnisvolle Figur, die einem geflügelten Insekt nachempfunden ist ...",
                 "text": "Der Durchgang ist versiegelt. Ermittler dürfen den Geheimen Schrein nicht betreten.\n",
                 "traits": "Wälder."
-            },
-            "encounter_number": "17"
+            }
         },
         "ab38301f-cb72-4deb-aa5b-861e805b1e0b": {
             "name": "Der ewige Krieg",
@@ -2437,8 +2343,7 @@
                 "subtitle": "<size 50>Die Hölle kennt keine größere Wut",
                 "text": "Ermittler dürfen den ersten Gelegenheitsangriff in ihrem Zug ignorieren.\n<action>: Durchsuche den Chaosbeutel nach 1<blessing>- und 1<curse>-Marker und lege diese in den Markervorrat zurück: Füge dem Chaosbeutel 1<font \".\\fonts\\AHLCGHarmony.otf\">Y</font>-Marker hinzu. Ermittler können diese Fähigkeit von allen Orten aus auslösen.",
                 "traits": "Verbündeter. Avatar."
-            },
-            "encounter_number": "7"
+            }
         },
         "af4a4e7c-a022-4dc9-9f37-7c672708c034": {
             "name": "Ausgleich schaffen",
@@ -2532,8 +2437,7 @@
                 },
                 "traits": "Macht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "4"
+            }
         },
         "b3054620-d697-471b-a3a8-8ae7d5045064": {
             "name": "Fischerkai",
@@ -2545,8 +2449,7 @@
             "back": {
                 "flavor_text": "Ein einzelnes Schiff treibt ruhig im Wasser an der wackligen Anlegestelle.",
                 "traits": "Dorf. Hafen."
-            },
-            "encounter_number": "9"
+            }
         },
         "b345f39b-a54f-4457-889d-4bab7366d00b": {
             "name": "Schwalbenschwanz-Gasthaus",
@@ -2558,8 +2461,7 @@
             "back": {
                 "flavor_text": "Ein uriges Gasthaus am Rande der Stadt wird nach wie vor von geisterhaften Gästen bevölkert.",
                 "traits": "Stadt. Versteck."
-            },
-            "encounter_number": "14"
+            }
         },
         "b3f5c878-b7e9-46d2-b6d0-83fd6b8a81c9": {
             "name": "Dorfplatz",
@@ -2571,8 +2473,7 @@
             "back": {
                 "flavor_text": "Vereinzelte, flackernde Lichter säumen den leeren Platz ...",
                 "traits": "Dorf."
-            },
-            "encounter_number": "7"
+            }
         },
         "b4abb061-6dcf-48b9-aaad-210fd19c9801": {
             "name": "Schrein der Sonne",
@@ -2587,8 +2488,7 @@
                 "flavor_text": "Über dem versperrten Durchgang hängt eine geheimnisvolle Figur, die einem geflügelten Insekt nachempfunden ist ...",
                 "text": "Der Durchgang ist versiegelt. Ermittler dürfen den Geheimen Schrein nicht betreten.\n",
                 "traits": "Wälder."
-            },
-            "encounter_number": "16"
+            }
         },
         "b5a614e7-d183-4089-8ad7-18d6fce7029d": {
             "name": "Blick des Waisenkindes",
@@ -2601,8 +2501,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "9"
+            }
         },
         "b72b7684-873f-499c-8e6a-89eb836795df": {
             "name": "Tyrische Galeere",
@@ -2625,8 +2524,7 @@
                 "name": "Grünes Wäldchen",
                 "flavor_text": "Eine ehrwürdige Landschaft aus hohen Bäumen, Sträuchern und Steinmauern lockt dich tiefer in den Wald hinein.",
                 "traits": "Wälder."
-            },
-            "encounter_number": "15"
+            }
         },
         "b78b1b32-ce4b-4f35-b4d3-e23cd0852aa0": {
             "name": "Sicherheitslücke",
@@ -2634,8 +2532,7 @@
                 "flavor_text": "Als die meisten Einwohner von Onigawa während der Belagerung verzweifelten, sah der gefangene Orochimaru darin lediglich eine Chance.",
                 "text": "<rev> Falls sich keine Gegner im Spiel befinden, erhält <name> Nachrüsten. Andernfalls wähle einen Gegner im Spiel aus und führe eine <combat>-Probe (X) durch, wobei X der Kampfwert des ausgewählten Gegners ist. Misslingt die Probe, platziere 1 Verderben auf dem Gegner.",
                 "traits": "Patzer."
-            },
-            "encounter_number": "18-20"
+            }
         },
         "b869d96a-2734-47eb-95ba-c67606525029": {
             "name": "<unique>„Madame“ Bai",
@@ -2649,8 +2546,7 @@
                 },
                 "traits": "Automata. Elite. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "8"
+            }
         },
         "b8ea1493-2457-413a-a168-a7cacb92633a": {
             "front": {
@@ -2676,8 +2572,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "17"
+            }
         },
         "b997edd4-c03b-4d88-93d9-383f93349511": {
             "name": "Schneebedeckte Festung",
@@ -2692,8 +2587,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "15"
+            }
         },
         "b9c97ddb-dd39-48ca-be32-565013ca55fc": {
             "name": "Hexe der Wildnis",
@@ -2701,8 +2595,7 @@
                 "flavor_text": "Die Förster des Augusts wurden oft damit beauftragt, abtrünnige Schreinmaiden zu bergen, die sich in der Wildnis „verirrt“ hatten.",
                 "text": "<b>Opfer --</b> Jeder Ermittler muss den Chaosbeutel nach 1<blessing>-Marker durchsuchen und diesen in den Markervorrat zurücklegen. Falls dies nicht möglich ist, muss er stattdessen 1<curse>-Marker hinzufügen.",
                 "traits": "Hexe. Verflucht."
-            },
-            "encounter_number": "9-12"
+            }
         },
         "b9c9fc00-d1a3-4383-85ca-9da88dc19f17": {
             "name": "Gnadenloser Winter",
@@ -2718,8 +2611,7 @@
                 "flavor_text": "Die Förster bildeten die erste Verteidigungslinie der Vögte von Augusts. Die meisten von ihnen fanden während der Belagerung von Onigawa den Tod, doch es kursierten Gerüchte, dass es einigen gelungen sei, zu überleben ...",
                 "text": "Alarmiert.\n<spawn> Torii-Nexus.\n<for> Sobald die Gegnerphase beginnt: Falls <name> spielbereit und nicht in einen Kampf verwickelt ist, nimmt jeder Ermittler an seinem Ort und jedem verbundenen Ort 1 Schaden.",
                 "traits": "Humanoid. Kultist."
-            },
-            "encounter_number": "34-36"
+            }
         },
         "bb347d34-58b5-4b7f-a157-fdf0bbb78d70": {
             "name": "Zerbrochenes Felsenriff",
@@ -2731,8 +2623,7 @@
             "back": {
                 "flavor_text": "Die Kathedrale, die einst vor dir stand, ist verschwunden ...",
                 "traits": "Berg. Zerstört."
-            },
-            "encounter_number": "13"
+            }
         },
         "bdd8f67b-1f09-4636-9726-2aefcc1b5427": {
             "front": {
@@ -2752,8 +2643,7 @@
                 "flavor_text": "Hier kann nichts Gutes wachsen.",
                 "text": "<rev> Lege <name> in deine Bedrohungszone.\nDu kannst keine Vorteilskarten spielen oder Bewegen-Aktionen durchführen.\n<action>: Führe eine <combat>-Probe (3) durch. Du erhältst +1<combat> für jede vorherige Aktivierung dieser Aktion in dieser Runde. Falls die Probe gelingt, lege <name> ab.",
                 "traits": "Falle."
-            },
-            "encounter_number": "4-6"
+            }
         },
         "be2de877-1b6f-41b3-9cdc-8209fa6a7154": {
             "name": "Den Schläfer erwecken",
@@ -2761,8 +2651,7 @@
                 "flavor_text": "Du spürst, wie der Berg Kokoro vor Angst erbebt, als sich die alabasterfarbene Schlange wieder der Jagd anschließt. Es gibt kein Versteck mehr ...",
                 "text": "Wagnis.\n<rev> Falls Orochimaru <i>(Ewiger Schlummer)</i> im Spiel ist, drehe ihn um. Führe eine <agility>-Probe (3) durch. Falls die Probe misslingt, mische <name> zurück in das Begegnungsdeck, und Orochimaru <i>(Fluch des Augusts)</i> greift dich sofort an.",
                 "traits": "Patzer."
-            },
-            "encounter_number": "1-4"
+            }
         },
         "be6d93e2-7874-4dcc-a7ea-da733add27e0": {
             "name": "Die Frau im Nebel",
@@ -2770,8 +2659,7 @@
                 "flavor_text": "Für einen Moment dachtest du, du hättest Hochzeitsglocken läuten hören ...",
                 "text": "Wagnis. Verborgen.\n<rev> Füge diese Karte deiner Hand hinzu und merke dir, dass du <i>einen flüchtigen Blick auf Die Blasse Braut erhascht hast.</i> Du darfst Die Blasse Braut für den Rest dieses Szenarios nicht erwähnen. Jedes Mal, wenn du dies tust, nimmst du 1 direkten Horror.\n ",
                 "traits": "Mysterium."
-            },
-            "encounter_number": "1-3"
+            }
         },
         "bf32fc09-bae5-4c6e-ad18-77e40704c1da": {
             "name": "Kapitulation eines Helden",
@@ -2786,8 +2674,7 @@
                 "flavor_text": "Eine dicht gedrängte Ansammlung verwitterter Steinmarkierungen fällt einem ins Auge.",
                 "text": "Ungepflegte Gräber ist mit dem Ort verbunden, der ihn ins Spiel gebracht hat und umgekehrt.",
                 "traits": "Friedhof."
-            },
-            "encounter_number": "14"
+            }
         },
         "bf75206b-f4de-40cd-9d5e-98d16168e772": {
             "name": "Blutbefleckter Almanach",
@@ -2805,8 +2692,7 @@
                 "subtitle": "Wässriges Grab",
                 "text": "<b>Opfer</b> -- Jeder Ermittler muss 1 direkten Horror nehmen.",
                 "traits": "Humanoid. Elite. Tiefes Wesen."
-            },
-            "encounter_number": "2"
+            }
         },
         "c34f66f3-b894-4479-aa07-f50247565200": {
             "front": {
@@ -2826,8 +2712,7 @@
             "back": {
                 "flavor_text": "Laternen erhellen den gewundenen Weg, der zum Turm in der Ferne führt.",
                 "traits": "Stadt. Durchgang."
-            },
-            "encounter_number": "9"
+            }
         },
         "c49b45e3-eeac-435b-b7da-9a1b9891bc82": {
             "name": "Chashitsu",
@@ -2840,8 +2725,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "11"
+            }
         },
         "c734cd5e-aae8-4ee5-99ba-05fd0de1c546": {
             "name": "Brandschutzübung",
@@ -2861,8 +2745,7 @@
             "front": {
                 "flavor_text": "Nicht nur ihre Schreine sind zerstört worden.",
                 "text": "<rev> Verliere entweder 2 Ressourcen oder nimm 1 Schaden. Falls du eine erschöpfte <b>Aspekt</b>-Vorteilskarte kontrollierst, erhält diese Karte Nachrüsten."
-            },
-            "encounter_number": "7-9"
+            }
         },
         "c8534ed6-3264-4ee9-9284-ceb1141a3109": {
             "name": "Unbarmherziger Plünderer",
@@ -2870,8 +2753,7 @@
                 "flavor_text": "Die Befehle der Invasoren waren eindeutig: Niemand durfte nach Hause zurückkehren, bevor sie den Palast eingenommen hatten.",
                 "text": "<b>Vorteil --</b> Lege eine Nicht-Schwäche-Karte von deiner Hand ab. \n<b>Rache --</b> Heile 1 Schaden von einem Ermittler an deinem Ort. ",
                 "traits": "Humanoid. Geist. Verflucht."
-            },
-            "encounter_number": "13-15"
+            }
         },
         "c853a2cd-1c01-4edc-bcbb-10f11752709a": {
             "name": "Kälteeinbruch",
@@ -2879,8 +2761,7 @@
                 "flavor_text": "„Wo sind alle hin ...?“",
                 "text": "<rev> Führe eine <combat>- oder <agility>-Probe (3) durch. Falls die Probe misslingt, musst du entweder eine <t>Verbündeter</t>-Vorteilskarte von deiner Hand oder aus dem Spiel ablegen oder dem Chaosbeutel 1 <frost>-Marker hinzufügen.",
                 "traits": "Gefahr."
-            },
-            "encounter_number": "30-32"
+            }
         },
         "c8fa50eb-f0ce-4dc8-9b74-3ff14548fe10": {
             "name": "Unter dem Nachtigallenboden",
@@ -2908,8 +2789,7 @@
                 "flavor_text": " Eine dicht gedrängte Ansammlung verwitterter Steinmarkierungen fällt einem ins Auge.",
                 "text": "Ungepflegte Gräber ist mit dem Ort verbunden, der ihn ins Spiel gebracht hat und umgekehrt.",
                 "traits": "Friedhof."
-            },
-            "encounter_number": "10"
+            }
         },
         "ca43c5cd-97c7-4cc6-ade3-0551fdd8d3db": {
             "name": "Verweilende Essenz",
@@ -2930,8 +2810,7 @@
             "back": {
                 "flavor_text": "Eine schwebende Plattform nahe der hinteren Wand scheint die abfließende Lava eines der oberen Becken aufzufangen und in eine Reihe von Kanälen umzuleiten ...",
                 "traits": "Vulkan. Insel."
-            },
-            "encounter_number": "8"
+            }
         },
         "cc1ecf15-3319-43c7-ab69-ad59d5ecb74f": {
             "name": "Ein Herausforderer naht",
@@ -2951,8 +2830,7 @@
                 "flavor_text": "Große, leuchtende Augen starren dich aus dem Dickicht an ... und du willst nicht bleiben, um herauszufinden, wem sie gehören.",
                 "text": "<rev> Führe eine <agility>-Probe (X) durch. X ist der Schleierwert deines aktuellen Ortes. Falls die Probe misslingt, nimm 1 Horror und bewege dich zu einem enthüllten, benachbarten Ort. ",
                 "traits": "Schrecken."
-            },
-            "encounter_number": "1-3"
+            }
         },
         "cef98583-b84e-4f85-b0f2-aad6b2c9c2c4": {
             "name": "Ertränkende Sphäre",
@@ -2972,15 +2850,13 @@
             "back": {
                 "flavor_text": "Im Zentrum der Stadt steht eine große Festung, die inmitten des Chaos unerschütterlich ihre Stellung hält.",
                 "traits": "Stadt. Festung."
-            },
-            "encounter_number": "11"
+            }
         },
         "d1571465-a0e9-4efd-aa02-780c97aca3ce": {
             "name": "Das Versagen des Schicksals",
             "front": {
                 "text": "<rev> Enthülle einen zufälligen Chaosmarker. Falls es ...\n<bullet> ... ein <skull>-Marker ist, nimm 1 Schaden.\n<bullet> ... ein <cultist>-Marker ist, nimm 1 Horror.\n<bullet> ... ein <tablet>-Marker ist, lege eine Karte von deiner Hand ab.\n<bullet> ... ein <elder_thing>-Marker ist, verliere eine Aktion in deinem nächsten Zug.\n<bullet> ... irgendein anderer Nicht-<elder_sign>-Marker ist, verliere 1 Ressource."
-            },
-            "encounter_number": "15-18"
+            }
         },
         "d2113911-1be9-4ce3-b3df-6534f6a04595": {
             "name": "Hüllenlegion",
@@ -2988,8 +2864,7 @@
                 "flavor_text": "Für viele Soldaten endete die Belagerung von Onigawa nie.",
                 "text": "Gewaltig.\n<for> Nachdem <name> ins Spiel kommt: Platziere 1 Verderben darauf.",
                 "traits": "Bataillon. Geist. Verflucht."
-            },
-            "encounter_number": "8-10"
+            }
         },
         "d401063e-6410-4108-ace2-54f28c8ce8b4": {
             "name": "Erntemond",
@@ -3025,8 +2900,7 @@
                 "subtitle": "Der letzte Vogt",
                 "text": "Zurückhaltend. Geschützt.\n<b>Opfer</b> --  Füge dem Chaosbeutel 1<per_large> <curse>-Marker hinzu. \n<for> Sobald die Mythosphase endet: Platziere 1 Verderben auf allen anderen <t>Elite</t>-Gegnern im Spiel <i>(inklusive allen Gegnern im Opferbereich).</i>",
                 "traits": "Kultist. Elite. Verflucht."
-            },
-            "encounter_number": "32"
+            }
         },
         "d8206bf1-8cd1-41f9-87d1-34d962b513f6": {
             "front": {
@@ -3074,8 +2948,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "18"
+            }
         },
         "da9b7221-91cb-4ac9-a8f4-dcd80284a8c1": {
             "name": "Die Blasse Braut",
@@ -3093,8 +2966,7 @@
                 },
                 "traits": "Humanoid. Elite. Geist.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "5"
+            }
         },
         "dc72b73b-ff90-45b3-80bc-573ee8e01b92": {
             "name": "Grausame Ernte",
@@ -3102,8 +2974,7 @@
                 "flavor_text": "Überall um dich herum hängen getrocknete, bemalte Hände an den Wänden; ob zum Feiern oder als Warnung, lässt sich nicht so recht sagen.",
                 "text": "<rev> Führe eine <willpower>-Probe (X) durch. X ist der Schleierwert deines Ortes. Falls die Probe misslingt, musst du entweder 1 Horror nehmen oder dich einmal in Richtung des nächstgelegenen <t>Zentral</t>-Ortes bewegen. Falls die Probe um 2 oder mehr misslingt, mache beides.",
                 "traits": "Schrecken."
-            },
-            "encounter_number": "19-21"
+            }
         },
         "dcd087bc-b6ba-4f55-ad0b-0fffb8ba3ae7": {
             "name": "Die Niedergeschlagenen freisprechen",
@@ -3111,8 +2982,7 @@
                 "flavor_text": "In den letzten Tagen der Belagerung wurde ein gefallener Held von Onigawa durch das selbstlose Opfer seiner Königin gerettet.",
                 "text": "<rev> Entferne 1 Verderben von der aktuellen Agenda. Der Ermittlungsleiter muss einen Ermittler auswählen, der in diesem Zug alle seine verbleibenden Aktionen verliert.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "6"
+            }
         },
         "dd489c83-e472-48d8-ab57-9c3ee5312ed7": {
             "name": "Krähenschwarm",
@@ -3133,8 +3003,7 @@
                 "name": "Unerforschte Feuchtgebiete",
                 "flavor_text": "Der mäandernde Fluss zweigt sich in mehrere kleine Nebenflüsse auf, die allerlei Gegenden von Interesse entlang des Deltas verbergen.",
                 "traits": "Fluss."
-            },
-            "encounter_number": "15"
+            }
         },
         "de7d22b6-07a0-4902-a452-cd01cf001874": {
             "name": "Einbruchswarnung",
@@ -3171,8 +3040,7 @@
             "back": {
                 "flavor_text": "Ein gewundener Pfad schlängelt sich den Hang der Felswand hinauf, die vom Hafen wegführt.",
                 "traits": "Stufen."
-            },
-            "encounter_number": "17"
+            }
         },
         "df267988-6e98-4f2f-9733-37aa90e39c3a": {
             "name": "Offenes Gewässer",
@@ -3199,8 +3067,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "14"
+            }
         },
         "dfed1e60-a581-4749-8a2e-e0462370ef83": {
             "name": "<unique>Orochimaru",
@@ -3241,8 +3108,7 @@
             "back": {
                 "flavor_text": "Dieser opulente Turm diente einst als Machtzentrum des königlichen Meisterspions ...",
                 "traits": "Stadt. Turm."
-            },
-            "encounter_number": "8"
+            }
         },
         "e1e08ac7-b47c-4d3e-bcbe-49ae4f9ce1ef": {
             "name": "Stehender Stein",
@@ -3255,16 +3121,14 @@
             "back": {
                 "flavor_text": "Hinter dem Tempel steht ein großer, zerklüfteter Stein, der von Kerzen und Opfergaben umgeben ist, was offenbar auf eine gewisse religiöse Bedeutung hindeutet.",
                 "traits": "Stadt. Kultstätte."
-            },
-            "encounter_number": "15"
+            }
         },
         "e25329da-941f-409f-8f5d-4e95e2e29c95": {
             "name": "Zündvorrichtung",
             "front": {
                 "flavor_text": "Die Wanyūdō waren einst die Diener des Wächters Tsurugi und mit der Instandhaltung der heiligen Gießerei betraut.",
                 "text": "Jäger 2. \n<b>Rache --</b> Verliere alle verbliebenen Aktionen und beende deinen Zug."
-            },
-            "encounter_number": "28-30"
+            }
         },
         "e2d8fbb6-e116-42ee-96a2-e0b26c0db0bd": {
             "name": "Bewahre das, was unbezahlbar ist",
@@ -3272,8 +3136,7 @@
                 "flavor_text": "Aus Angst vor einer drohenden Niederlage verbarrikadierte die königliche Garde die überlebenden Mitglieder des Hofes während der Belagerung im Palast ... und kämpfte bis zum Tod, um sicherzustellen, dass niemand sonst ihnen ins Innere folgen konnte.",
                 "text": "<rev> Bewege jeden Ermittler einmal in Richtung Königspalast.",
                 "traits": "Doktrin. Erinnerung."
-            },
-            "encounter_number": "1"
+            }
         },
         "e4d8d454-8e9b-436e-b3c5-5ed530ac02b0": {
             "name": "Küstenfestung",
@@ -3286,8 +3149,7 @@
                 "name": "Unerforschte Feuchtgebiete",
                 "flavor_text": "Der mäandernde Fluss zweigt sich in mehrere kleine Nebenflüsse auf, die allerlei Gegenden von Interesse entlang des Deltas verbergen.",
                 "traits": "Fluss."
-            },
-            "encounter_number": "11"
+            }
         },
         "e5c72c29-3295-4fb5-bc65-0fde8529d8ca": {
             "name": "Terramorpher Regenwald",
@@ -3341,8 +3203,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "10"
+            }
         },
         "e72a83f4-cdfa-4ff2-9c16-8c47043dc45a": {
             "name": "Schatten von Wukong",
@@ -3355,8 +3216,7 @@
                     "inherit": true
                 },
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "27"
+            }
         },
         "e7453916-09ba-4420-b4c1-fa1b04cac6cb": {
             "name": "Eine Maschine für Schweine",
@@ -3381,8 +3241,7 @@
                 },
                 "traits": "Humanoid. Elite. Geist. Verflucht.",
                 "victory": "Sieg 1."
-            },
-            "encounter_number": "6"
+            }
         },
         "e897b26b-1cc9-496a-8114-30dbb88b8005": {
             "name": "Nachtigallen-Vorhalle",
@@ -3396,8 +3255,7 @@
                 "flavor_text": "Eine Barriere aus purpurroten Runen, die in der Luft schwebt, wehrt deine Versuche ab, den Palast zu betreten.",
                 "text": "Der Weg ist versiegelt. Ermittler können <name> nicht betreten.",
                 "traits": "Stadt. Verboten."
-            },
-            "encounter_number": "12"
+            }
         },
         "e9a59110-2c3a-4dbf-903a-6fef9bb21c30": {
             "name": "<unique>Moloch",
@@ -3418,8 +3276,7 @@
                 },
                 "traits": "Großer Alter. Elite.",
                 "victory": "Sieg 2."
-            },
-            "encounter_number": "3"
+            }
         },
         "ea4da7b1-f118-4d37-a4b6-aa3e2f7ee414": {
             "name": "Verfallendes Archiv",
@@ -3433,8 +3290,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "20"
+            }
         },
         "eaeb10c0-b494-4c93-95bf-b51a7fc0d1cc": {
             "name": "Kaskaden-Endstation",
@@ -3447,8 +3303,7 @@
             "back": {
                 "flavor_text": "Das Geräusch rauschenden Wassers wird stärker, je näher du kommst ...",
                 "traits": "Fluss."
-            },
-            "encounter_number": "10"
+            }
         },
         "ec0ef072-246f-4697-8fbc-d919d58b453c": {
             "name": "Zwischen Engeln und Insekten",
@@ -3492,8 +3347,7 @@
                 "flavor_text": "Die alten Karthager waren Moloch so ergeben – oder fürchteten ihn so sehr –, dass man annimmt, sie hätten den Topheth („Röstplatz“) eigens zu seinen Ehren errichtet.",
                 "text": "<rev> Du musst entweder eine <t>Verbündeter</t>-Vorteilskarte von deiner Hand oder aus deiner Spielzone ablegen oder 1 Verderben auf die aktuelle Agenda platzieren.",
                 "traits": "Wahnsinn."
-            },
-            "encounter_number": "26-28"
+            }
         },
         "eefe9179-6fe2-459c-b68d-390ed41e75d6": {
             "name": "Camera Obscura",
@@ -3515,8 +3369,7 @@
             "back": {
                 "flavor_text": "Onigawa war nicht die erste Zivilisation, die Moloch in die Knie gezwungen hat; durch diese eingestürzten und verfallenden Bögen kann man flüchtige Einblicke in längst vergangene Zeiten und Orte erhaschen ...",
                 "traits": "Ruinen. Zerstört."
-            },
-            "encounter_number": "9"
+            }
         },
         "f0163d72-8d22-4ce2-a2c1-fe2f9b33866a": {
             "name": "Grausame Huldigung",
@@ -3532,8 +3385,7 @@
                 "flavor_text": "Viele Schwertkämpfer, die ihre Lehnsherren während der Belagerung von Onigawa nicht beschützen konnten, hofften, im Dienst eines neuen Herrn Wiedergutmachung zu finden.",
                 "text": "Zurückschlagen.\n<b>Opfer --</b> Bringe <name> an dem Ort des Ermittlers mit der geringsten verbliebenen Ausdauer ins Spiel.",
                 "traits": "Humanoid. Verflucht."
-            },
-            "encounter_number": "1-4"
+            }
         },
         "f0c59aea-3ca2-48ff-a924-b2ff51738dfd": {
             "name": "Puppen-Werkstatt",
@@ -3548,8 +3400,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "16"
+            }
         },
         "f12463a2-7e76-477f-be63-892af98bb617": {
             "name": "Anschlagtafel",
@@ -3562,8 +3413,7 @@
                 "name": "Palastflügel",
                 "flavor_text": "Seltsame Spaliere aus roten Ranken scheinen das Innere des Palastes überwuchert zu haben ...",
                 "traits": "Erdgeschoss."
-            },
-            "encounter_number": "8"
+            }
         },
         "f177eb63-77f7-4a90-8166-fcec680d501b": {
             "name": "Auf der Suche nach Publikum",
@@ -3598,8 +3448,7 @@
                 "flavor_text": "An einem Ast hängend schwingt der kalte Körper eines kleinen Mädchens sanft im Wind hin und her. Sie wird für immer vierzehn bleiben.",
                 "text": "<rev> Lege eine zufällige Nicht-Schwäche-Vorteils- oder Ereigniskarte von deiner Hand ab. Führe dann eine <willpower>-Probe (X) durch. X entspricht den Ressourcenkosten der abgelegten Karte. Falls die Probe misslingt oder keine Karte auf diese Weise abgelegt wird, kannst du bis zum Ende der Runde keine Bewegen-Aktion ausführen. ",
                 "traits": "Schrecken."
-            },
-            "encounter_number": "14-16"
+            }
         },
         "f2e9b649-e2d8-4ec4-8290-f72177e4f409": {
             "name": "Dämmerung bei Halbmond",
@@ -3611,8 +3460,7 @@
             "back": {
                 "flavor_text": "Am Rande des Dorfes baden die Reisfelder in den letzten Lichtstrahlen des Tages.",
                 "traits": "Dorf. Hof."
-            },
-            "encounter_number": "8"
+            }
         },
         "f335a0f1-456a-4961-ba09-796bb98c24b7": {
             "name": "<unique>Magatsu Tsurugi",
@@ -3621,8 +3469,7 @@
                 "subtitle": "Die Seele brennt noch immer",
                 "text": "<for> Sobald die Gegnerphase beginnt: Füge jedem Gegner im Spiel, der nicht im Opferbereich liegt, 1 Schaden zu.\n<action> Durchsuche den Chaosbeutel nach 1<blessing>- und 1<curse>-Marker und lege diese in den Markervorrat zurück: Füge dem Chaosbeutel 1<font \".\\fonts\\AHLCGHarmony.otf\">Y</font>-Marker hinzu. Ermittler können diese Fähigkeit von allen Orten aus auslösen.",
                 "traits": "Verbündeter. Avatar."
-            },
-            "encounter_number": "3"
+            }
         },
         "f377496e-c98f-4daa-a1e8-b42d7638fb97": {
             "name": "Nobunagas Ehrgeiz",
@@ -3643,8 +3490,7 @@
                 "name": "Unerforschte Feuchtgebiete",
                 "flavor_text": "Der mäandernde Fluss zweigt sich in mehrere kleine Nebenflüsse auf, die allerlei Gegenden von Interesse entlang des Deltas verbergen.",
                 "traits": "Fluss."
-            },
-            "encounter_number": "14"
+            }
         },
         "f5a401ae-5666-44c3-8fea-4f7948e0fa81": {
             "name": "Aschene Manifestation",
@@ -3740,8 +3586,7 @@
                 "flavor_text": "Ein tückischer Pfad schlängelt sich durch den blendenden Schnee und führt dich langsam zum Gipfel ...",
                 "text": "Als zusätzliche Kosten für das Betreten von Gebirgspass müssen Ermittler für jeden Hinweis an ihrem aktuellen Ort eine zusätzliche Aktion aufwenden.",
                 "traits": "Berg."
-            },
-            "encounter_number": "17"
+            }
         },
         "faaa338c-8fb5-4903-a2ab-dafe5c1156b2": {
             "name": "In die Wildnis",
@@ -3775,8 +3620,7 @@
                 "flavor_text": "Du ziehst einen Eimer hoch ... und findest darin ein durchnässtes Stück eines traditionellen Kopfschmucks.",
                 "text": "<rev> Jeder Ermittler darf die beiseitegelegte Vorteilskarte Shishios Tücke seinem Deck hinzufügen und sie sofort ins Spiel bringen (ohne die Ressourcenkosten zu bezahlen). Sie zählt nicht gegen die Deckgröße.\nEntferne <name> aus dem Spiel.",
                 "traits": "Mysterium."
-            },
-            "encounter_number": "2"
+            }
         },
         "fd00ec9d-27fd-4a5d-af2c-3bcb02f8f327": {
             "name": "Auf zum Angeln",
@@ -4571,7 +4415,7 @@
                 {
                     "name": "To do Liste",
                     "id": "100659dd",
-                    "markdown": "#To do list\n\n##Miscellaneous\n\n- Harmoniemarker drucken lassen bei Azao (https://azaogames.com/en/product/punchboards/): 25 mm Durchmesser * 2mm Dicke, Azao hat Probedruck gemacht, weitere Anpassungen ggf. möglich, Ergebnis aber grundsätzlich gut.\n\n\n\n##Guide:\n\n- Hauke angefragt für Bilder mit besserer Auflösung\n\n- Inaktiv: Platzierung der Orte verbessern, NCN regelt  .....idealerweise sehr transparente Bilder dahinter die Szenario gut wiedergeben, siehe Flix Alice Guide\n\n- Inaktiv: Kampagnenlogbuch erstellen - NCN\n\n- Inaktiv: Inhaltsverzeichnis und Schnellübersicht. Momentan richtig. Geht besser, aber funktioniert so. Vor Ende prüfen.\n\n- Inaktiv: Bildeffekt am Rand nochmal bearbeiten, damit die scharfe, gerade Kante wegfällt (besser am Schluss, wenn der Text steht und sich nichts mehr verschiebt)- mit Shoggoth versucht, semi-erfolgreich, bleibt so, es sei denn es kommt ein Wunder (Antimarkovnikov liefert vielleicht).\n\n- Inaktiv: Erinnerung: Einige Bilder nur lokal. Ordner auf Tokeetos Cloud muss ergänzt werden.Zumindest wenn andere vollständig exportieren wollen.\n\n- Inaktiv: Linebreaks, damit Text nicht in Seitenzahlen geht \n\n- Inaktiv: Guardian Apsyka\n\n##Karten:\n\n- Inaktiv: Szenariokarten overlap fix (momentan alle angepasst, vor Export prüfen).\n\n\n## Beides:\n\n\n- Inaktiv: Änderungen der EN community einbauen, derzeit nichts offen\n\n- Inaktiv: Begriffe konsistent von Karten Purpurroter Schmetterling, Torii-Tor, Blasse Braut etc.\n\n- Inaktiv (for future reference): Konsistente Übersetzung der folgenden Begriffe so weit möglich derzeit erledigt.\nSteward – Vogt\nChampion - Krieger\nMaster - Meister\nRanger - Förster\nGuardian - Wächter\n\n\n\n## Issues geöffnet beim Shoggoth-Git:\n- (workaround gefunden) Farbige Textboxen im Guide\n- Spacing von Überschriften\n- Kartennummerierung EN wie DE noch offen. Encounter Set Nummerierung \n\n",
+                    "markdown": "#To do list\n\n##Miscellaneous\n\n- Harmoniemarker drucken lassen bei Azao (https://azaogames.com/en/product/punchboards/): 25 mm Durchmesser * 2mm Dicke, Azao hat Probedruck gemacht, weitere Anpassungen ggf. möglich, Ergebnis aber grundsätzlich gut.\n\n\n\n##Guide:\n\n- Hauke angefragt für Bilder mit besserer Auflösung\n\n- Inaktiv: Platzierung der Orte verbessern, NCN regelt  .....idealerweise sehr transparente Bilder dahinter die Szenario gut wiedergeben, siehe Flix Alice Guide\n\n- Inaktiv: Kampagnenlogbuch erstellen - NCN\n\n- Inaktiv: Inhaltsverzeichnis und Schnellübersicht. Momentan richtig. Geht besser, aber funktioniert so. Vor Ende prüfen.\n\n- Inaktiv: Bildeffekt am Rand nochmal bearbeiten, damit die scharfe, gerade Kante wegfällt (besser am Schluss, wenn der Text steht und sich nichts mehr verschiebt)- mit Shoggoth versucht, semi-erfolgreich, bleibt so, es sei denn es kommt ein Wunder (Antimarkovnikov liefert vielleicht).\n\n- Inaktiv: Erinnerung: Einige Bilder nur lokal. Ordner auf Tokeetos Cloud muss ergänzt werden.Zumindest wenn andere vollständig exportieren wollen.\n\n- Inaktiv: Linebreaks, damit Text nicht in Seitenzahlen geht \n\n- Inaktiv: Guardian Apsyka\n\n##Karten:\n\n- Inaktiv: Szenariokarten overlap fix (momentan alle angepasst, vor Export prüfen).\n\n\n## Beides:\n\n\n- Inaktiv: Änderungen der EN community einbauen, derzeit nichts offen\n\n- Inaktiv: Begriffe konsistent von Karten Purpurroter Schmetterling, Torii-Tor, Blasse Braut etc.\n\n- Inaktiv (for future reference): Konsistente Übersetzung der folgenden Begriffe so weit möglich derzeit erledigt.\nSteward – Vogt\nChampion - Krieger\nMaster - Meister\nRanger - Förster\nGuardian - Wächter\n\n\n\n## Issues geöffnet beim Shoggoth-Git:\n- (workaround gefunden) Farbige Textboxen im Guide\n- Spacing von Überschriften\n\n",
                     "type": "interlude"
                 }
             ]

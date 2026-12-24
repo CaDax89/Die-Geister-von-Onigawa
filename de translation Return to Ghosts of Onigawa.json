@@ -45,6 +45,8 @@
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "4",
+                "collection_total": "4/4",
                 "flavor_text": "",
                 "illustration": "./images/t-c-kua-heron.jpg",
                 "illustration_pan_x": 124.0,
@@ -98,6 +100,8 @@
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "2",
+                "collection_total": "2/4",
                 "flavor_text": "",
                 "illustration": "./images/libby-nixon-ibby-nixon-glowy-snowy-leopard-web.jpg",
                 "illustration_pan_x": -219.0,
@@ -121,11 +125,12 @@
             "name": "Grundprinzipien",
             "id": "a1656d40-0ae2-4e0d-91c2-7008ccc0a0fb",
             "amount": 2,
-            "project_number": 11,
+            "project_number": 10,
             "front": {
                 "classes": [
                     "seeker"
                 ],
+                "collection_number": "6",
                 "cost": "0",
                 "flavor_text": "Der Tod ist für jeden unvermeidlich.",
                 "icons": "QQ",
@@ -148,11 +153,12 @@
             "name": "Symbolisches Enigma",
             "id": "c855b813-13e8-48c3-9f0c-a4abdf302279",
             "amount": 2,
-            "project_number": 10,
+            "project_number": 11,
             "front": {
                 "classes": [
                     "seeker"
                 ],
+                "collection_number": "7",
                 "cost": "X",
                 "flavor_text": "„Der Verstand deines Feindes hüllt seine Geheimnisse in Symbole.“",
                 "icons": "WIQ",
@@ -180,6 +186,7 @@
                 "classes": [
                     "rogue"
                 ],
+                "collection_number": "8",
                 "cost": "0",
                 "flavor_text": "Einen ahnungslosen Gegner anzugreifen ist nur dann unehrenhaft, wenn man dafür nicht bezahlt wird.",
                 "icons": "AQ",
@@ -207,6 +214,7 @@
                 "classes": [
                     "mystic"
                 ],
+                "collection_number": "9",
                 "cost": "3",
                 "flavor_text": "„Du gehörst nicht in diese Welt!“",
                 "icons": "WC",
@@ -237,6 +245,7 @@
                 "classes": [
                     "mystic"
                 ],
+                "collection_number": "11",
                 "cost": "3",
                 "flavor_text": "„Du gehörst nicht in diese Welt!“",
                 "icons": "WCC",
@@ -267,6 +276,7 @@
                 "classes": [
                     "mystic"
                 ],
+                "collection_number": "10",
                 "cost": "0",
                 "flavor_text": "„Wenn du mir in die Augen schaust ... was siehst du dann?“<br> „Das sind nicht deine Augen.“",
                 "icons": "QQ",
@@ -291,6 +301,7 @@
                 "classes": [
                     "survivor"
                 ],
+                "collection_number": "13",
                 "cost": "0",
                 "flavor_text": "Die Zeit heilt alle Wunden. Sie wird aber noch viele weitere verursachen.",
                 "icons": "QQ",
@@ -318,6 +329,7 @@
                 "classes": [
                     "survivor"
                 ],
+                "collection_number": "12",
                 "flavor_text": "Eine Niederlage ist keine Schande, solange der Geist ungebrochen bleibt.",
                 "icons": "QQ",
                 "illustration": "./images/orly-wanders-samuka.jpg",
@@ -345,6 +357,7 @@
                 "classes": [
                     "guardian"
                 ],
+                "collection_number": "5",
                 "cost": "3",
                 "flavor_text": "Selbst die großartigste Geschichte, die je erzählt wurde, hat zwei Seiten.",
                 "icons": "WII",
@@ -377,6 +390,7 @@
                 "classes": [
                     "guardian"
                 ],
+                "collection_number": "4",
                 "cost": "2",
                 "flavor_text": "Wer Frieden will, muss sich auf den Krieg vorbereiten.",
                 "icons": "WWC",
@@ -407,6 +421,7 @@
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "2",
                 "cost": "---",
                 "flavor_text": "",
                 "illustration": "./images/lisa-parker-090-LUC369_2.jpg",
@@ -434,6 +449,7 @@
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "1",
                 "flavor_text": "„Niemand sollte das Nirwana erreichen, ohne den Geschmack von gutem Sake auf den Lippen zu haben.“",
                 "health": "7",
                 "illustration": "./images/bm-solari-dm1-removebg-preview (1).png",
@@ -489,6 +505,7 @@
                 "classes": [
                     "basic weakness"
                 ],
+                "collection_number": "3",
                 "flavor_text": "Am Boden eines Glases wirst du keine Antworten finden.",
                 "illustration": "./images/sam-hogg-saul-drunk-3.jpg",
                 "illustration_pan_x": -295.0,
@@ -513,6 +530,7 @@
                 "classes": [
                     "neutral"
                 ],
+                "collection_number": "14",
                 "cost": "1",
                 "flavor_text": "",
                 "icons": "I",
